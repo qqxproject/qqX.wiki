@@ -32,16 +32,16 @@ Minor pull requests are welcome, as are issues. If qqX is not working, then say 
 
 Work has been focusing on being able to select different qemu machines, set individual custom quickemu scripts and set detailed vm specific configurations.
 
-The ability to have on the fly switching from x86 to, for example aarch64 raspi3b, and others is workable but simpler methods are required, so that we don't take things outside the scope of the project.
+The ability to have on the fly switching from x86 to, for example aarch64 raspi3b, and others was workable but simpler methods were required, so that we didn't take things outside the scope of the project.
 
-Several spin off features are now being backported instead.
+Several spin off features have now been backported.
 
-A version 2 with machine swaps is being temporarily moved to the back burner until the backporting is complete.
+1.6.02 introduces a new Custom Boot system that can run Arm64, Risc-V and others. Plus a couple of UI tweaks and minor bug fixes.
 
-Note the disk health checker doing its thing, in the version 2 snap below.  Clusters repaired too ...  👍
+Note the disk health checker doing its thing, in the dev snap below.  Clusters repaired too ...  👍
 
 ![dev work and disk error alert](https://github.com/TuxVinyards/qqX/assets/3956806/20262c87-83eb-481c-a6f1-a50cd2a0c19b)
 
 Being able to autoinstall from any given random non-quickget ISO is on the wish list.
 
-Conversion between gnome boxes and quickemu is currently on the the todo list for version 2.2 (?)
+Conversion between gnome boxes and quickemu is currently on the the todo list for version 2 (?)
