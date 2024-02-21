@@ -12,6 +12,8 @@ qqX will work quite happily alongside quickgui or quickemu shortcuts. But these 
 
   No other software, support structures or dependancies are needed.
 
+### Now you are ready
+
 - Extract the files & run the installer, usually right click, then run as program, or similar.
 
   Further notes are in the installer script itself. Users of Non Filesystem Hierarchy Standard OS's such as NixOS, in particular, should read these & the notes to [#1](https://github.com/TuxVinyards/qqX/issues/1) raised by @flexiondotorg
@@ -32,7 +34,7 @@ When you know that everything is working correctly, you can start exploring ...
 
 - An auto-detector will tell you when new qqX releases are available.
 
-- The qqX installer can be used to update, reinstall, uninstall or reconfigure.
+- The qqX installer can be used to _update, reinstall, uninstall or reconfigure_.
 
 ### Installation Tips
 
