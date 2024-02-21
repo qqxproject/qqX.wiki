@@ -1,12 +1,12 @@
 # qqX CUSTOM BOOTING, including Arm, Risc-V and other machine & system types
 
-ADVANCED USERS
+**ADVANCED USERS**
 
-Make sure that you familiarized yourself with the standard Custom Boot procedure.
+Make sure that you have familiarized yourself with the standard Custom Boot procedure detailed on the other wiki page.
 
 This section is probably more useful if your CPU is already Arm or Risc-V or other, and that you are already running a Linux distro on that.
 
-For users with X86, you should expect a slower performance as most of the CPU functions will have to be as software.
+For users with X86, you should expect a slower performance as most of the CPU functions will have to be as software instead of as native pass-through.
 
 Below are examples of running on X86 and how to achieve them.  
 
@@ -88,3 +88,159 @@ These were the Custom Args:
 
 	-kernel TumbleWeed/boot/u-boot.bin
 ```
+
+The Risc-V is a more straight forward build than that for ARM / aarch64.  This may be due to the self contained boot but also to clear instructions from OpenSuse.
+
+Below are two methods for Arm64.  The Debian is easier and more runs much faster.  The fedora test remains only as proof-of-concept for now. If any Fedora/Arm enthusiasts manage to getting a reasonable running speed, then please share. 
+
+All Arm distros will require the file "/usr/share/AAVMF/AAVMF_VARS.fd" to be copied to the VM folder.  qqX now has a util [rtv] that can be used to refresh these Tiano Variables is the boot sequence gets stuck.  The initial boot and install has to be carried out using Spice. When changing to the superior SDL you will need to run the VAR refresh routine.
+
+The Custom Script needs heavy modifying. Use TCG instead of KVM.  The main start point for guidance was here <https://linaro.atlassian.net/wiki/spaces/QEMU/pages/29094969399/Setting+up+Debian+on+a+virtual+QEMU+Aarch64+machine>
+
+The Debian script is currently as follows:
+
+```
+
+  # This file may be used as the basis for a qqX Custom Boot File 
+  
+  # qqX wil ignore any comments and blank lines:
+  
+  # https://www.qemu.org/docs/master/system/target-arm.html
+  
+  # https://github.com/qemu/qemu/blob/master/scripts/qmp/qmp-shell
+
+  /usr/bin/qemu-system-aarch64 
+
+  -name debian-12,process=debian-12
+  -pidfile debian-12/debian-12.pid
+  
+  #-enable-kvm
+  
+  -accel tcg
+  
+  #-machine q35,smm=off,vmport=off
+  
+  # -machine virt 
+  
+  -machine type=virt,virtualization=on,pflash0=rom,pflash1=efivars
+  
+  #-machine type=virt,virtualization=on
+  
+  #cpu max,kvm=on
+  
+  # -cpu max
+  
+  -cpu max,pauth-impdef=on
+  
+  #-cpu cortex-a53
+  
+  -smp cores=4,threads=2,sockets=1
+  
+  # -smp 8
+  
+  -m 8G
+  
+  #-object memory-backend-memfd,id=mem,size=8G,share=on
+
+  -device virtio-balloon
+  #-vga none
+
+  #-device virtio-vga,xres=2611,yres=1468
+  
+  #-device virtio-gpu,xres=1920,yres=1080
+  
+  -device virtio-gpu,xres=2611,yres=1468
+  
+  -display sdl,gl=on
+  
+  #-display spice-app,gl=on
+  
+  #-display gtk,gl=on
+   
+  #-audiodev pa,id=audio0
+
+  #-device intel-hda
+
+  #-device hda-duplex,audiodev=audio0
+  
+  -rtc base=localtime,clock=host
+
+  -device virtio-rng-pci,rng=rng0
+  -object rng-random,id=rng0,filename=/dev/urandom
+
+  -device qemu-xhci,id=spicepass
+  -chardev spicevmc,id=usbredirchardev1,name=usbredir
+
+  -device usb-redir,chardev=usbredirchardev1,id=usbredirdev1
+  -chardev spicevmc,id=usbredirchardev2,name=usbredir
+
+  -device usb-redir,chardev=usbredirchardev2,id=usbredirdev2
+  -chardev spicevmc,id=usbredirchardev3,name=usbredir
+
+  -device usb-redir,chardev=usbredirchardev3,id=usbredirdev3
+
+  #-device pci-ohci,id=smartpass
+
+  #-device usb-ccid
+  #-chardev spicevmc,id=ccid,name=smartcard
+
+  -#device ccid-card-passthru,chardev=ccid
+
+  #-device usb-ehci,id=input
+
+  #-device usb-kbd,bus=input.0
+  #-k en-us
+
+  #-device usb-tablet,bus=input.0
+  
+  -device usb-kbd
+  
+  -device qemu-xhci 
+  
+  -device usb-mouse 
+
+  -device virtio-net,netdev=nic
+  
+  -netdev user,hostname=debian-12,hostfwd=tcp::22220-:22,smb=/home/xxx/Public,id=nic
+  
+  #-global driver=cfi.pflash01,property=secure,value=on
+  
+  # Caution OVMF needs replacing with AAVMF
+  
+  # Needs adapting but see https://linaro.atlassian.net/wiki/spaces/QEMU/pages/29094969399/Setting+up+Debian+on+a+virtual+QEMU+Aarch64+machine
+  
+  # blockdev can be more stable than -drive ?
+  
+  #-drive if=pflash,format=raw,unit=0,file=/usr/share/AAVMF/AAVMF_CODE.fd,readonly=on
+  #-drive if=pflash,format=raw,unit=1,file=debian-12/AAVMF_VARS.fd
+  
+  -blockdev node-name=rom,driver=file,filename=/usr/share/AAVMF/AAVMF_CODE.fd,read-only=true
+  -blockdev node-name=efivars,driver=file,filename=debian-12/AAVMF_VARS.fd
+  
+  #-blockdev node-name=rom,driver=file,filename=(pwd)/pc-bios/edk2-aarch64-code.fd,read-only=true 
+  #-blockdev node-name=efivars,driver=file,filename=$HOME/images/qemu-arm64-efivars 
+  
+  #-drive if=pflash,format=raw,unit=0,file=/usr/share/OVMF/OVMF_CODE.fd,readonly=on
+  #-drive if=pflash,format=raw,unit=1,file=debian-12/OVMF_VARS.fd
+  
+  # https://wiki.ubuntu.com/UEFI/OVMF
+  
+  
+  -drive media=cdrom,index=0,file=debian-12/debian-12.4.0-arm64-DVD-1.iso
+
+  -device virtio-blk-pci,drive=SystemDisk
+  
+  #-device virtio-scsi-pci,drive=SystemDisk
+  
+  -drive id=SystemDisk,if=none,format=qcow2,file=debian-12/disk.qcow2
+  
+  #-fsdev local,id=fsdev0,path=/home/xxx/Public,security_model=mapped-xattr
+
+  #-device virtio-9p-pci,fsdev=fsdev0,mount_tag=Public-xxx
+  
+  -monitor unix:debian-12/debian-12-monitor.socket,server,nowait
+  -serial unix:debian-12/debian-12-serial.socket,server,nowait
+ 
+```
+ 
+
