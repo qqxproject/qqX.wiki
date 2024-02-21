@@ -1,8 +1,8 @@
 # qqX CUSTOM BOOTING, including Arm, Risc-V and other machine & system types
 
-**ADVANCED USERS**
+_**ADVANCED USERS**_
 
-Make sure that you have familiarized yourself with the standard Custom Boot procedure detailed on the other wiki page.
+_Make sure that you have familiarized yourself with the standard Custom Boot procedure detailed on the other wiki page._
 
 This section is probably more useful if your CPU is already Arm or Risc-V or other, and that you are already running a Linux distro on that.
 
@@ -154,7 +154,9 @@ The Debian script is currently as follows:
   -display sdl,gl=on
   
   #-display spice-app,gl=on
-  
+
+  # May be TOGGLED here, between SDL & Spice
+
   #-display gtk,gl=on
    
   #-audiodev pa,id=audio0
@@ -243,4 +245,17 @@ The Debian script is currently as follows:
  
 ```
  
+For your first boot and install, which is slow and CPU intensive, use qqX maximized at full screen.  The Spice display is transparent and needs a plain dark background in order to view it.  The mouse is VERY difficult. If you can manage to get to the mouse controls this can help.
+
+Do a basic install, close down and edit to SDL. Run [rtv].  Boot and select UEFI from the menu.  Select the Tiano device manager and create a raw 1000 ram disk which is key to getting SDL to work ...
+
+SDL has a solid background and the mouse works. You may need to tweak the mouse speed a tad though.
+
+![debian-arm-spice-gl](https://github.com/TuxVinyards/qqX/assets/3956806/37c41bd9-961f-47dc-9dae-2bce1acefb12)
+
+Similar process for Fedora but it is VERY hard on the system and VERY slow.
+
+![fedora-arm-bash](https://github.com/TuxVinyards/qqX/assets/3956806/5c6716bb-01b7-4339-92d8-e102994aa1be)
+
+![fedora-arm-with-sdl](https://github.com/TuxVinyards/qqX/assets/3956806/02339af8-b63e-48d5-8304-646e967b39a7)
 
