@@ -16,7 +16,7 @@ qqX will work happily alongside quickgui or any quickemu shortcuts. But these ar
 
 - Extract the files & run the installer, usually right click, then run as program, or similar.
 
-  Further notes are in the installer script itself. Users of Non Filesystem Hierarchy Standard OS's such as NixOS, in particular, should read these & the notes to [#1](https://github.com/TuxVinyards/qqX/issues/1) raised by @flexiondotorg
+  Further notes are in the installer script itself. Users of "Non Filesystem Hierarchy Standard" OS's such as NixOS, in particular, should read these & the notes to [#1](https://github.com/TuxVinyards/qqX/issues/1) raised by @flexiondotorg
 
 The installer does require a default VM folder:
 
