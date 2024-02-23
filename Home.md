@@ -4,6 +4,10 @@
 
 qqX will work happily alongside quickgui or any quickemu shortcuts. But these are not necessary. 
 
+Start from scratch. Or safely test out the qqX difference on your existing quickgui VM's  
+
+Installing qqX will give you new multiple options of display modes, utilities, optimizers and tools that can be used on any setup that you have already created. And any qqX created VM's will work with quickgui too. 
+
 - Start by installing a full normal quickemu setup, if you don't already have a one, complete with all its components and all its dependencies, as in the instructions on the quickemu-project pages. <https://github.com/quickemu-project/quickemu>
   
   You must be able to type `quickemu` at a command prompt and get the quickemu usage screen.
@@ -50,10 +54,3 @@ If you you are finding the interface a bit cramped, re-run the installer making 
 
 Please report any unnoticed errors. Also any difficulties you may have encountered. By using this software you become a valued member of the community and can help make this software better for others.
 
-### Updating
-
-Make sure to use the installer script so that new features get added to your settings file.
-
-The main settings file has an option for placing updates in a custom folder, instead of the usual 'Downloads' one ...
-
-All locations and preferences will be kept.
