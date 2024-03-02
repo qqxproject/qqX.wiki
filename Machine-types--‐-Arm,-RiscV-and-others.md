@@ -245,7 +245,7 @@ The Debian script is currently as follows:
  
 ```
  
-For your first boot and install, which is slow and CPU intensive, use qqX maximized at full screen.  The Spice display is transparent and needs a plain dark background in order to view it.  The mouse is VERY difficult. If you can manage to get to the mouse controls this can help.
+For your first boot and install, which is slow and CPU intensive, use qqX maximized at full screen.  The Spice display is _transparent_ and needs a plain dark background in order to view it.  The mouse is VERY difficult. If you can manage to get to the mouse controls this can help.
 
 ![debian-arm-spice-gl](https://github.com/TuxVinyards/qqX/assets/3956806/37c41bd9-961f-47dc-9dae-2bce1acefb12)
 
@@ -375,4 +375,6 @@ Similar process for Fedora but it is VERY hard on the system and VERY slow.
 
 The Fedora docs are bit sparse & some are very out-of-date.  They tend to focus on Red Hat Enterprise setup too, rather than generic desktop.
 
+### Further Reading 
 
+See: <https://www.qemu.org/docs/master/about/emulation.html>  and the notes on ABI's   
