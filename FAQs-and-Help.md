@@ -56,6 +56,8 @@ SDL tends to be faster and crisper than Spicy. But in GL mode, Spicy is scaleabl
 
 SDL will scale with GL turned off.  Cut and paste should be available in early/mid 2024.
 
+Windows will generally run faster GL turned off.  Set gl="off" in the .conf file.  
+
 GTK has generally has less abilities but can sometimes work when the other two might fail.
 
 Another mode is 'headless' for use with guest server setups.  See further notes in the qqX settings file. 
