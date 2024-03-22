@@ -58,7 +58,7 @@ SDL tends to be faster and crisper than Spicy. But in GL mode, Spicy is scaleabl
 
 SDL will scale with GL turned off.  Cut and paste should hopefully be available some time in 2024 ...
 
-Windows will generally run faster GL turned off.  Set gl="off" in the .conf file.  
+Windows will generally run faster with GL turned off.  Set gl="off" in the .conf file.  
 
 GTK has generally has less abilities but can sometimes work when the other two might fail.
 
