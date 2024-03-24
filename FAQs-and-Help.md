@@ -30,7 +30,7 @@ See <https://github.com/quickemu-project/quickemu/issues/938>
 
 ### MacOS hangs when running the setup
 
-This a normal common event.  Expect delays.  The setup can often just sit there, appearing to be doing nothing.  
+This a normal common event.  Expect delays.  The setup can often just sit there and appear to be doing nothing.  
 
 Apple don't make it easy for anyone setting up a 'Hackintosh' whether virtual or otherwise.  
 
