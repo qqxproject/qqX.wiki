@@ -60,7 +60,7 @@ SDL will scale with GL turned off.  Cut and paste should hopefully be available 
 
 Windows will generally run faster with GL turned off.  Set gl="off" in the .conf file.  
 
-GTK has generally has less abilities but can sometimes work when the other two might fail.
+GTK has generally less abilities but can sometimes work when the other two might fail.
 
 Another mode is 'headless' for use with guest server setups.  See further notes in the qqX settings file. 
 
