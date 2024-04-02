@@ -50,9 +50,7 @@ print_selector_array_E_style () {
 ....
 
 }
-
 ```
-
 All the way down the closing '}' brace, which is just before where the notes start.
 
 Paste this into your new file and save.
