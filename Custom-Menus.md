@@ -14,7 +14,9 @@ Originally for 1.6.03, now released in 1.7.02.
 
 From the release folder, navigate in the file manager to the folder 'qqX.main' and find the file 'qqX_VM_selector_styles'
 
-Open this up in any standard text editor.  These are short notes at the bottom which we will explain more about here:
+Open this up in any standard text editor.  
+
+There are short notes at the bottom but _**we will explain all about those**_ here:
 
 ```
 ##  Custom styles
@@ -29,7 +31,11 @@ if [[ -e "$Default_VM_Folder/qqX.custom/custom_vm_selectors" ]]; then source "$D
 
 ### Step Two
 
-With your file manager, go to your Default VM location and create a folder called 'qqX.custom'.  In that folder, create an empty file and name it 'custom_vm_selectors'.  Those of you who already know Bash scripting will have noticed the 'if' line and see that qqX will automatically load this, if it finds it.
+With your file manager, go to your Default VM location, possibly $HOME/VMQ's, and create a folder called 'qqX.custom'.  
+
+In that folder, create an empty file and name it 'custom_vm_selectors'.  
+
+Those of you who already know Bash scripting will have noticed the 'if' line and see that qqX will automatically load this, if it finds it.
 
 Open this empty file in another tab of your text editor.  If you don't have tabs, you will have to adapt this method. Most text editors should have them though.
 
