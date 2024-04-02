@@ -26,7 +26,7 @@ Right clicking on a ISO file will allow the installation of a new Linux distribu
 
 ### Qcow2
 
-Right clicking on Qemu disk drives will give a quick view of the content and of their health status.  This works for GnomeBoxes / VirtManager disks too, although they cannot be run or converted to Quickemu method.  Certainly, at present.
+Right clicking on Qemu disk drives will give a quick view of the content and of their health status.  This works for GnomeBoxes / VirtManager disks too, although at present they cannot be run or converted to Quickemu methods. 
 
 ### .conf files
 
