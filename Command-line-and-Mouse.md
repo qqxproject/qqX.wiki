@@ -34,9 +34,9 @@ Left clicking / double clicking on Quickemu configuration files will bring up th
 
 Right clicking requires manual associating. It should be recognised that the .conf files are coded as plain text.  If you associate .conf files to qqX this will also associate ordinary text files.
 
-However, this association can be beneficial as it will allow non-modified standard quickemu configs to be opened. 
+However, this optional association can be beneficial as it will allow non-modified standard quickemu configs to be opened. 
 
-To mitigate further problems, qqX will detect if the file is simple text or a configuration.  In the case of plain text, quick handy text view will be offered.
+qqX will also detect if a file is simple text or a configuration.  In the case of plain text, not only will a quick handy text preview be given, alla sushi, but there is also the option to launch qqX too ....
 
 To disassociate .conf files, the usual common procedure is to right click and go to properties where some kind of menu will be offered.
 
