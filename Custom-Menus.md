@@ -50,3 +50,16 @@ All the way down the closing '}' brace, which is just before where the notes sta
 
 Paste this into you new file and save.
 
+### Step Three
+
+Most of the work is now done.
+
+Change the style letter, in this case 'E' to another letter from the end of the alphabet, eg 'X'  and add your greetings line:
+
+![add-name-line-to-style-e](https://github.com/TuxVinyards/qqX/assets/3956806/f51a312d-83d6-4b62-99a0-f63d221504f7)
+
+In this case, line 11.  
+
+Save and start up qqX.  Open the settings file and set to style 'X'.  Done.  :rocket: 
+
+
