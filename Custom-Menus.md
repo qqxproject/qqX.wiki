@@ -61,7 +61,7 @@ Most of the work is now done.
 
 Change the style letter, in this case 'E' to another letter from the end of the alphabet, eg 'X'  and add your greetings line:
 
-![add-name-line-to-style-e](https://github.com/TuxVinyards/qqX/assets/3956806/f51a312d-83d6-4b62-99a0-f63d221504f7)
+![custom-script-edit](https://github.com/TuxVinyards/qqX/assets/3956806/d12ae115-08fb-4d54-9a2e-f97170c1d249)
 
 In this case, line 11.  `printf "\n  Hello ALEX \n"`
 
