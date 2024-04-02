@@ -67,7 +67,7 @@ Change the style letter, in this case 'E' to another letter from the end of the 
 
 In this case, line 11.  `printf "\n  Hello ALEX \n"`
 
-Leave the other code, the style E items per line.
+Leave the other code, the style E items per line, unless customising further. Your style 'X' may still use the style E setting, if you wish.
 
 Save and start up qqX.  Open the settings file and set to style 'X'.  Done.  :rocket: 
 
@@ -75,6 +75,10 @@ Save and start up qqX.  Open the settings file and set to style 'X'.  Done.  :ro
 ### Advanced
 
 The custom file can hold several styles, as long as they all have different letters assigned to them.
+
+Items per line may be manual assigned in fixed manners to each letter designation.  For example style B single column:
+
+![vm-menu-b](https://github.com/TuxVinyards/qqX/assets/3956806/6ab2089c-a023-4c3e-b29b-3118f94fc93a)
 
 Those of you who are more knowledgable with Bash scripts can obviously do more. 
 
