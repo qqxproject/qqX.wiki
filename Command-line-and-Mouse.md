@@ -12,7 +12,15 @@ Various functions and routines may be started by mouse. Some will be present fro
 
 ![right-click-iso](https://github.com/TuxVinyards/qqX/assets/3956806/9afe3d57-a92a-4a8c-8ea5-2e0ebe2a3d54)
 
-Different file managers and distros will present things differently. In Mate, above, the right click options are clear, on first click. With Gnome 3 you will need to open the 'open with' sub-menu first.
+### ISO
+
+Right clicking on a ISO file will allow the installation of a new Linux distribution
+
+![set up iso](https://github.com/TuxVinyards/qqX/assets/3956806/d3d92fb6-dd13-42a5-90d4-7acab34696e5)
+
+### Different file managers and distros
+
+Things may present differently. In Mate, above, the right click options are clear, on first click. With Gnome 3 you will need to open the 'open with' sub-menu first.
 
 ![gnome-right-click](https://github.com/TuxVinyards/qqX/assets/3956806/3ccde83e-c344-4794-ba6c-538012c15920)
 
@@ -20,13 +28,11 @@ This function should auto-install, including the update from version 1.6 which w
 
 ![gnome-right-click-2](https://github.com/TuxVinyards/qqX/assets/3956806/004aa2cf-107c-4bf6-b579-2ec670e96e49)
 
-### ISO
-
-Right clicking on a ISO file will allow the installation of a new Linux distribution
-
 ### Qcow2
 
 Right clicking on Qemu disk drives will give a quick view of the content and of their health status.  This works for GnomeBoxes / VirtManager disks too, although at present they cannot be run or converted to Quickemu methods. 
+
+![qqX-qcow](https://github.com/TuxVinyards/qqX/assets/3956806/9c0d6cb1-61c6-4f68-8965-1e0972d4e47c)
 
 ### .conf files
 
