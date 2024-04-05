@@ -1,8 +1,28 @@
-### Changes
+## Changes
 
-Other than in the news section:
+### 1.7.01
 
-Release 1.5.02 introduced several new features and is running very smoothly.
+- Lots of new features: 
+- 5 plus interface selection and UI tweaks
+- more right mouse click functions
+- install clicked iso etc -
+- enhanced boot vars refresh function 
+-  minor bug  fixes  and enhancements
+-  fix for the quickemu number 4.9.2 glitch
+-  improved module logic 
+-  removal of legacy qwrap/qmod code
+
+### 1.6.02 
+
+Introduced a new Custom Boot system that can run Arm64, Risc-V and others. Plus a couple of UI tweaks and minor bug fixes.
+
+### 1.6.01 
+
+Was functionally the same as 1.5 but separated the main script up into more workable sections
+
+### 1.5.02 
+
+Introduced several new features:
 
 - Refactored code is now more small screen friendly.
 
@@ -14,15 +34,11 @@ Release 1.5.02 introduced several new features and is running very smoothly.
 
 - Qemu message suppression - Individual VM or Global.
 
-- See screenshots below.
-
-The installer script will update older settings files with the new feature options.
-
 - Use the Github **code/clone** button for the very latest tweaks & bug fixes (if needed).
 
 - The program's built-in downloader will neatly place releases into their own special sub-folder.
 
-Release 1.6.01 is functionally the same as 1.5 but now separates the main script up into more workable sections
+### Older
 
 There have been a few minor point releases to improve installation on non-standard systems.  
 
@@ -56,14 +72,8 @@ Work has been focusing on being able to select different qemu machines, set indi
 
 The ability to have on the fly switching from x86 to, for example aarch64 raspi3b, and others was workable but simpler methods were required, so that we didn't take things outside the scope of the project.
 
-Several spin off features have now been backported.
-
-1.6.02 introduces a new Custom Boot system that can run Arm64, Risc-V and others. Plus a couple of UI tweaks and minor bug fixes.
-
 Note the disk health checker doing its thing, in the dev snap below.  Clusters repaired too ...  👍
 
 ![dev work and disk error alert](https://github.com/TuxVinyards/qqX/assets/3956806/20262c87-83eb-481c-a6f1-a50cd2a0c19b)
-
-Being able to autoinstall from any given random non-quickget ISO is on the wish list.
 
 Conversion between gnome boxes and quickemu is currently on the the todo list for version 2 (?)
