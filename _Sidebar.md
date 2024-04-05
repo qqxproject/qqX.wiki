@@ -4,6 +4,7 @@
 ## [Updates](https://github.com/TuxVinyards/qqX/wiki/Updates)
 ## [Snapshots](https://github.com/TuxVinyards/qqX/wiki/Snapshots)
 ## [CLI and Mouse](https://github.com/TuxVinyards/qqX/wiki/Command-line-and-Mouse)
+## [Development](https://github.com/TuxVinyards/qqX/wiki/Development)
 ## [Custom Menus](https://github.com/TuxVinyards/qqX/wiki/Custom-Menus)
 ## [Custom Boot Tweaks](https://github.com/TuxVinyards/qqX/wiki/Custom-Qemu-boot-parameters)
 ## [Custom Machine Types](https://github.com/TuxVinyards/qqX/wiki/Machine-types--%E2%80%90-Arm,-RiscV-and-others)
