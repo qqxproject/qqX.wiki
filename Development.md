@@ -1,6 +1,8 @@
 ### The code 
 
-has been refactored on several occasions to make readability easier on notebooks and smaller height screens. Release 1.5.02, even with its new added features and script, is more compact and around 500 lines shorter. And release 1.7.01 is even more compact... :rocket:
+has been refactored on several occasions to make readability easier on notebooks and smaller height screens. Release 1.5.02, even with its new added features and script, was more compact and around 500 lines shorter. And release 1.7.01 is even more so... :rocket:
+
+### Editing
 
 When making clones of the repo to your local machine, you can easily run any new version of qqX directly from the working folder.
 
@@ -8,7 +10,7 @@ By default, a local script will pick up the main settings file at `~/.qqX` and a
 
 ### Helper script 
 
-Release 1.7 also added a development script to qqX.system. Use 'qqX_copy_over' to easily update desktop installed versions of qqX with modified scripts and settings from your source folder. Edit the script to where your source is ...
+Release 1.7 added a development script to qqX.system. Use 'qqX_copy_over' to easily update desktop installed versions of qqX with modified scripts and settings from your source folder. Edit the script to where your source is ...
 
 This script is needed for working on mouse click desktop functions. If you copy this file onto your actual desktop, you can easily switch workspaces and run it when needed. You can also use it to optionally update your installed settings file.
 
