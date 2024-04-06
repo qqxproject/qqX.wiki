@@ -1,21 +1,18 @@
 ## TRANSLATION OF THE INTERFACE via copy & paste
 
-Copy:
+<https://translate.google.com/>  or <https://www.bing.com/translator/>
 
-![Screenshot at 2024-02-22 17-12-39](https://github.com/TuxVinyards/qqX/assets/3956806/81c3f879-ee4e-4dad-bee8-615b4b7461d3)
+![google-copy-translate](https://github.com/TuxVinyards/qqX/assets/3956806/cbd0fcb2-9f94-48e5-be76-1fec9ad6440b)
 
-Paste > <https://translate.google.com/>  or <https://www.bing.com/translator/>
+## WIKI
 
-![google-cut-paste-translate](https://github.com/TuxVinyards/qqX/assets/3956806/34ff495d-42b9-4f88-ab9d-f5f42fa5ec5c)
-
-## Google Chrome is recommended as more accurate.
+Google Chrome is recommended as more accurate.
 
 Also MS Edge, if you have that installed. Firefox has poor translation (@2024)
 
 ![google-translate](https://github.com/TuxVinyards/qqX/assets/3956806/edd09790-b47d-4957-b1d1-f61386730d8d)
 
-
-## Settings file
+## SETTINGS FILE
 
 Small sections of text, for example instructions in the settings file, may be translated by highlighting and right mouse click.
 
