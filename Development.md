@@ -14,11 +14,11 @@ Release 1.7 added a development script to qqX.system. Use 'qqX_copy_over' to eas
 
 This script is needed for working on mouse click desktop functions. If you copy this file onto your actual desktop, you can easily switch workspaces and run it when needed. You can also use it to optionally update your installed settings file.
 
-### Backup
+### Testing
 
-qqX has several layers of backup and fail safe, however do backup critical VMs if tinkering with these systems. If making radical changes, then snapshot a VM and test out your work inside that.  
+qqX has several layers of backup and fail safe, however do backup critical VMs if tinkering with these systems.
 
-VMs of varying flavours are indispensable ....
+Snapshot your VM's and check your work using varying flavours. Indispensable, of course.  It's what this whole project is about :rofl: 
 
 ### Roadmap 1.7.02
 
