@@ -16,9 +16,9 @@ This script is needed for working on mouse click desktop functions. If you copy 
 
 ### Backup
 
-qqX has several layers of backup and fail safe, however do backup critical VMs if tinkering with these systems. If making radical changes, test out your work inside a previously snap-shotted VM.  
+qqX has several layers of backup and fail safe, however do backup critical VMs if tinkering with these systems. If making radical changes, then snapshot a VM and test out your work inside that.  
 
-VMs of varying flavours are indispensable for testing, of course ...
+VMs of varying flavours are indispensable ....
 
 ### Roadmap 1.7.02
 
