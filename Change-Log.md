@@ -65,15 +65,3 @@ Release 1.4.5 was semi interim to 1.5.  As previously, it had yet more improveme
 Of major importance were two hot fixes for QEMU issues.  One is 'hpet' deprecated code warning. The other is a fix for the recent and recurring 'smartcard problem' [#888](https://github.com/quickemu-project/quickemu/issues/888) and [#717](https://github.com/quickemu-project/quickemu/issues/717) that can affect some distros. Both of these fixes can be toggled from the main settings menu.
 
 Minor pull requests are welcome, as are issues. If qqX is not working, then say so.
-
-### Next release
-
-Work has been focusing on being able to select different qemu machines, set individual custom quickemu scripts and set detailed vm specific configurations.
-
-The ability to have on the fly switching from x86 to, for example aarch64 raspi3b, and others was workable but simpler methods were required, so that we didn't take things outside the scope of the project.
-
-Note the disk health checker doing its thing, in the dev snap below.  Clusters repaired too ...  👍
-
-![dev work and disk error alert](https://github.com/TuxVinyards/qqX/assets/3956806/20262c87-83eb-481c-a6f1-a50cd2a0c19b)
-
-Conversion between gnome boxes and quickemu is currently on the the todo list for version 2 (?)
