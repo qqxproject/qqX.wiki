@@ -31,6 +31,6 @@ Take all the huge stack of PR's that have been made, put them all together and b
 
 ### Future
 
-Conversion between gnome boxes and quickemu is currently on the the todo list for version 2 (?)
+Conversion between gnome boxes and other libVirt based Qemu VM's and quickemu is currently on the the todo list for version 2 (?)
 
 @HikariKnight has expressed interest in getting [quickpassthrough](https://github.com/HikariKnight/quickpassthrough) integrated
