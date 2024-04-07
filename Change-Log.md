@@ -14,7 +14,9 @@
 
 ### 1.6.02 
 
-Introduced a new Custom Boot system that can run Arm64, Risc-V and others. Plus a couple of UI tweaks and minor bug fixes.
+Introduced custom boot parameters and the ability to run Arm64, Risc-V +
+
+Also added some UI tweaks and a couple of minor bug fixes.
 
 ### 1.6.01 
 
