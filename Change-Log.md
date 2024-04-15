@@ -1,5 +1,18 @@
 ## Changes
 
+### 1.7.04
+
+- Adds a few fixes and tweaks for workability with the pending new quickemu release
+
+### 1.7.03
+
+- added a handy distro rename function to take the errors and tedium from .conf edits when upgrading to new releases
+- also added detection improvements for the Gnome 45 text editor and a few minor general tweaks
+
+### 1.7.02
+
+-fixed the Fedora 39 coreutils/tail error.
+
 ### 1.7.01
 
 - Lots of new features: 
