@@ -11,7 +11,7 @@
 
 ### 1.7.02
 
--fixed the Fedora 39 coreutils/tail error.
+- fixed the Fedora 39 coreutils/tail error.
 
 ### 1.7.01
 
