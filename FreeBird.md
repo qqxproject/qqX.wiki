@@ -1,3 +1,5 @@
+IMPORTANT @ 2024/04  quickemu has been undergoing major changes.
+
 ### 1.8.02  - Hot Fixes for the pending new quickemu release
 
 - This is the new stable branch.  Download [this](https://github.com/TuxVinyards/qqX/tree/1.8.02) in preference.
@@ -14,36 +16,29 @@
 
 ### From the settings file
 
-```
-## 'QUICKEMU' & 'QUICKGET'  SOURCE:
 
-# IMPORTANT @ 2024/04  quickemu has been undergoing major changes. 
+TO KEEP qqX STABLE, built-in releases are being introduced from qqX version 1.8 onwards.
+These are essentially identical to the official releases, except for changes to the version number, for identification purposes.
 
-# TO KEEP qqX STABLE, built-in releases are being introduced from qqX version 1.8 onwards.
-# These are essentially identical to the official releases, except for changes to the version number, for identification purposes.
 
-# Quickemu is a good project but it has suffered recently from an intermittent maintenance cycle with
-# short notice releases and often months long periods of community-only activity.
-# 2024/04 IS HOPEFULLY A TURNING POINT. It comes at the end of what was a frustratingly long period for many people,  
-# during which fixes and features from the quickemu community had accumulated and sat there waiting to be merged.
+Quickemu is a good project but it has suffered recently from an intermittent maintenance cycle with short notice releases and often months long periods of community-only activity.
 
-# The idea is to REMAIN CLOSELY CONNECTED TO THE QUICKEMU SOURCE but to protect qqX from any unexpected API or code changes, 
-# and to have the possibilty, if needed or wished, of allowing in selected pre-release community contributions.
+2024/04 IS HOPEFULLY A TURNING POINT. It comes at the end of what was a frustratingly long period for many people, during which fixes and features from the quickemu community had accumulated and sat there waiting to be merged.
 
-# Named versions are as follows: 
+The idea is to REMAIN CLOSELY CONNECTED TO THE QUICKEMU SOURCE but to protect qqX from any unexpected API or code changes, and to have the possibility, if needed or wished, of allowing in selected pre-release community contributions.
 
-# System     - The latest official quickemu release, as it is on the system. Use with caution, new releases may have problems.
+### Named versions are as follows: 
 
-# HomeBird   - A recent official quickemu release, known to be generally STABLE and known to work with qqX.
+System     - The latest official quickemu release, as it is on the system. Use with caution, new releases may have problems.
 
-# FreeBird   - The full current official quickemu release, if known to be both stable & qqX stable, or a duplicate of HomeBird.
-#              Or the full current release but with cherry-picked, officially merged but not yet released additions ... 
+HomeBird   - A recent official quickemu release, known to be generally STABLE and known to work with qqX.
 
-# FreeSpirit - As FreeBird, as either a cherry-picked pre-release current official main branch or the latest official release,
-#              or similar, but with un-official pre-merged quickemu community pull requests and fixes that are expected to be stable.
+FreeBird   - The full current official quickemu release, if known to be both stable & qqX stable, or a duplicate of HomeBird. Or the full current release but with cherry-picked, officially merged but not yet released additions ... 
 
-# Custom/Dev - Your own customised or development version.  See the notes towards the end of the settings file.
+FreeSpirit - As FreeBird, as either a cherry-picked pre-release current official main branch or the latest official release, similar, but with un-official pre-merged quickemu community pull requests and fixes that are expected to be stable.
 
-# Set as quoted "name" or may be set blank for default.  Note 'FreeBird' is default. 'System' must be manually set.
+Custom/Dev - Your own customised or development version.  See the notes towards the end of the settings file.
 
-```
+'FreeBird' is default ...  'System' must be manually set.
+
+
