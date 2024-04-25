@@ -2,6 +2,7 @@
 ## [Translation](https://github.com/TuxVinyards/qqX/wiki/Translation)
 ## [FAQs and Help](https://github.com/TuxVinyards/qqX/wiki/FAQs-and-Help) 
 ## [Updates](https://github.com/TuxVinyards/qqX/wiki/Updates)
+## [FreeBird](https://github.com/TuxVinyards/qqX/wiki/FreeBird)
 ## [Snapshots](https://github.com/TuxVinyards/qqX/wiki/Snapshots)
 ## [CLI and Mouse](https://github.com/TuxVinyards/qqX/wiki/Command-line-and-Mouse)
 ## [Development](https://github.com/TuxVinyards/qqX/wiki/Development)
