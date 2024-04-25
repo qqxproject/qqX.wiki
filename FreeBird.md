@@ -6,7 +6,7 @@ IMPORTANT @ 2024/04  quickemu has been undergoing major changes.
 
 - Now features quickemu builtins to give much greater control.
 
-- Maintains quickemu 4.9.2 but gives you the [new Quickemu code,](https://github.com/TuxVinyards/qqX/wiki/FreeBird)  as of Apr 25, which people are starting to download and use.
+- Maintains quickemu 4.9.2 but gives you the [new Quickemu code,](https://github.com/TuxVinyards/quickemu/tree/freebird)  as of Apr 25, which people are starting to download and use.
 
 - The Quickemu CLI and API are basically in place. There are still a few problems to sort with Windows and language support but it [generally works](https://github.com/quickemu-project/quickemu/issues/1113)  for international English. MacOS Sonoma can now be downloaded, with a bit of patience.
 
