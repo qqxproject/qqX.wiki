@@ -14,20 +14,19 @@ Release 1.7 added a development script to qqX.system. Use 'qqX_copy_over' to eas
 
 This script is needed for working on mouse click desktop functions. If you copy this file onto your actual desktop, you can easily switch workspaces and run it when needed. You can also use it to optionally update your installed settings file.
 
+1.8 adds a copy over for the builtins. If make changes to these, you will currently need to use the copy-over even if running the local development qqX. The same basically as the local version will still pick up the main settings. Work in progress ...
+
 ### Testing
 
 qqX has several layers of backup and fail safe, however do backup critical VMs if tinkering with these systems.
 
 Snapshot your VM's and check your work using varying flavours. Indispensable, of course.  It's what this whole project is about :rofl: 
 
-### Roadmap 1.7.02
-
-Add a conf filepath editor/updater for easier moving of VM's between folders
-
 ### Roadmap 1.8  
 
-Some kind of 'community' release/pre-release of quickemu. Something like the relationship of Fedora to Red Hat. 
-Take all the huge stack of PR's that have been made, put them all together and bundle them up, using qqX as a packaging medium.
+Done: Some kind of 'community' release/pre-release of quickemu. :rocket: 
+
+Take the huge stack of PR's that have been made, put them all together and bundle them up, using qqX as a packaging medium.
 
 ### Future
 
