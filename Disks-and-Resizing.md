@@ -1,0 +1,39 @@
+Ideally the Virtual Machine should have been allocated a generous size from the outset. But things aren't always that way ...
+
+Select the VM in the normal way and open the Utils menu [u]
+
+From the settings file:
+
+### SHARED or SECOND DRIVES  
+
+- The Shared drive is a useful when in SDL mode & available to all VMs while a Second drive is a quick way to expand 
+an individual VM's storage. Use Gparted, 'Disks' or similar, inside a VM, to set a file table, format and mount. 
+
+Give SharedDrive *full* location here  eg. ="$Default_VM_Folder/SharedDrive/shared.qcow2"   
+SET SharedDrive_Conf as ="no-shared" IN THE .CONF FILE to individually stop the Shared Drive from loading
+SharedDrive=""
+
+- For WINDOWS, the drive should be set as GPT & formatted as NTFS. The process should carried out by a Linux OS.
+
+- See resize notes for mounting workarounds
+
+- MAC OS older than and including 10.13 Mojave 2018 *might* need a flag IN THE .CONF FILE to stop possible drive conflicts.
+
+Quickemu code has the following note: "VirtIO Block Media doesn't work in High Sierra (at all) or the Mojave (Recovery Image)"
+Development tests with Mojave show both a Shared NTFS and a Second APFS to be working.
+SET MacLegacyDrive as ="true" to load Second Drive (& not Shared) as 'ide-hd' instead of 'virtio-blk-pci'
+SharedDrive always loads as 'virtio-blk-pci'   See https://en.wikipedia.org/wiki/MacOS_version_history
+
+- qqX adds SecondDrives to the .CONF FILE, eg as ="Windows-11/storage.qcow2" 
+
+### RESIZING
+
+Use the [disk] option to resize.  
+
+- Second drives should be followed up by adjustments using Gparted from inside the Linux VM. 
+
+Gparted will auto-detect the change in envelope size and auto offer to 'fix' things.  KDE partition manager may not do this and will need the partition deleting in order to reach the new envelope size. This software is not always installed and may need to be added. 
+
+- A workaround for KDE distros can be to copy the disks to a different folder, then mount them as second drives to Gnome based distro. A Live ISO is sufficient, as long as the .conf has been edited. 
+
+- This workaround should function with any main drives too, including Windows.
