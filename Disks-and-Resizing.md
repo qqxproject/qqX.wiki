@@ -37,3 +37,5 @@ Gparted will auto-detect the change in envelope size and auto offer to 'fix' thi
 - A workaround for KDE distros can be to copy the disks to a different folder, then mount them as second drives to Gnome based distro. A Live ISO is sufficient, as long as the .conf has been edited. 
 
 - This workaround should function with any main drives too, including Windows.
+
+By continually pressing the 'esc' key during initial boot, you can access the Tiano boot manager. In theory you should be able to boot from the ISO that is described in the .conf file and that is in the VM folder. _In theory_ ....
