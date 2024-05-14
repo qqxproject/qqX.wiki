@@ -1,5 +1,7 @@
 ## Changes
 
+Other than in the home page news section:
+
 ### 1.7.04
 
 - Adds a few fixes and tweaks for workability with the pending new quickemu release
