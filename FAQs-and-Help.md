@@ -30,7 +30,11 @@ See <https://github.com/quickemu-project/quickemu/issues/938>
 
 ### MacOS hangs when running the setup
 
-This a normal common event.  Expect delays.  The setup can often just sit there and appear to be doing nothing.  
+This has been a common event. The setup often used to just sit there and appear to be doing nothing.  
+
+Recent improvements have changed things.  At 2024/05 this is still slightly a work in progress.
+
+See https://github.com/quickemu-project/quickemu/issues/1114#issuecomment-2115516935
 
 Apple don't make it easy for anyone setting up a 'Hackintosh' whether virtual or otherwise.  
 
@@ -43,8 +47,6 @@ Apple can see that you are running 'virtio' drivers. They know that you are runn
 The only developers that Apple seem to want are the ones wanting to play along with Apple selling product to people inside their walled garden, from which they take a percentage. 
 
 The idea of developers producing free open source software for Mac users is not actively encouraged.
-
-See <https://github.com/quickemu-project/quickemu/issues/937>
 
 ### SDL vs Spicy 
 
