@@ -3,6 +3,7 @@
 ## [FAQs and Help](https://github.com/TuxVinyards/qqX/wiki/FAQs-and-Help) 
 ## [Updates](https://github.com/TuxVinyards/qqX/wiki/Updates)
 ## [FreeBird](https://github.com/TuxVinyards/qqX/wiki/FreeBird)
+## [MacOS](https://github.com/TuxVinyards/qqX/wiki/Mac-OS)
 ## [Snapshots](https://github.com/TuxVinyards/qqX/wiki/Snapshots)
 ## [Disks and Resizing](https://github.com/TuxVinyards/qqX/wiki/Disks-and-Resizing)
 ## [CLI and Mouse](https://github.com/TuxVinyards/qqX/wiki/Command-line-and-Mouse)
