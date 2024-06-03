@@ -29,3 +29,7 @@ It might be possible to get qqX running on a MacOS host but at this stage the wo
 You can choose between the traditional QuickEmu additive runtime or the new qqX subtractive one, which on Intel tests can be up to 7 times faster ...
 
 See <https://github.com/quickemu-project/quickemu/issues/1114#issuecomment-2129370687>
+
+### QuickEmu notes
+
+See <https://github.com/quickemu-project/quickemu/wiki/03-Create-macOS-virtual-machines>
