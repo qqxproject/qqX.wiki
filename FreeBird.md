@@ -1,29 +1,21 @@
-IMPORTANT @ 2024/04  quickemu has been undergoing major changes.
+## From 2024/04 thru 06, Quickemu has been undergoing major changes. 
 
-### 1.8.03  - Hot Fixes for the pending new quickemu release
+- Although the release numbering may not indicate much change, the differences between Quickemu versions 4.9.2, 4.9.3, 4.9.4 and 4.9.5 are sizeable and significant. These include changes to the general commands, the API and the overall capabilities.
 
-- Now features quickemu builtins to give much greater control.
+TO KEEP qqX STABLE, built-in releases were introduced from qqX version 1.8 onwards.
+All of these are essentially identical to the official code and checked as working.
 
-- Maintains quickemu 4.9.2 but gives you the [new Quickemu code,](https://github.com/TuxVinyards/quickemu/tree/freebird)  as of Apr 25, which people are starting to download and use.
+- qqX built-in code may be viewed here as [quickemu branches](https://github.com/TuxVinyards/quickemu/branches)
 
-- The Quickemu CLI and API are basically in place. There are still a few problems to sort with Windows and language support but it [generally works](https://github.com/quickemu-project/quickemu/issues/1113)  for international English. MacOS Sonoma can now be downloaded, with a [bit of patience.](https://github.com/TuxVinyards/qqX/wiki/FAQs-and-Help#macos-hangs-when-running-the-setup)
+### 1.8.07 built-ins
 
-- Testing for qqX has carried out so far on Fedora 40, Arch and different Ubuntu flavors.
+HomeBird: based on Quickemu and Quickget code from May 2nd.
 
-- Fixes have been made for spidering of home pages and reporting of updates.
+FreeBird: based on Quickemu from May 2nd but with end of May MacOS tweaks and Quickget from pre-release 4.9.5 main branch
 
-### From the settings file
+FreeSpirit: has the newer 4.9.5 code for Quickemu as well as the FreeBird changes.
 
-
-TO KEEP qqX STABLE, built-in releases are being introduced from qqX version 1.8 onwards.
-These are essentially identical to the official releases, except for changes to the version number, for identification purposes.
-
-
-Quickemu is a good project but it has suffered recently from an intermittent maintenance cycle with short notice releases and often months long periods of community-only activity.
-
-2024/04 IS HOPEFULLY A TURNING POINT. It comes at the end of what was a frustratingly long period for many people, during which fixes and features from the quickemu community had accumulated and sat there waiting to be merged.
-
-The idea is to REMAIN CLOSELY CONNECTED TO THE QUICKEMU SOURCE but to protect qqX from any unexpected API or code changes, and to have the possibility, if needed or wished, of allowing in selected pre-release community contributions.
+For the MacOS tweaks see [here](https://github.com/TuxVinyards/quickemu/commit/174232ceb244dd883b27b811a4893bd1fe4cb777) and [here](https://github.com/quickemu-project/quickemu/issues/1114#issuecomment-2129370687)
 
 ### Named versions are generally as follows: 
 
@@ -41,4 +33,6 @@ Custom/Dev - Your own customised or development version.  See the notes towards 
 
 'FreeBird' is default ...  'System' must be manually set.
 
+
+The idea is to REMAIN CLOSELY CONNECTED TO THE QUICKEMU SOURCE but to protect qqX from any unexpected API or code changes, and to have the possibility, if needed or wished, of allowing in selected pre-release community contributions.
 
