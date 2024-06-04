@@ -2,6 +2,16 @@
 
 Other than in the home page news section:
 
+### 1.8.07 built-ins
+
+HomeBird: based on Quickemu and Quickget code from May 2nd.
+
+FreeBird: based on Quickemu from May 2nd but with end of May MacOS tweaks and Quickget from pre-release 4.9.5 main branch
+
+FreeSpirit: has the newer 4.9.5 code for Quickemu as well as the FreeBird changes.
+
+For the MacOS tweaks see [here](https://github.com/TuxVinyards/quickemu/commit/174232ceb244dd883b27b811a4893bd1fe4cb777) and [here](https://github.com/quickemu-project/quickemu/issues/1114#issuecomment-2129370687)
+
 ### 1.7.04
 
 - Adds a few fixes and tweaks for workability with the pending new quickemu release
