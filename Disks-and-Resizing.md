@@ -41,3 +41,9 @@ Gparted will auto-detect the change in envelope size and auto offer to 'fix' thi
 By continually pressing the 'esc' key during initial boot, you can access the Tiano boot manager. In theory you should be able to boot from the ISO that is described in the .conf file and that is in the VM folder. _In theory_ ....
 
 An in-menu ISO boot should be possible from version 1.9
+
+### Other Tools
+
+Release 1.1.05, added an extra layer of qemu-img disk health checks to the disk info function.
+
+![disk error alert crop](https://github.com/TuxVinyards/qqX/assets/3956806/7edf972c-3c18-4f33-8096-2c1cbc5ba4f5)
