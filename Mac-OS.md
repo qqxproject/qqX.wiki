@@ -47,6 +47,14 @@ An allocation of 256MB is made in the latest Quickemu code but MacOS reports a v
 
 See <https://github.com/quickemu-project/quickemu/wiki/03-Create-macOS-virtual-machines>
 
+### Hackintosh
+
+Quickemu support of MacOS is aimed at developers. Differently to Microsoft who actively supply setups for developers to test and run as VM's, Apple don't make it easy for anyone setting up a 'Hackintosh' whether virtual or otherwise. 
+
+The whole running of MacOS is a bit of a legal grey area.  There's plenty of discussion on the web on the topic. The EULA says you shouldn't install MacOS on non-Apple hardware. But the EULA is not a legal document ...
+
+Apple can see that you are running a virtual machine. But instead of being up-front about things, they seem to quietly leave obstacles that only developers can manage to circumvent as an attempt to promote general public hardware sales ....
+
 ## Installation walk-through
 
 ### The following screenshots are from Sonoma 14.5, the early May release without the problems, and is much the same for Ventura:
