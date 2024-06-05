@@ -30,7 +30,7 @@ You will always be asked to confirm before proceeding.
 
 One of the really useful features of qqX snapshot functions is _series_ deletion.  At the command line, with plain quickemu, each and every snapshot must be individually specified by its exact name and you have to wait, sometimes a minute or two, before issuing the next command as well.
 
-This doesn't happen with qqX. Simply type 'sd' and select the name or the range of names that you want removing.
+With qqX, simply type 'sd' and select the name or the range of names that you want removing:
 
 ![snap-delete-sequence](https://github.com/TuxVinyards/qqX/assets/3956806/9bbb00f5-f8b8-476d-b408-d24123e3b027)
 
