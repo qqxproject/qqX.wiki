@@ -48,7 +48,7 @@ You can also open a terminal in the release folder & type `./qqX_setup_and_insta
 
 If you have downloaded both named files from the release tab, you can check the download by opening a terminal in the release's download folder and typing `sha256sum -c qqX-` "tab-key" `.s` "tab-key".
 
-All folders can be easily moved around, _but_ make sure that they have their .conf file next to them. And make sure the _config internals_ point correctly. 
+All folders can be easily moved around, _but_ make sure that they have their .conf file next to them. And make sure the _config internals_ point correctly. From version 1.7 onwards, there is now a handy move and rename tool to make this even easier still.
 
 Multiple folders can help organise your distros. You can edit which VMs to show first in the general settings.
 
