@@ -96,9 +96,9 @@ Installation is nearing the end when the 'ramrod' screen appears.
 
 ![stage5-setup-later](https://github.com/TuxVinyards/qqX/assets/3956806/4e8262f0-51aa-42f5-84a0-fa1b319548c9)
 
-![stage6-setup-display-advanced](https://github.com/TuxVinyards/qqX/assets/3956806/c559ed87-1694-4c39-9f21-3dfa830a857e)
+![stage6-setup-display-advanced](https://github.com/TuxVinyards/qqX/assets/3956806/c3f51734-40e0-4c74-8801-e06cf82bacb2)
 
-![stage7-imac-pro](https://github.com/TuxVinyards/qqX/assets/3956806/416c83f8-772d-443e-8506-e35e8097336a)
+![stage7-imac-pro](https://github.com/TuxVinyards/qqX/assets/3956806/afb8814b-5e84-4a5e-a685-83f0f68cbf00)
 
 If you are only presented with DVD player type icons, this means that installer is not loading.  This can be due to the Qemu CPU configuration.  Different variations are included via the different qqX builtins. You can also export a builtin for use as 'Custom' and individually edit CPU setup as well.
 
