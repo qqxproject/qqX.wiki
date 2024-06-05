@@ -30,23 +30,10 @@ See <https://github.com/quickemu-project/quickemu/issues/938>
 
 ### MacOS hangs when running the setup
 
-This has been a common event. The setup often used to just sit there and appear to be doing nothing.  
+This _has been_ a common event. The setup often used to just sit there and appear to be doing nothing.  
 
-Recent improvements have changed things.  At 2024/05 this is still slightly a work in progress.
+Recent improvements have changed things. See the MacOS wiki page.
 
-See https://github.com/quickemu-project/quickemu/issues/1114#issuecomment-2115516935
-
-Apple don't make it easy for anyone setting up a 'Hackintosh' whether virtual or otherwise.  
-
-The whole of running MacOS is a bit of a legal grey area.  There's plenty of discussion on the web on the topic. The EULA says you shouldn't install MacOS on non-Apple hardware. But the EULA is not a legal document ...
-
-Microsoft are quite happy to supply limited 30 day setups for developers to test with, and to allow developers to go on and register these versions, even as VM's.
-
-Apple can see that you are running 'virtio' drivers. They know that you are running a virtual machine. But instead of being up-front about things, they seem to have quietly taken the approach that putting up obstacles that only developers can manage to circumvent as a way of limiting down VM usage and promoting hardware sales. 
-
-The only developers that Apple seem to want are the ones wanting to play along with Apple selling product to people inside their walled garden, from which they take a percentage. 
-
-The idea of developers producing free open source software for Mac users is not actively encouraged.
 
 ### SDL vs Spicy 
 
