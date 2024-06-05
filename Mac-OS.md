@@ -6,7 +6,7 @@ MacOS is now much faster and much improved too. Both in qqX and in with Quickemu
 
 ### Guest Installation 
 
-Sonoma 14.4 used to install directly. The 14.5 release at the end of May is causing problems. You are recommended to install Ventura and then upgrade. 
+Sonoma 14.4 and 14.5 used to install directly. The release at the end of May is causing problems. You are recommended to install Ventura and then upgrade. 
 
 Follow up with the qqX re-namer which will auto configure your settings.
 
@@ -39,7 +39,6 @@ At the Mac terminal type 'bash' to change from 'zsh'. This test may be used for 
 ```
 time for i in {1..10000} ; do  bc <<< "scale=10; $i*22/7" ; done
 ```
-
 ### Graphics memory
 
 An allocation of 256MB is made in the latest Quickemu code but MacOS reports a very low usage as only basic methods are possible, currently.
@@ -47,5 +46,64 @@ An allocation of 256MB is made in the latest Quickemu code but MacOS reports a v
 ### QuickEmu notes
 
 See <https://github.com/quickemu-project/quickemu/wiki/03-Create-macOS-virtual-machines>
+
+## Installation walk-through
+
+### The following screenshots are from Sonoma 14.5, the early May release without the problems, and is much the same for Ventura:
+
+
+![stage1](https://github.com/TuxVinyards/qqX/assets/3956806/34c20f99-f20e-462c-8699-131abd58fd0b)
+
+![stage1b](https://github.com/TuxVinyards/qqX/assets/3956806/96179815-f333-4103-9060-e2951e8cccfd)
+
+![stage1c](https://github.com/TuxVinyards/qqX/assets/3956806/a131706b-b608-4649-bc26-a3b65fdb9aa2)
+
+![stage1d](https://github.com/TuxVinyards/qqX/assets/3956806/5d4162cc-1153-4c22-bb6a-192daa82a67e)
+
+![stage1e](https://github.com/TuxVinyards/qqX/assets/3956806/79c7b8f9-b950-4b04-92a7-6d460a2a7c83)
+
+![stage1f](https://github.com/TuxVinyards/qqX/assets/3956806/322fbaf0-80ce-45d1-a4b3-5cc28f4cb240)
+
+![stage1g](https://github.com/TuxVinyards/qqX/assets/3956806/dc2e5aa1-55a0-4e3f-91bf-c11685e11cce)
+
+The initial 2hr32m time will quickly drop after only a couple of minutes to 33m and then after a couple of minutes more down to 12.
+
+Times from a typical mid range 6 core series 11 Intel processor.
+
+![stage1h](https://github.com/TuxVinyards/qqX/assets/3956806/2c4ebc0d-edc7-40e7-8743-0eea2ee617b1)
+
+![stage1i](https://github.com/TuxVinyards/qqX/assets/3956806/cf84ca8b-5e16-481d-80dd-8fbc2dc8ba87)
+
+![stage1j](https://github.com/TuxVinyards/qqX/assets/3956806/0454c9ec-9446-4832-98b1-fcf03adcd892)
+
+Reboots will present this screen a couple of times.  Select the installer again.  
+
+On the next occasion you should see the option for the new drive. As previously, the '29mins' screen will reduce more quickly than reported.
+
+![stage2](https://github.com/TuxVinyards/qqX/assets/3956806/59aa2d0b-21c8-4f5f-a53b-399325684491)
+
+![stage2b](https://github.com/TuxVinyards/qqX/assets/3956806/06adb7c3-2af4-47c2-8ada-0edee862c578)
+
+![stage3](https://github.com/TuxVinyards/qqX/assets/3956806/2493e5f2-0c6b-4b1a-a038-a130ee76629d)
+
+Installation is nearing the end when the 'ramrod' screen appears.
+
+![stage3-ramrod](https://github.com/TuxVinyards/qqX/assets/3956806/09e8952e-65f5-4a0e-a5f2-a2cdea5eea7d)
+
+![stage4-main](https://github.com/TuxVinyards/qqX/assets/3956806/e844290a-cf15-4dde-a5d4-6284d0782ff5)
+
+![stage5](https://github.com/TuxVinyards/qqX/assets/3956806/e5c6bb2a-89ad-4d46-a681-18c4e749940c)
+
+![stage5-setup-later](https://github.com/TuxVinyards/qqX/assets/3956806/4e8262f0-51aa-42f5-84a0-fa1b319548c9)
+
+![stage6-setup-display-advanced](https://github.com/TuxVinyards/qqX/assets/3956806/c559ed87-1694-4c39-9f21-3dfa830a857e)
+
+![stage7-imac-pro](https://github.com/TuxVinyards/qqX/assets/3956806/416c83f8-772d-443e-8506-e35e8097336a)
+
+If you are only presented with DVD player type icons, this means that installer is not loading.  This can be due to the Qemu CPU configuration.  Different variations are included via the different qqX builtins. You can also export a builtin for use as 'Custom' and individually edit CPU setup as well.
+
+Multiple configuration tests have failed to boot the end of May Sonoma download installer ...  As initially recommended, install Ventura and then upgrade. Follow up with the qqX re-namer which will auto configure your settings.
+
+![mac-dvd-icon](https://github.com/TuxVinyards/qqX/assets/3956806/41f50f26-0054-4fa6-ab4f-e1dc2bd19392)
 
 
