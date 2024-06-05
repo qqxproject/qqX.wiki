@@ -16,7 +16,7 @@ qqX built-ins will default to a Skylake Xeon Virtual CPU.  This is [the only CPU
 
 You should expect a few restarts and to re-initialize the Mac installer a couple of times but long hangs shouldn't now happen.
 
-![sonoma-display](https://github.com/TuxVinyards/qqX/assets/3956806/e7b6c410-c0a7-4796-b116-0cb35ec4ce6e)
+![sonoma-display2](https://github.com/TuxVinyards/qqX/assets/3956806/6a8656e8-0a70-4fc1-9444-41fcf7eca2c7)
 
 Improvements with Quickemu have been translated to qqX and the display is now much better.
 
