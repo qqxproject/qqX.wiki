@@ -8,8 +8,6 @@ When making clones of the repo to your local machine, you can easily run any new
 
 By default, a local script will pick up the main settings file at `~/.qqX` and automatically locate all your installed VMs.
 
-It has recently been noticed that Gnome Text editor adds a lot of between line space. What used to be called 'leading'. `"editor.lineHeight": 1.6` should be now added to VS code configs to replicate more how general users might see code and to avoid too much empty space. This is not the case with all editors, for example 'Pluma' so greater that 1.6 max, to avoid giving over compacted views to others.
-
 ### Helper script 
 
 Release 1.7 added a development script to qqX.system. Use 'qqX_copy_over' to easily update desktop installed versions of qqX with modified scripts and settings from your source folder. Edit the script to where your source is ...
@@ -42,3 +40,19 @@ Explore Windows WSL Hosting.  Mac Hosting may need too much work ... ??
 Conversion between gnome boxes and other libVirt based Qemu VM's and quickemu is possibly on the the todo list
 
 @HikariKnight has expressed interest in getting [quickpassthrough](https://github.com/HikariKnight/quickpassthrough) integrated
+
+
+### Code editor
+
+We all have our favourite editors, the tools that we are used to.  But while any basic text editor can be used to view the code, something like 'VS Code' is recommended, if only for the fact that it has Shellcheck as an optional builtin.  
+
+<https://github.com/vscode-shellcheck/vscode-shellcheck>
+
+It has recently been noticed that Gnome Text editor adds a lot of space between lines. What used to be called 'leading'. The use of `"editor.lineHeight": 1.6` in VS code configs can help replicate more how general users might see code and help avoid too much empty space. This is not the case with all editors, for example 'Pluma', so no greater than 1.5 or 1.6 max, to avoid giving over compacted views to others.
+
+Other useful VS Code extensions:
+
+<https://marketplace.visualstudio.com/items?itemName=jannek-aalto.shell-function-outline>
+
+<https://marketplace.visualstudio.com/items?itemName=AiryShift.spaces-inside-braces>
+
