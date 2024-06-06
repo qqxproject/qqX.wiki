@@ -14,9 +14,7 @@ Release 1.7 added a development script to qqX.system. Use 'qqX_copy_over' to eas
 
 This script is needed for working on mouse click desktop functions. If you copy this file onto your actual desktop, you can easily switch workspaces and run it when needed. You can also use it to optionally update your installed settings file.
 
-1.8 adds a copy over for the builtins. If make changes to these, you will currently need to use the copy-over even if running the local development qqX. The same basically as the local version will still pick up the main settings. 
-
-Work in progress ...  (now updated in 1.8.07) 
+1.8 adds a copy over for the builtins so that mouse started actions will pick up this code too.
 
 ### Testing
 
