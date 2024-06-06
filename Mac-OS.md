@@ -1,16 +1,14 @@
-## qqX 1.8.07
+## MacOS is now much faster and much improved.
 
-Adds new built-ins and consolidates the raft of tweaks and adjustments to handle all the new Quickemu code
-
-MacOS is now much faster and much improved too. Both in qqX and in with Quickemu.
+New work has been done on Quickemu and qqX 1.8.07 adds further tweaks and adjustments.
 
 ### Guest Installation 
 
-Sonoma 14.4 and 14.5 used to install directly. The release at the end of May is causing problems. You are recommended to install Ventura and then upgrade. 
+You are recommended to install Ventura and then upgrade. The latest Sonoma 14.5 [release](https://developer.apple.com/documentation/macos-release-notes) runs without problem but the installer now doesn't.
 
 Follow up with the qqX re-namer which will auto configure your settings.
 
-Only Ventura and Sonoma are supported by Homebrew.
+Both Ventura and Sonoma are supported by [Homebrew](https://brew.sh) for added extras such as the latest version of Bash and Qemu.
 
 qqX built-ins will default to a Skylake Xeon Virtual CPU.  This is [the only CPU](https://en.wikipedia.org/wiki/IMac_Pro#Technical_specifications) that is officially supported by Apple across the available versions.
 
@@ -26,7 +24,7 @@ Whether, when, how [MacOS 15](https://www.reddit.com/r/hackintosh/comments/1d8eu
 
 The 4.9.5 quickemu code has been developed with MacOS host in mind. Decisions were made to use Haswell or 'host' pass-through. At the time of writing, this is still work in progress which may change.
 
-It might be possible to get qqX running on a MacOS host but at this stage the work involved appears to be prohibitive. 
+Running qqX on a MacOS host may be possible in the future. There are on-going developments with Quickemu running on Arm hosts.
 
 ### CPU
 
@@ -34,14 +32,14 @@ You can choose between the traditional QuickEmu additive runtime or the new qqX 
 
 See <https://github.com/quickemu-project/quickemu/issues/1114#issuecomment-2129370687>
 
-At the Mac terminal type 'bash' to change from 'zsh'. This test may be used for speed comparison:
+This test may be used for speed comparison. At the Mac terminal type 'bash' to change from 'zsh'.
 
 ```
 time for i in {1..10000} ; do  bc <<< "scale=10; $i*22/7" ; done
 ```
-### Graphics memory
+### Graphics
 
-An allocation of 256MB is made in the latest Quickemu code but MacOS reports a very low usage as only basic methods are possible, currently.
+A new selection of display sizes are now possible. An allocation of 256MB is made in the latest Quickemu code.
 
 ### QuickEmu notes
 
@@ -49,7 +47,7 @@ See <https://github.com/quickemu-project/quickemu/wiki/03-Create-macOS-virtual-m
 
 ### Hackintosh
 
-Quickemu support of MacOS is aimed at developers. Differently to Microsoft who actively supply setups for developers to test and run as VM's, Apple don't make it easy for anyone setting up a 'Hackintosh' whether virtual or otherwise. 
+Differently to Microsoft who even supply setups for developers to test and run as VM's, Apple don't make it easy for anyone setting up a 'Hackintosh' whether virtual or otherwise. 
 
 The whole running of MacOS is a bit of a legal grey area.  There's plenty of discussion on the web on the topic. The EULA says you shouldn't install MacOS on non-Apple hardware. But the EULA is not a legal document ...
 
@@ -57,8 +55,11 @@ Apple can see that you are running a virtual machine. But instead of being up-fr
 
 ## Installation walk-through
 
-### The following screenshots are from Sonoma 14.5, the early May release without the problems, and is much the same for Ventura:
+### The following screenshots are from the early May Sonoma 14.5 release. The one without the problems. 
 
+The procedure is much the same for Ventura.
+
+### Stage 1
 
 ![stage1](https://github.com/TuxVinyards/qqX/assets/3956806/34c20f99-f20e-462c-8699-131abd58fd0b)
 
@@ -74,29 +75,35 @@ Apple can see that you are running a virtual machine. But instead of being up-fr
 
 ![stage1g](https://github.com/TuxVinyards/qqX/assets/3956806/dc2e5aa1-55a0-4e3f-91bf-c11685e11cce)
 
+![stage1h](https://github.com/TuxVinyards/qqX/assets/3956806/2c4ebc0d-edc7-40e7-8743-0eea2ee617b1)
+
 The initial 2hr32m time will quickly drop after only a couple of minutes to 33m and then after a couple of minutes more down to 12.
 
 Times from a typical mid range 6 core series 11 Intel processor.
-
-![stage1h](https://github.com/TuxVinyards/qqX/assets/3956806/2c4ebc0d-edc7-40e7-8743-0eea2ee617b1)
 
 ![stage1i](https://github.com/TuxVinyards/qqX/assets/3956806/cf84ca8b-5e16-481d-80dd-8fbc2dc8ba87)
 
 ![stage1j](https://github.com/TuxVinyards/qqX/assets/3956806/0454c9ec-9446-4832-98b1-fcf03adcd892)
 
+### Stage 2
+
+![stage2](https://github.com/TuxVinyards/qqX/assets/3956806/59aa2d0b-21c8-4f5f-a53b-399325684491)
+
 Reboots will present this screen a couple of times.  Select the installer again.  
 
 On the next occasion you should see the option for the new drive. As previously, the '29mins' screen will reduce more quickly than reported.
 
-![stage2](https://github.com/TuxVinyards/qqX/assets/3956806/59aa2d0b-21c8-4f5f-a53b-399325684491)
-
 ![stage2b](https://github.com/TuxVinyards/qqX/assets/3956806/06adb7c3-2af4-47c2-8ada-0edee862c578)
+
+### Stage 3
 
 ![stage3](https://github.com/TuxVinyards/qqX/assets/3956806/2493e5f2-0c6b-4b1a-a038-a130ee76629d)
 
 Installation is nearing the end when the 'ramrod' screen appears.
 
 ![stage3-ramrod](https://github.com/TuxVinyards/qqX/assets/3956806/09e8952e-65f5-4a0e-a5f2-a2cdea5eea7d)
+
+### Stage 4 to 7
 
 ![stage4-main](https://github.com/TuxVinyards/qqX/assets/3956806/e844290a-cf15-4dde-a5d4-6284d0782ff5)
 
@@ -108,10 +115,19 @@ Installation is nearing the end when the 'ramrod' screen appears.
 
 ![stage7-imac-pro](https://github.com/TuxVinyards/qqX/assets/3956806/afb8814b-5e84-4a5e-a685-83f0f68cbf00)
 
+### Trouble Shooting
+
 If you are only presented with DVD player type icons, this means that installer is not loading.  This can be due to the Qemu CPU configuration.  Different variations are included via the different qqX builtins. You can also export a builtin for use as 'Custom' and individually edit CPU setup as well.
 
 Multiple configuration tests have failed to boot the end of May Sonoma download installer ...  As initially recommended, install Ventura and then upgrade. Follow up with the qqX re-namer which will auto configure your settings.
 
 ![mac-dvd-icon](https://github.com/TuxVinyards/qqX/assets/3956806/41f50f26-0054-4fa6-ab4f-e1dc2bd19392)
+
+### Terminal settings
+
+![sonoma-term-settings-at-top](https://github.com/TuxVinyards/qqX/assets/3956806/efad0545-ae67-4920-b2ca-16a96f471c58)
+
+Controls for terminal fonts and appearance are on the top bar when the terminal is active.
+
 
 
