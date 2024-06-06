@@ -79,9 +79,9 @@ The procedure is much the same for Ventura.
 
 The initial 2hr32m time will quickly drop after only a couple of minutes to 33m and then after a couple of minutes more down to 12.
 
-Times from a typical mid range 6 core series 11 Intel processor.
-
 ![stage1i](https://github.com/TuxVinyards/qqX/assets/3956806/cf84ca8b-5e16-481d-80dd-8fbc2dc8ba87)
+
+Times are from a typical mid-range 6 core series 11 Intel processor.
 
 ![stage1j](https://github.com/TuxVinyards/qqX/assets/3956806/0454c9ec-9446-4832-98b1-fcf03adcd892)
 
@@ -91,9 +91,11 @@ Times from a typical mid range 6 core series 11 Intel processor.
 
 Reboots will present this screen a couple of times.  Select the installer again.  
 
-On the next occasion you should see the option for the new drive. As previously, the '29mins' screen will reduce more quickly than reported.
+As previously, the '29mins' screen will reduce more quickly than reported.
 
 ![stage2b](https://github.com/TuxVinyards/qqX/assets/3956806/06adb7c3-2af4-47c2-8ada-0edee862c578)
+
+On the next occasion you should see the option for the new drive. 
 
 ### Stage 3
 
