@@ -35,7 +35,7 @@ Snapshot your VM's and check your work using varying flavours. Indispensable, of
 
 ### Future
 
-Explore Windows WSL Hosting.  Mac Hosting may need too much work ... ??
+Explore Windows WSL Hosting.  Mac Hosting, if possible ?? 
 
 Conversion between gnome boxes and other libVirt based Qemu VM's and quickemu is possibly on the the todo list
 
