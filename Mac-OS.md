@@ -105,7 +105,7 @@ Installation is nearing the end when the 'ramrod' screen appears.
 
 ![stage3-ramrod](https://github.com/TuxVinyards/qqX/assets/3956806/09e8952e-65f5-4a0e-a5f2-a2cdea5eea7d)
 
-### Stage 4 to 7
+### Stages 4 to 7
 
 ![stage4-main](https://github.com/TuxVinyards/qqX/assets/3956806/e844290a-cf15-4dde-a5d4-6284d0782ff5)
 
@@ -119,7 +119,7 @@ Installation is nearing the end when the 'ramrod' screen appears.
 
 ### Trouble Shooting
 
-If you are only presented with DVD player type icons, this means that installer is not loading.  This can be due to the Qemu CPU configuration.  Different variations are included via the different qqX builtins. You can also export a builtin for use as 'Custom' and individually edit CPU setup as well.
+If you are only presented with DVD player type icons, this means that installer is not loading.  This can be due to the Qemu CPU configuration.  Different variations are included via the different qqX builtins. You can also export a builtin for use as 'Custom' and individually edit CPU setup as well. See the notes at the end of the qqX settings file.
 
 Multiple configuration tests have failed to boot the end of May Sonoma download installer ...  As initially recommended, install Ventura and then upgrade. Follow up with the qqX re-namer which will auto configure your settings.
 
