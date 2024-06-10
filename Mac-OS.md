@@ -55,7 +55,7 @@ sysctl -a | grep machdep.cpu | grep features | tr ' ' '\n' | grep -v features | 
 
 ### Graphics
 
-A new selection of display sizes are now possible. An allocation of 256MB is made in the latest Quickemu code.
+A new selection of display sizes are now possible. The MacOS reportage of very little memory usage may be ignored. An allocation of 256MB is made in the latest Quickemu code.
 
 ### QuickEmu notes
 
