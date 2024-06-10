@@ -37,6 +37,22 @@ This test may be used for speed comparison. At the Mac terminal type 'bash' to c
 ```
 time for i in {1..10000} ; do  bc <<< "scale=10; $i*22/7" ; done
 ```
+### Checking the CPU capabilities
+
+On your Host terminal, paste or type:
+
+``` 
+lscpu | grep -i flags | cut -d ':' -f 2- | tr ' ' '\n' | sort | cat -s | column 
+```
+
+On the Mac VM, open a terminal, type `bash` and `enter` to switch to bash
+
+Type or open this wiki in safari and copy/paste:
+
+``` 
+sysctl -a | grep machdep.cpu | grep features | tr ' ' '\n' | grep -v features | sort | column
+```
+
 ### Graphics
 
 A new selection of display sizes are now possible. An allocation of 256MB is made in the latest Quickemu code.
