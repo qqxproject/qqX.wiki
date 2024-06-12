@@ -12,7 +12,9 @@ All of these are essentially identical to the official code and checked as worki
 
 ## OPTIONS
 
-- System     - The latest official quickemu release, as it is on the system. Use with caution, new releases may have problems.
+- System     - The latest official quickemu release, as it is on the system.
+
+Use with caution, new releases may have problems so 'System' must be manually set and 'FreeBird' is default.
 
 ### Builtins: 
 
@@ -24,15 +26,9 @@ All of these are essentially identical to the official code and checked as worki
 
 - FreeSpirit - An alternative A/B FreeBird variant, or as FreeBird but more spirited. Possibly based on official pre-release. May contain newer ideas and fixes if they are expected to be stable.
 
-
-### Defaults:
-
-'FreeBird' is default ...  'System' must be manually set.
-
 - Custom/Dev - Your own customised or development version.  See the notes towards the end of the settings file.
 
-The idea is to REMAIN CLOSELY CONNECTED TO THE QUICKEMU SOURCE but to protect qqX from any unexpected API or code changes, and to have the possibility, if needed or wished, of allowing in selected pre-release community contributions.
-
+The idea is to REMAIN CLOSELY CONNECTED TO THE QUICKEMU SOURCE but to protect qqX from any unexpected API or code changes. Also to have the possibility of allowing in selected pre-release community contributions as and when needed or wanted. 
 
 ### 1.8.07 built-ins
 
