@@ -1,6 +1,6 @@
 ## From 2024/04 thru 06, Quickemu has been undergoing major changes. 
 
-- Although the release numbering may not indicate much change, the differences between Quickemu versions 4.9.2, 4.9.3, 4.9.4 and 4.9.5 are sizeable and significant. These include changes to the general commands, the API and the overall capabilities.
+- The differences between Quickemu versions 4.9.2 thru 4.9.5 are sizeable and significant. Although the release numbering may not indicate much, thousands of lines have changed as well as general commands, the API and the overall capabilities ....
 
 TO KEEP qqX STABLE, built-in releases were introduced from qqX version 1.8 onwards.
 All of these are essentially identical to the official code and checked as working.
@@ -17,7 +17,7 @@ FreeSpirit: has the newer 4.9.5 code for Quickemu as well as the FreeBird change
 
 For the MacOS tweaks see [here](https://github.com/TuxVinyards/quickemu/commit/174232ceb244dd883b27b811a4893bd1fe4cb777) and [here](https://github.com/quickemu-project/quickemu/issues/1114#issuecomment-2129370687)
 
-### Named versions are generally as follows: 
+### Builtins are named as follows: 
 
 System     - The latest official quickemu release, as it is on the system. Use with caution, new releases may have problems.
 
