@@ -10,7 +10,7 @@ Follow up with the qqX re-namer which will auto configure your settings.
 
 Both Ventura and Sonoma are supported by [Homebrew](https://brew.sh) for added extras such as the latest version of Bash and Qemu.
 
-qqX built-ins will default to a Skylake Xeon Virtual CPU.  This is [the only CPU](https://en.wikipedia.org/wiki/IMac_Pro#Technical_specifications) that is officially supported by Apple across the available versions.
+qqX built-ins will default to a Skylake Xeon Virtual CPU.  This is [the only Qemu virtual CPU](https://en.wikipedia.org/wiki/IMac_Pro#Technical_specifications) that is officially supported by Apple across the available versions.
 
 You should expect a few restarts and to re-initialize the Mac installer a couple of times but long hangs shouldn't now happen.
 
@@ -18,7 +18,7 @@ You should expect a few restarts and to re-initialize the Mac installer a couple
 
 Improvements with Quickemu have been translated to qqX and the display is now much better.
 
-Whether, when, how [MacOS 15](https://www.reddit.com/r/hackintosh/comments/1d8eu8w/preparing_for_macos_15_or_doomsday) will be installable remains to be seen. Due to be announced by Apple on June 10th. 
+[MacOS 15 Sequoia](https://www.reddit.com/r/MacOS/comments/1dctg5m/macos_sequoia_supported_devices/) should be installable as an upgrade to Sonoma. iMacPro 2017 (aka Skylake Xeon) is still supported. 
 
 ### MacOS Host
 
