@@ -2,11 +2,11 @@
 
 New work has been done on Quickemu and qqX 1.8.07 adds further tweaks and adjustments.
 
-qqX built-ins will default to a [Skylake Xeon](https://github.com/TuxVinyards/quickemu/commit/174232ceb244dd883b27b811a4893bd1fe4cb777) Virtual CPU.  This is [the only CPU](https://en.wikipedia.org/wiki/IMac_Pro#Technical_specifications) that exists in the Qemu virtual CPU options that is officially supported by Apple across the available versions.
+qqX's built-in [code](https://github.com/TuxVinyards/quickemu/commit/174232ceb244dd883b27b811a4893bd1fe4cb777) will default to the Skylake Xeon Virtual CPU.  This is [the only CPU](https://en.wikipedia.org/wiki/IMac_Pro#Technical_specifications) that exists in the Qemu virtual CPU options that is officially supported by Apple across the available versions.
 
 [MacOS 15 Sequoia](https://www.reddit.com/r/MacOS/comments/1dctg5m/macos_sequoia_supported_devices/) should be installable as an upgrade to Sonoma as the iMacPro 2017 (aka Skylake Xeon) is still supported. 
 
-You may download from the [main branch](https://github.com/TuxVinyards/qqX/archive/refs/heads/main.zip) which has now been updated to recognise the name Sequoia. Or the name should be left as Sonoma, until the next qqX release. Quickget should be updated for direct download before long ....
+You may download from the [main branch](https://github.com/TuxVinyards/qqX/archive/refs/heads/main.zip) which has now been updated to recognise the name Sequoia. Or the name should be left as Sonoma, until the next qqX release. Quickget should be updated for direct download before long.
 
 ### Guest Installation 
 
@@ -32,7 +32,7 @@ Running qqX on a MacOS host may be possible in the future. There are on-going de
 
 You can choose between the traditional QuickEmu additive runtime or the new qqX subtractive one, which on Intel tests can be up to 7 times faster ...
 
-See <https://github.com/quickemu-project/quickemu/issues/1114#issuecomment-2129370687>
+See <https://github.com/quickemu-project/quickemu/issues/1114#issuecomment-2129370687> and [code](https://github.com/TuxVinyards/quickemu/commit/174232ceb244dd883b27b811a4893bd1fe4cb777)
 
 This test may be used for speed comparison. At the Mac terminal type 'bash' to change from 'zsh'.
 
