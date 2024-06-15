@@ -6,6 +6,8 @@ qqX built-ins will default to a Skylake Xeon Virtual CPU.  This is [the only CPU
 
 [MacOS 15 Sequoia](https://www.reddit.com/r/MacOS/comments/1dctg5m/macos_sequoia_supported_devices/) should be installable as an upgrade to Sonoma. iMacPro 2017 (aka Skylake Xeon) is still supported. 
 
+But note, if upgrading to Sequoia, the name should be left as Sonoma, until the next qqX release, as the [code](https://github.com/TuxVinyards/quickemu/commit/174232ceb244dd883b27b811a4893bd1fe4cb777) won't recognise Sequoia just yet. 
+
 ### Guest Installation 
 
 You are recommended to install Ventura and then upgrade. The latest Sonoma 14.5 [release](https://developer.apple.com/documentation/macos-release-notes) runs without problem but the installer now doesn't.
