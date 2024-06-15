@@ -4,7 +4,7 @@ New work has been done on Quickemu and qqX 1.8.07 adds further tweaks and adjust
 
 qqX built-ins will default to a Skylake Xeon Virtual CPU.  This is [the only CPU](https://en.wikipedia.org/wiki/IMac_Pro#Technical_specifications) that exists in the Qemu virtual CPU options that is officially supported by Apple across the available versions.
 
-[MacOS 15 Sequoia](https://www.reddit.com/r/MacOS/comments/1dctg5m/macos_sequoia_supported_devices/) should be installable as an upgrade to Sonoma. iMacPro 2017 (aka Skylake Xeon) is still supported. 
+[MacOS 15 Sequoia](https://www.reddit.com/r/MacOS/comments/1dctg5m/macos_sequoia_supported_devices/) should be installable as an upgrade to Sonoma as the iMacPro 2017 (aka Skylake Xeon) is still supported. 
 
 But note, if upgrading to Sequoia, the name should be left as Sonoma, until the next qqX release, as the [code](https://github.com/TuxVinyards/quickemu/commit/174232ceb244dd883b27b811a4893bd1fe4cb777) won't recognise Sequoia just yet. 
 
