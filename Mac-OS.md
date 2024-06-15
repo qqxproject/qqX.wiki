@@ -2,11 +2,11 @@
 
 New work has been done on Quickemu and qqX 1.8.07 adds further tweaks and adjustments.
 
-qqX built-ins will default to a Skylake Xeon Virtual CPU.  This is [the only CPU](https://en.wikipedia.org/wiki/IMac_Pro#Technical_specifications) that exists in the Qemu virtual CPU options that is officially supported by Apple across the available versions.
+qqX built-ins will default to a [Skylake Xeon](https://github.com/TuxVinyards/quickemu/commit/174232ceb244dd883b27b811a4893bd1fe4cb777) Virtual CPU.  This is [the only CPU](https://en.wikipedia.org/wiki/IMac_Pro#Technical_specifications) that exists in the Qemu virtual CPU options that is officially supported by Apple across the available versions.
 
 [MacOS 15 Sequoia](https://www.reddit.com/r/MacOS/comments/1dctg5m/macos_sequoia_supported_devices/) should be installable as an upgrade to Sonoma as the iMacPro 2017 (aka Skylake Xeon) is still supported. 
 
-The name should be left as Sonoma, until the next qqX release, as the [code](https://github.com/TuxVinyards/quickemu/commit/174232ceb244dd883b27b811a4893bd1fe4cb777) won't recognise Sequoia just yet. Or you may download from the [main branch](https://github.com/TuxVinyards/qqX/archive/refs/heads/main.zip) which has now been updated. Quickget should be updated for direct download before long ....
+You may download from the [main branch](https://github.com/TuxVinyards/qqX/archive/refs/heads/main.zip) which has now been updated to recognise the name Sequoia. Or the name should be left as Sonoma, until the next qqX release. Quickget should be updated for direct download before long ....
 
 ### Guest Installation 
 
