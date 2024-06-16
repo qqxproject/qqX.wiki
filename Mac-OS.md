@@ -1,6 +1,6 @@
-## MacOS is now much faster and much improved.
+## Running MacOS is now much faster and much improved.
 
-New work has been done on Quickemu and qqX 1.8.07 adds further tweaks and adjustments.
+Recent work has been done on Quickemu, whilst qqX 1.8.07 adds further tweaks and adjustments.
 
 ### Guest Installation 
 
@@ -21,6 +21,8 @@ You should expect a few restarts and to re-initialize the Mac installer a couple
 ![sonoma-display2](https://github.com/TuxVinyards/qqX/assets/3956806/6a8656e8-0a70-4fc1-9444-41fcf7eca2c7)
 
 Improvements with Quickemu have been translated to qqX and the display is now much better.
+
+Settings > displays > advanced > show resolutions list > show all
 
 ### MacOS Host
 
