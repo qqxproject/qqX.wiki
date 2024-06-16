@@ -2,13 +2,13 @@
 
 New work has been done on Quickemu and qqX 1.8.07 adds further tweaks and adjustments.
 
-[MacOS 15 Sequoia](https://www.reddit.com/r/MacOS/comments/1dctg5m/macos_sequoia_supported_devices/) should be installable as an upgrade to Sonoma as the iMacPro 2017 (aka Skylake Xeon) is still supported. 
-
-You may download from the [main branch](https://github.com/TuxVinyards/qqX/archive/refs/heads/main.zip) which has now been updated to recognise the name Sequoia. Or the name should be left as Sonoma, until the next qqX release. Quickget should be updated for direct download before long.
-
 ### Guest Installation 
 
 You are recommended to install Ventura and then upgrade. The latest Sonoma 14.5 [release](https://developer.apple.com/documentation/macos-release-notes) runs without problem but the installer now doesn't.
+
+[MacOS 15 Sequoia](https://www.reddit.com/r/MacOS/comments/1dctg5m/macos_sequoia_supported_devices/) should be installable as an upgrade to Sonoma as the iMacPro 2017 (aka Skylake Xeon) is still supported. 
+
+If you download qqX from the [main branch](https://github.com/TuxVinyards/qqX/archive/refs/heads/main.zip) this has now been updated to recognise the name Sequoia. Alternatively, just leave the name as Sonoma until the next qqX release. Quickget should be updated for direct download before long.
 
 Follow up with the qqX re-namer which will auto configure your settings.
 
@@ -32,7 +32,7 @@ Running qqX on a MacOS host may be possible in the future. There are on-going de
 
 qqX's built-in [code](https://github.com/TuxVinyards/quickemu/commit/174232ceb244dd883b27b811a4893bd1fe4cb777) will default to the Skylake Xeon Virtual CPU.  This is [the only CPU](https://en.wikipedia.org/wiki/IMac_Pro#Technical_specifications) that exists in the Qemu virtual CPU options that is officially supported by Apple across the available versions.
 
-You can [choose](https://github.com/TuxVinyards/qqX/wiki/FreeBird#options) between the older QuickEmu additive runtime or the new qqX subtractive one, which on Intel tests can be up to 7 times faster ...
+The system QuickEmu additive runtime remains [selectable](https://github.com/TuxVinyards/qqX/wiki/FreeBird#options) but the newer qqX subtractive one is recommended, particularly on Intel where it can be up to 7 times faster ...
 
 See <https://github.com/quickemu-project/quickemu/issues/1114#issuecomment-2129370687> and [code](https://github.com/TuxVinyards/quickemu/commit/174232ceb244dd883b27b811a4893bd1fe4cb777)
 
