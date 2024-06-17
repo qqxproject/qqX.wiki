@@ -6,9 +6,9 @@ Recent work has been done on Quickemu, whilst qqX 1.8.07 adds further tweaks and
 
 You are recommended to install Ventura and then upgrade. The latest Sonoma 14.5 [release](https://developer.apple.com/documentation/macos-release-notes) runs without problem but the installer now doesn't.
 
-[MacOS 15 Sequoia](https://www.reddit.com/r/MacOS/comments/1dctg5m/macos_sequoia_supported_devices/) should be installable as an upgrade to Sonoma as the iMacPro 2017 (aka Skylake Xeon) is still supported. 
+[MacOS 15 Sequoia](https://www.reddit.com/r/MacOS/comments/1dctg5m/macos_sequoia_supported_devices/) should be installable as an upgrade to Sonoma as the iMacPro 2017 (aka Skylake Xeon) is still supported. See the walk-thru [here](macos-15--sequoia)
 
-If you download qqX from the [main branch](https://github.com/TuxVinyards/qqX/archive/refs/heads/main.zip) this has now been updated to recognise the name Sequoia. Alternatively, just leave the name as Sonoma until the next qqX release. Quickget should be updated for direct download before long.
+June 17 2024 qqX adjustments are downloadable from the [main branch](https://github.com/TuxVinyards/qqX/archive/refs/heads/main.zip) This has now been updated for Sequoia by name and for display.  Quickget should be updated for direct download before long.
 
 Follow up with the qqX re-namer which will auto configure your settings.
 
@@ -19,10 +19,6 @@ You should expect a few restarts and to re-initialize the Mac installer a couple
 [Trouble Shooting](#trouble-shooting) notes are at the end of the page.
 
 ![sonoma-display2](https://github.com/TuxVinyards/qqX/assets/3956806/6a8656e8-0a70-4fc1-9444-41fcf7eca2c7)
-
-Improvements with Quickemu have been translated to qqX and the display is now much better.
-
-Settings > displays > advanced > show resolutions list > show all
 
 ### MacOS Host
 
@@ -61,7 +57,17 @@ sysctl -a | grep machdep.cpu | grep features | tr ' ' '\n' | grep -v features | 
 
 ### Graphics
 
-A new selection of display sizes are now possible. The MacOS reportage of very little memory usage may be ignored. An allocation of 256MB is made in the latest Quickemu code.
+Improvements with Quickemu have been translated to qqX and the display is now much better. 
+
+Settings > displays > advanced > show resolutions list > show all
+
+The MacOS reportage of very little memory usage may be ignored. An allocation of 256MB is made in the latest Quickemu code.
+
+Dynamic wallpapers may not be available. 
+
+The June 17 2024 adjustments allow for sizes to be added to the .conf file. A line `MacScreenRes="XxY"` may be used. Standard Stock sizes: 2560x1440  1920x1080  1280x720; Default is 1280x720. 
+
+Mac seems to be able to use 1280 and then takes control of the outcome itself, once set up. Unless it's Sequoia where it needs to be specified in the conf file:
 
 ### QuickEmu notes
 
@@ -138,6 +144,27 @@ Installation is nearing the end when the 'ramrod' screen appears.
 ![stage6-setup-display-advanced](https://github.com/TuxVinyards/qqX/assets/3956806/c3f51734-40e0-4c74-8801-e06cf82bacb2)
 
 ![stage7-imac-pro](https://github.com/TuxVinyards/qqX/assets/3956806/afb8814b-5e84-4a5e-a685-83f0f68cbf00)
+
+### MacOS 15 - Sequoia
+
+The following upgrade may work on Ventura but has only currently been tested on Sonoma:
+
+Boot the MacOS VM.  Open Safari, navigate to here and download the following file. Approximately 15 GiB. 
+
+``` 
+https://swcdn.apple.com/content/downloads/50/33/052-49060-A_SUZPTRSXUG/rshd6um52uzcxnr1u85utqhl124vmsph1c/InstallAssistant.pkg
+
+```
+Using Finder, go to Downloads click on the file. In the dialog choose location as Downloads, then run the application.
+
+It may be advisable to set your display to a default setting starting. Or you may find that adjusting the .conf file, as described in [Graphics](#graphics) above may work.
+
+The usual repeated restarts should be expected.
+
+
+
+
+
 
 ### Trouble Shooting
 
