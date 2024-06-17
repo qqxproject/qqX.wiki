@@ -166,6 +166,8 @@ It may be advisable to set your display to a default setting before starting. Or
 
 The usual repeated restarts, as for the Sonoma walk-thru, should be expected.
 
+![seq-beta-okay](https://github.com/TuxVinyards/qqX/assets/3956806/3afb8f27-d4cd-48d2-83aa-05e1d4db87e3)
+
 ## Trouble Shooting
 
 If you are only presented with DVD player type icons, this means that installer is not loading.  This can be due to the Qemu CPU configuration.  Different variations are included via the different qqX builtins. You can also export a builtin for use as 'Custom' and individually edit CPU setup as well. See the notes at the end of the qqX settings file.
