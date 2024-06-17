@@ -6,7 +6,7 @@ Recent work has been done on Quickemu, whilst qqX 1.8.07 adds further tweaks and
 
 You are recommended to install Ventura and then upgrade. The latest Sonoma 14.5 [release](https://developer.apple.com/documentation/macos-release-notes) runs without problem but the installer now doesn't.
 
-[MacOS 15 Sequoia](https://www.reddit.com/r/MacOS/comments/1dctg5m/macos_sequoia_supported_devices/) should be installable as an upgrade to Sonoma as the iMacPro 2017 (aka Skylake Xeon) is still supported. See the walk-thru [here](#macos-15--sequoia)
+[MacOS 15 Sequoia](https://www.reddit.com/r/MacOS/comments/1dctg5m/macos_sequoia_supported_devices/) should be installable as an upgrade to Sonoma as the iMacPro 2017 (aka Skylake Xeon) is still supported. See the walk-thru [here](#macos-15-sequoia)
 
 June 17 2024 qqX adjustments are downloadable from the [main branch](https://github.com/TuxVinyards/qqX/archive/refs/heads/main.zip) This has now been updated for Sequoia by name and for display.  Quickget should be updated for direct download before long.
 
@@ -145,7 +145,7 @@ Installation is nearing the end when the 'ramrod' screen appears.
 
 ![stage7-imac-pro](https://github.com/TuxVinyards/qqX/assets/3956806/afb8814b-5e84-4a5e-a685-83f0f68cbf00)
 
-### MacOS 15 - Sequoia
+### MacOS 15 Sequoia
 
 The following upgrade may work on Ventura but has only currently been tested on Sonoma:
 
@@ -160,11 +160,6 @@ Using Finder, go to Downloads click on the file. In the dialog choose location a
 It may be advisable to set your display to a default setting starting. Or you may find that adjusting the .conf file, as described in [Graphics](#graphics) above may work.
 
 The usual repeated restarts should be expected.
-
-
-
-
-
 
 ### Trouble Shooting
 
