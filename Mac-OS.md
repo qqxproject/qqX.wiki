@@ -69,6 +69,8 @@ The June 17 2024 adjustments allow for sizes to be added to the .conf file. A li
 
 Mac seems to be able to use 1280 and then takes control of the outcome itself, once set up. Unless it's Sequoia where it needs to be specified in the conf file:
 
+![seq-screen-res](https://github.com/TuxVinyards/qqX/assets/3956806/a155cb95-6196-49bf-b8c9-602e68a4a623)
+
 ### QuickEmu notes
 
 See <https://github.com/quickemu-project/quickemu/wiki/03-Create-macOS-virtual-machines>
@@ -145,23 +147,26 @@ Installation is nearing the end when the 'ramrod' screen appears.
 
 ![stage7-imac-pro](https://github.com/TuxVinyards/qqX/assets/3956806/afb8814b-5e84-4a5e-a685-83f0f68cbf00)
 
-### MacOS 15 Sequoia
+## MacOS 15 Sequoia
 
-The following upgrade may work on Ventura but has only currently been tested on Sonoma:
+The following upgrade has currently been tested on Sonoma:
 
-Boot the MacOS VM.  Open Safari, navigate to here and download the following file. Approximately 15 GiB. 
+Boot the MacOS VM.  Open Safari, navigate to here in order to copy the link, then download the file; approximately 15 GiB. 
 
 ``` 
 https://swcdn.apple.com/content/downloads/50/33/052-49060-A_SUZPTRSXUG/rshd6um52uzcxnr1u85utqhl124vmsph1c/InstallAssistant.pkg
-
 ```
 Using Finder, go to Downloads click on the file. In the dialog choose location as Downloads, then run the application.
 
-It may be advisable to set your display to a default setting starting. Or you may find that adjusting the .conf file, as described in [Graphics](#graphics) above may work.
+![sequ-upd-2](https://github.com/TuxVinyards/qqX/assets/3956806/167715b2-4e04-4f6d-b5a6-0064173b87fe)
 
-The usual repeated restarts should be expected.
+It may be advisable to set your display to a default setting before starting. Or you may find that adjusting the .conf file, as described in [Graphics](#graphics) above may work.
 
-### Trouble Shooting
+![seq-upd-display](https://github.com/TuxVinyards/qqX/assets/3956806/dd54f291-c20b-4ebe-a6d6-23ed3fb4e224)
+
+The usual repeated restarts, as for the Sonoma walk-thru, should be expected.
+
+## Trouble Shooting
 
 If you are only presented with DVD player type icons, this means that installer is not loading.  This can be due to the Qemu CPU configuration.  Different variations are included via the different qqX builtins. You can also export a builtin for use as 'Custom' and individually edit CPU setup as well. See the notes at the end of the qqX settings file.
 
