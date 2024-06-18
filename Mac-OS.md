@@ -16,6 +16,8 @@ Both Ventura and Sonoma are supported by [Homebrew](https://brew.sh) for added e
 
 You should expect a few restarts and to re-initialize the Mac installer a couple of times but long hangs shouldn't now happen.
 
+Backup copy the _whole_ OS folder before starting as recovery images and other components will get changed during the process.
+
 [Trouble Shooting](#trouble-shooting) notes are at the end of the page.
 
 ![sonoma-display2](https://github.com/TuxVinyards/qqX/assets/3956806/6a8656e8-0a70-4fc1-9444-41fcf7eca2c7)
