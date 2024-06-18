@@ -30,11 +30,13 @@ Running qqX on a MacOS host may be possible in the future. There are on-going de
 
 ### CPU
 
-qqX's built-in [code](https://github.com/TuxVinyards/quickemu/commit/174232ceb244dd883b27b811a4893bd1fe4cb777) will default to the Skylake Xeon Virtual CPU.  This is [the only CPU](https://en.wikipedia.org/wiki/IMac_Pro#Technical_specifications) that exists in the Qemu virtual CPU options that is officially supported by Apple across the available versions.
+qqX's built-in [code](https://github.com/TuxVinyards/quickemu/commit/174232ceb244dd883b27b811a4893bd1fe4cb777) will default to the iMac Pro 2017 Skylake Xeon Virtual CPU.  This is [the only baseline CPU](https://en.wikipedia.org/wiki/IMac_Pro#Technical_specifications) that exists in the Qemu virtual CPU options that is officially supported by Apple across the available versions.
 
 The system QuickEmu additive runtime remains [selectable](https://github.com/TuxVinyards/qqX/wiki/FreeBird#options) but the newer qqX subtractive one is recommended, particularly on Intel where it can be up to 7 times faster ...
 
 See <https://github.com/quickemu-project/quickemu/issues/1114#issuecomment-2129370687> and [code](https://github.com/TuxVinyards/quickemu/commit/174232ceb244dd883b27b811a4893bd1fe4cb777)
+
+The lowest baseline is generally preferable as the lower number of CPU features/extensions give a wider user compatibility. Theoretically, Cascade Lake [Mac Pro 2019](https://en.wikipedia.org/wiki/Mac_Pro#Specifications_3) may also be used and development work will take place on this at a later stage.
 
 This test may be used for speed comparison. At the Mac terminal type 'bash' to change from 'zsh'.
 
