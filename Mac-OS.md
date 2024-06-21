@@ -36,7 +36,7 @@ The system QuickEmu additive runtime remains [selectable](https://github.com/Tux
 
 See <https://github.com/quickemu-project/quickemu/issues/1114#issuecomment-2129370687> and [code](https://github.com/TuxVinyards/quickemu/commit/174232ceb244dd883b27b811a4893bd1fe4cb777)
 
-The lowest baseline is generally preferable as the lower number of CPU features/extensions give a wider user compatibility. Theoretically, Cascade Lake [Mac Pro 2019](https://en.wikipedia.org/wiki/Mac_Pro#Specifications_3) may also be used and development work will take place on this at a later stage.
+The lowest baseline is generally preferable as the lower number of CPU features/extensions give a wider user compatibility. Theoretically, Cascade Lake [Mac Pro 2019](https://en.wikipedia.org/wiki/Mac_Pro#Specifications_3) can also be used and development work has [now](https://github.com/quickemu-project/quickemu/issues/1273#issuecomment-2182857762) taken place. There is very little difference between the two, despite the newer date. Tests are currently showing the Skylake version to be more consistent. VM's should be run using `cpu_cores=8 =16 or =32` in the .conf file, where cpu_cores is a value based on the number of CPU threads available, eg 4 physical cores x 2 threads per core = 8.  The more oddball Xeon values, such as 28, will not boot.
 
 This test may be used for speed comparison. At the Mac terminal type 'bash' to change from 'zsh'.
 
