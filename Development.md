@@ -29,11 +29,13 @@ Snapshot your VM's and check your work using varying flavours. Indispensable, of
 - Add Windows languages quickget options
 - Add screen ratio WxH option
 - Improve restart of partial downloads
+- Fix 4.9.5 changes to some Distro Pages not showing
+- Windows WSL Hosting, hopefully.
 
 
 ### Future
 
-Explore Windows WSL Hosting.  Mac Hosting, if possible ?? 
+Explore Mac Hosting, if possible ?? 
 
 Conversion between gnome boxes and other libVirt based Qemu VM's and quickemu is possibly on the the todo list
 
