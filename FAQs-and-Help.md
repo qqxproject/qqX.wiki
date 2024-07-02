@@ -6,11 +6,15 @@ Download and try a different machine, a different distro .... Does that work?
 
 Is it the specific distro that won't work? Or is it the whole of your Setup?
 
+Try Quickemu directly at the command prompt from the .conf folder: `quickemu --vm name.conf`
+
+Try different [versions](https://github.com/quickemu-project/quickemu/releases). Paste a copy of the quickemu script into that folder too. Run with a `./` prefix, eg. `./quickemu --vm name.conf`
+
 Make sure that your system & all your underlying Quickemu dependencies are up-to-date.
 
 Also check your Host OS repository for different Qemu and Quickemu variants eg. base, full and desktop etc
 
-Be also aware that new-user/walled garden distros, plus those offering Long Term Support, may not always have the latest versions.
+Be also aware that new-user/walled garden distros, plus those offering Long Term Support, may not always have the latest updates.
 
 See <https://github.com/quickemu-project/quickemu/issues/928>
 
