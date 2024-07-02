@@ -4,11 +4,13 @@ Recent work has been done on Quickemu, whilst qqX 1.8.07 adds further tweaks and
 
 ### Guest Installation 
 
-You are recommended to install Ventura and then upgrade. The latest Sonoma 14.5 [release](https://developer.apple.com/documentation/macos-release-notes) runs without problem but the installer now doesn't.
+Using qqX's iMacPro 2017 (Skylake Xeon) virtual CPU formula, the latest Sonoma 14.5 [release](https://developer.apple.com/documentation/macos-release-notes) runs without problem. 
 
-[MacOS 15 Sequoia](https://www.reddit.com/r/MacOS/comments/1dctg5m/macos_sequoia_supported_devices/) should be installable as an upgrade to Sonoma as the iMacPro 2017 (aka Skylake Xeon) is still supported. See the walk-thru [here](#macos-15-sequoia)
+The early May Mac installer worked well but the end of May Mac installer is not recommended. The best current route is to install Ventura and then upgrade. See the _full_ walk-thru [here](#installation-walk-through)
 
-June 17 2024 qqX adjustments are downloadable from the [main branch](https://github.com/TuxVinyards/qqX/archive/refs/heads/main.zip) This has now been updated for Sequoia by name and for display.  Quickget should be updated for direct download before long.
+Upgrading to [MacOS 15 Sequoia](https://www.reddit.com/r/MacOS/comments/1dctg5m/macos_sequoia_supported_devices/) is now also possible too. See the upgrade walk-thru [here](#macos-15-sequoia)
+
+June 17 2024 qqX adjustments are downloadable from the [main branch](https://github.com/TuxVinyards/qqX/archive/refs/heads/main.zip) This has been updated for Sequoia by name and for display.  Quickget itself should be updated for direct download before long.
 
 Follow up with the qqX re-namer which will auto configure your settings.
 
@@ -28,38 +30,41 @@ The 4.9.5 quickemu code has been developed with MacOS host in mind. Decisions we
 
 Running qqX on a MacOS host may be possible in the future. There are on-going developments with Quickemu running on Arm hosts.
 
-### CPU
+## CPU
 
 qqX's built-in [code](https://github.com/TuxVinyards/quickemu/commit/174232ceb244dd883b27b811a4893bd1fe4cb777) will default to the iMac Pro 2017 Skylake Xeon Virtual CPU.  This is [the only baseline CPU](https://en.wikipedia.org/wiki/IMac_Pro#Technical_specifications) that exists in the Qemu virtual CPU options that is officially supported by Apple across the available versions.
 
-The system QuickEmu additive runtime remains [selectable](https://github.com/TuxVinyards/qqX/wiki/FreeBird#options) but the newer qqX subtractive one is recommended, particularly on Intel where it can be up to 7 times faster ...
+The official QuickEmu runtime remains [selectable](https://github.com/TuxVinyards/qqX/wiki/FreeBird#options) for testing but the newer qqX one is recommended, particularly on Intel where it can be up to 7 times faster ...
 
 See <https://github.com/quickemu-project/quickemu/issues/1114#issuecomment-2129370687> and [code](https://github.com/TuxVinyards/quickemu/commit/174232ceb244dd883b27b811a4893bd1fe4cb777)
 
-The lowest baseline is generally preferable as the lower number of CPU features/extensions give a wider user compatibility. Theoretically, Cascade Lake [Mac Pro 2019](https://en.wikipedia.org/wiki/Mac_Pro#Specifications_3) can also be used and development work has [now](https://github.com/quickemu-project/quickemu/issues/1273#issuecomment-2182857762) taken place. There is very little difference between the two, despite the newer date. Tests are currently showing the Skylake version to be more consistent. VM's should be run using `cpu_cores=8 =16 or =32` in the .conf file, where cpu_cores is a value based on the number of CPU threads available, eg 4 physical cores x 2 threads per core = 8.  The more oddball Xeon values, such as 28, will not boot.
+Tests are currently showing the Skylake version to be more consistent. VM's should be run using `cpu_cores=8 =16 or =32` in the .conf file, where cpu_cores is a value based on the number of CPU threads available, eg 4 physical cores x 2 threads per core = 8.  The more oddball Xeon values, such as 28, will not boot.
 
-This test may be used for speed comparison. At the Mac terminal type 'bash' to change from 'zsh'.
+Theoretically, Cascade Lake [Mac Pro 2019](https://en.wikipedia.org/wiki/Mac_Pro#Specifications_3) can also be used and development work has [now](https://github.com/quickemu-project/quickemu/issues/1273#issuecomment-2182857762) taken place. There is very little difference between the two, despite the newer date. Advanced users may like to custom tweak qqX's builtins to use Cascade, if interested. See the notes towards the end of the settings file.
+
+### Checking the capabilities
+
+On the Mac VM, open a terminal, type `bash` and `enter` to switch to bash, type directly or open this wiki in Safari and use copy/paste:
+
+Speed comparison:
 
 ```
 time for i in {1..10000} ; do  bc <<< "scale=10; $i*22/7" ; done
 ```
-### Checking the CPU capabilities
 
-On your Host terminal, paste or type:
+Host CPU:
 
 ``` 
 lscpu | grep -i flags | cut -d ':' -f 2- | tr ' ' '\n' | sort | cat -s | column 
 ```
 
-On the Mac VM, open a terminal, type `bash` and `enter` to switch to bash
-
-Type or open this wiki in safari and copy/paste:
+Guest (VM) CPU:
 
 ``` 
 sysctl -a | grep machdep.cpu | grep features | tr ' ' '\n' | grep -v features | sort | column
 ```
 
-### Graphics
+## Graphics
 
 Improvements with Quickemu have been translated to qqX and the display is now much better. 
 
@@ -79,7 +84,7 @@ Mac seems to be able to use 1280 and then takes control of the outcome itself, o
 
 See <https://github.com/quickemu-project/quickemu/wiki/03-Create-macOS-virtual-machines>
 
-### Hackintosh
+## Hackintosh
 
 Differently to Microsoft who even supply setups for developers to test and run as VM's, Apple don't make it easy for anyone setting up a 'Hackintosh' whether virtual or otherwise. 
 
