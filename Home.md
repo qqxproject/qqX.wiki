@@ -2,27 +2,27 @@
 
 ## How to Install
 
-qqX will work happily alongside quickgui or any quickemu shortcuts. But these are not necessary. 
+Start from scratch. Or safely test out the qqX difference on your existing VM's.  
 
-Start from scratch. Or safely test out the qqX difference on your existing quickgui VM's  
+qqX has been designed to work happily alongside quickgui or any quickemu shortcuts, if you already have them.
 
-- If you don't already have a standard Quickemu setup, start by installing that, complete with all its components and all its dependencies, as in the instructions on the [quickemu-project pages](https://github.com/quickemu-project/quickemu) . 
-  
-  You should be able to type `quickemu` at a command prompt and get the quickemu usage screen but from version 1.8 this is not essential.
+- From version 1.8 onwards, the installation of quickemu is not essential. However, the easiest route to installing all the necessary components and dependencies is to just follow the standard Quickemu setup, as in the instructions on the [quickemu-project pages](https://github.com/quickemu-project/quickemu)
 
-  Manual installation of Quickemu to 'PATH' as in the case of some Host distros such as Fedora may now be omitted. 
+  In the case of some host distros, such as Fedora, manual installation of quickemu to 'PATH' may now be omitted.
 
 - Download qqX. The latest release is available [here](https://github.com/TuxVinyards/qqX/releases/latest). You can also make your first download via the **code/clone** button. The 'dev' branch may be newer and may have the very latest tweaks and bug fixes too ...
 
-  No other software, support structures or dependencies are needed.
-
-Installing qqX will give you new display modes, utilities, optimizers and tools that can be used on any setup that you have already created.
+  No further software, support structures or dependencies are needed.
 
 ### Now you are ready
 
-- Extract the files & run the installer, usually right click, then run as program, or similar.
+- Extract the qqX files & run the installer, usually by right click, then run as program, or similar.
 
-  Further notes are in the installer script itself. Users of "Non Filesystem Hierarchy Standard" OS's such as NixOS, in particular, should read these & the notes to [#1](https://github.com/TuxVinyards/qqX/issues/1) raised by @flexiondotorg
+  Or in the folder > right click > open in terminal >  type "./qqX_setup_and_install"   (note prefix ./)
+
+  Further notes are in the installer script itself.
+
+  Users of "Non Filesystem Hierarchy Standard" OS's such as NixOS, in particular, should read these & the notes in issue [#1](https://github.com/TuxVinyards/qqX/issues/1)
 
 The installer needs a default VM folder:
 
