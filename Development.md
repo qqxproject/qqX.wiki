@@ -27,9 +27,9 @@ Snapshot your VM's and check your work using varying flavours. Indispensable, of
 - In menu hot-swap of code base
 - In menu select to boot from ISO, instead of virtual hard drive
 - Add Windows languages quickget options
-- Add screen ratio WxH option (done)
-- Improve restart of partial downloads
-- Fix 4.9.5 changes to some Distro Pages not showing
+- [x] Add screen ratio WxH option (FreeSpirit)
+- Improve restart of partial downloads 
+- [x] Fix 4.9.5 changes to some Distro Pages not showing
 - Windows WSL Hosting, hopefully.
 
 
