@@ -30,12 +30,12 @@ Use with caution, new releases may have problems so 'System' must be manually se
 
 The idea is to REMAIN CLOSELY CONNECTED TO THE QUICKEMU SOURCE but to protect qqX from any unexpected API or code changes. Also to have the possibility of allowing in selected pre-release community contributions as and when needed or wanted. 
 
-### 1.8.07 built-ins
+### 1.9.01 built-ins
 
 HomeBird: based on Quickemu and Quickget code from May 2nd.
 
 FreeBird: based on Quickemu from May 2nd but with end of May MacOS tweaks and Quickget from pre-release 4.9.5 main branch
 
-FreeSpirit: has the newer 4.9.5 code for Quickemu as well as the FreeBird changes.
+FreeSpirit: has the newer 4.9.5 code for Quickemu as well as the FreeBird changes. Quickget is 4.9.6 as at July 4.
 
 For the MacOS tweaks see [here](https://github.com/TuxVinyards/quickemu/commit/174232ceb244dd883b27b811a4893bd1fe4cb777) and [here](https://github.com/quickemu-project/quickemu/issues/1114#issuecomment-2129370687)
