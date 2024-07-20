@@ -20,6 +20,8 @@ You should expect a few restarts and to re-initialize the Mac installer a couple
 
 Backup copy the _whole_ OS folder before starting as recovery images and other components will get changed during the process.
 
+When installed, qqX will security update your Tiano/OVMF files on a regular basis.
+
 [Trouble Shooting](#trouble-shooting) notes are at the end of the page.
 
 ![sonoma-display2](https://github.com/TuxVinyards/qqX/assets/3956806/6a8656e8-0a70-4fc1-9444-41fcf7eca2c7)
