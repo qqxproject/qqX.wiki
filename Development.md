@@ -24,11 +24,11 @@ Snapshot your VM's and check your work using varying flavours. Indispensable, of
 
 ### Roadmap 1.9
 
-- In menu hot-swap of code base
+- [x] In menu hot-swap of code base
 - In menu select to boot from ISO, instead of virtual hard drive
 - Add Windows languages quickget options
 - [x] Add screen ratio WxH option (FreeSpirit)
-- Improve restart of partial downloads 
+- [x] Improve restart of partial downloads 
 - [x] Fix 4.9.5 changes to some Distro Pages not showing
 - Windows WSL Hosting, hopefully.
 
