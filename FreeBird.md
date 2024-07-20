@@ -10,32 +10,26 @@ All of these are essentially identical to the official code and checked as worki
 
 - qqX built-in code may be viewed here as [quickemu branches](https://github.com/TuxVinyards/quickemu/branches)
 
-## OPTIONS
-
-- System     - The latest official quickemu release, as it is on the system.
-
-Use with caution, new releases may have problems so 'System' must be manually set and 'FreeBird' is default.
-
 ### Builtins: 
 
-- Echo       - A recent official quickemu release, known to be generally STABLE and known to work with qqX.
+  From release 1.9.02, now selectable for Hot-Swap from all main menus: 
 
-- HomeBird   - A recent FreeBird release, known to be generally STABLE and known to work with qqX.
+  Named versions are generally as follows: 
 
-- FreeBird   - Based on HomeBird or Current official code. May be release or pre-release but known to be both stable & qqX stable. Probably with a sprinkling of cherry-picked official improvements along with a few qqX additions and tweaks ... 
+  - FreeSpirit - As FreeBird, or as FreeBird but more spirited, with newer ideas and fixes if they are EXPECTED TO BE STABLE.
+               Probably includes some official pre-release, or qqX and Community pre-release, or both.
 
-- FreeSpirit - An alternative A/B FreeBird variant, or as FreeBird but more spirited. Possibly based on official pre-release. May contain newer ideas and fixes if they are expected to be stable.
+  - FreeBird   - Based on time tested FreeSpirit or on official code. Generally tested as STABLE.
+               Contains the usual qqX additions and tweaks. May contain a few official pre-release improvements.
 
-- Custom/Dev - Your own customised or development version.  See the notes towards the end of the settings file.
+  - HomeBird   - An older FreeBird release.  Just in case of the unforeseen ....
+
+  - Echo       - An older official quickemu release. Should generally work with qqX.  May be useful?
+
+  - System     - The latest official quickemu release, as it is on the system. Use with caution. New releases can often have problems.
+
+  - Custom/Dev - Your own customised or development version.  See the notes towards the end of the settings file.
 
 The idea is to REMAIN CLOSELY CONNECTED TO THE QUICKEMU SOURCE but to protect qqX from any unexpected API or code changes. Also to have the possibility of allowing in selected pre-release community contributions as and when needed or wanted. 
-
-### 1.9.01 built-ins
-
-HomeBird: based on Quickemu and Quickget code from May 2nd.
-
-FreeBird: based on Quickemu from May 2nd but with end of May MacOS tweaks and Quickget from pre-release 4.9.5 main branch
-
-FreeSpirit: has the newer 4.9.5 code for Quickemu as well as the FreeBird changes. Quickget is 4.9.6 as at July 4.
 
 For the MacOS tweaks see [here](https://github.com/TuxVinyards/quickemu/commit/174232ceb244dd883b27b811a4893bd1fe4cb777) and [here](https://github.com/quickemu-project/quickemu/issues/1114#issuecomment-2129370687)
