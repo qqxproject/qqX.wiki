@@ -32,4 +32,10 @@ All of these are essentially identical to the official code and checked as worki
 
 The idea is to REMAIN CLOSELY CONNECTED TO THE QUICKEMU SOURCE but to protect qqX from any unexpected API or code changes. Also to have the possibility of allowing in selected pre-release community contributions as and when needed or wanted. 
 
-For the MacOS tweaks see [here](https://github.com/TuxVinyards/quickemu/commit/174232ceb244dd883b27b811a4893bd1fe4cb777) and [here](https://github.com/quickemu-project/quickemu/issues/1114#issuecomment-2129370687)
+Further reading on the MacOS tweaks see [here](https://github.com/TuxVinyards/quickemu/commit/174232ceb244dd883b27b811a4893bd1fe4cb777) and [here](https://github.com/quickemu-project/quickemu/issues/1114#issuecomment-2129370687)
+
+### Example of a qqX fix 
+
+![nested-vm-sys-problem](https://github.com/user-attachments/assets/2b753445-530d-476a-8a86-25a6ad6b6e14)
+
+The Quickemu problem, where telescoped/nested VM grind to a halt, doesn't happen when using the qqX builtins ....
