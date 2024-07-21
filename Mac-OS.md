@@ -84,7 +84,7 @@ Mac seems to be able to use 1280 and then takes control of the outcome itself, o
 
 ### QuickEmu notes
 
-See <https://github.com/quickemu-project/quickemu/wiki/03-Create-macOS-virtual-machines>
+See <https://github.com/quickemu-project/quickemu/wiki/03-Create-macOS-virtual-machines> in particular the notes on enabling `trim` in order to keep down the hard drive size.
 
 ## Hackintosh
 
@@ -193,5 +193,8 @@ Multiple configuration tests have failed to boot the end of May Sonoma download 
 
 Controls for terminal fonts and appearance are on the top bar when the terminal is active.
 
+### Further reading
+
+Also see <https://github.com/quickemu-project/quickemu/wiki/03-Create-macOS-virtual-machines> in particular the notes on enabling `trim` in order to keep down the hard drive size.
 
 
