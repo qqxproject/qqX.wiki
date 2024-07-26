@@ -1,8 +1,8 @@
-## Tweaking the QuickEmu or the FreeBird code:
+## Tweaking the QuickEmu or the FreeBird code
 
 See the notes at the end of the qqX settings file.
 
-## Tweaking the Qemu commands: 
+## Tweaking the Qemu commands 
 
 qqX breaks the complex command up for you, to make it easy to edit. 
 
@@ -24,7 +24,7 @@ In this (no longer necessary) example we use MacOS video memory:
 
 Not all distros can be edited identically and qqX will have recorded what quickemu has computed what your specific distro normally requires.
 
-These edits to MacOS graphics have been superseded in qqX release 1.8.07
+These edits to MacOS graphics have been _superseded_ in qqX release 1.8.07
 
 Feel free to use comments and blank lines as qqX will neatly put the command back together ready for use.
 
