@@ -6,9 +6,11 @@ See the notes at the end of the qqX settings file.
 
 qqX breaks the complex command up for you, to make it easy to edit. 
 
-Run the VM in the boot mode required, eg sdl, spice etc. as normal. Using option [v] for verbose output is fine too. The VM doesn't actually have to boot at this stage.
+- Run the VM in the boot mode required, eg sdl, spice etc. as normal. Using option [v] for verbose output is fine too. The VM doesn't actually have to boot at this stage.
 
-Now open the VM folder. Option [f] in qqX will do this for you. The 'ShortArgs' file should be renamed as "Qemu_ShortArgs_Custom.txt" as in the screenshot below.
+- From version 1.9.03 there is now an easy create (and delete) function, option [cc] in the utilities menu. 
+
+Alternatively, open the VM folder. Option [f] in qqX will do this for you. The 'ShortArgs' file should be renamed as "Qemu_ShortArgs_Custom.txt" as in the screenshot below.
 
 ![short args to custom](https://github.com/TuxVinyards/qqX/assets/3956806/48b07d88-acce-488a-81d4-070085a72995)
 
