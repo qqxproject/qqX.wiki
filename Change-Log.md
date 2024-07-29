@@ -1,6 +1,14 @@
 ## Changes
 
-Other than in the home page news section:
+Other than in the home page news or development/roadmap sections:
+
+### 1.9.02
+
+Moves the builtins up to 4.9.6 level and adds source code hotswaps
+
+### 1.9.03 
+
+Gives the ability to mount 'live boot' ISO's and to boot from them.
 
 ### 1.8.07 built-ins
 
