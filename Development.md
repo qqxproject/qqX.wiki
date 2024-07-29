@@ -25,7 +25,7 @@ Snapshot your VM's and check your work using varying flavours. Indispensable, of
 ### Roadmap 1.9
 
 - [x] In menu hot-swap of code base
-- In menu select to boot from ISO, instead of virtual hard drive
+- [x] In menu select to boot from ISO, instead of virtual hard drive
 - Add Windows languages quickget options
 - [x] Add screen ratio WxH option (FreeSpirit)
 - [x] Improve restart of partial downloads 
