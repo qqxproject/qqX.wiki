@@ -10,6 +10,8 @@ Moves the builtins up to 4.9.6 level and adds source code hotswaps
 
 Gives the ability to mount 'live boot' ISO's and to boot from them.
 
+Settings file now has contents list
+
 ### 1.8.07 built-ins
 
 HomeBird: based on Quickemu and Quickget code from May 2nd.
