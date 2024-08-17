@@ -8,9 +8,11 @@ Start from scratch. Or safely test out the qqX difference on your existing VM's.
 
   In the case of some host distros, such as **Fedora**, manual installation of quickemu to 'PATH' may now be omitted. 
 
-  **Manjaro** users need only install 'qemu-desktop' and 'spice-gtk' then 'qqX', whilst other **Arch** users should be able to do similar.
+  **Manjaro** (arch) users need only install 'qemu-desktop' and 'spice-gtk' then 'qqX' 
 
-  Solus currently won't run quickemu in UEFI mode, so Linux VMs only for now. See repo issue [here](https://github.com/getsolus/packages/issues/3487)
+  Other **Arch** users should be able to do similar. **Garuda**, for example, will also require 'jq' and 'bc'.
+
+  Solus currently won't run quickemu in UEFI mode, so no Windows 11 for now. See repo issue [here](https://github.com/getsolus/packages/issues/3487)
 
   qqX has been designed to work happily alongside quickgui or any quickemu shortcuts, if you already have them.
 
