@@ -82,9 +82,17 @@ Mac seems to be able to use 1280 and then takes control of the outcome itself, o
 
 ![seq-screen-res](https://github.com/TuxVinyards/qqX/assets/3956806/a155cb95-6196-49bf-b8c9-602e68a4a623)
 
+### GPU passthrough
+
+If you have a separate graphics card, passthrough is technically possible and theoretically should improve performance. The methods are fairly standard but commands vary greatly from machine to machine. Advanced users only. Recommended guide [here](https://wiki.gentoo.org/wiki/QEMU/Options).
+
 ### QuickEmu notes
 
 See <https://github.com/quickemu-project/quickemu/wiki/03-Create-macOS-virtual-machines> in particular the notes on enabling `trim` in order to keep down the hard drive size.
+
+### RAM
+
+Ideally MacOS should have 8G plus and Quickemu will complain if it is not there.  However, it will run on less and specifying this in the .conf file will sort this out. Run the qqX 'tune-up wizard' or use the qqX .conf editor ...
 
 ## Hackintosh
 
