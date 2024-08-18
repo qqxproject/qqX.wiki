@@ -4,7 +4,7 @@ See the notes at the end of the qqX settings file.
 
 ## GPU passthrough
 
-If you have a separate graphics card, passthrough is technically possible and theoretically should improve performance. The methods are fairly standard but commands vary greatly from machine to machine. Advanced users only. Recommended guide [here](https://wiki.gentoo.org/wiki/QEMU/Options). Custom qqX boot sequences will probably required be needed ...
+If you have a separate graphics card, passthrough is technically possible and theoretically should improve performance. The methods are fairly standard but commands vary greatly from machine to machine. Advanced users only. Recommended guide [here](https://wiki.gentoo.org/wiki/QEMU/Options). Custom qqX boot sequences will probably be needed ...
 
 ## Tweaking the Qemu commands 
 
