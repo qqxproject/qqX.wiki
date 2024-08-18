@@ -84,7 +84,7 @@ Mac seems to be able to use 1280 and then takes control of the outcome itself, o
 
 ### GPU passthrough
 
-If you have a separate graphics card, passthrough is technically possible and theoretically should improve performance. The methods are fairly standard but commands vary greatly from machine to machine. Advanced users only. Recommended guide [here](https://wiki.gentoo.org/wiki/QEMU/Options).
+If you have a separate graphics card, passthrough is technically possible and theoretically should improve performance. The methods are fairly standard but commands vary greatly from machine to machine. Advanced users only. Recommended guide [here](https://wiki.gentoo.org/wiki/QEMU/Options). Custom qqX [boot sequences](https://github.com/TuxVinyards/qqX/wiki/Custom-Qemu-boot-parameters) are probably required too.
 
 ### QuickEmu notes
 
