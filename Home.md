@@ -1,24 +1,29 @@
 # qqX - Quickemu Virtual Machine Manager 
 
+Normal standards compliant [Linux](https://en.wikipedia.org/wiki/Filesystem_Hierarchy_Standard) is generally expected.  Users of "Non Filesystem Hierarchy Standard" OS's such as NixOS, should view the installer script & read issue [#1](https://github.com/TuxVinyards/qqX/issues/1)
+
+Installation on Windows hardware has now been partly implemented via the WSL Linux Subsystem with support being hopefully in an upcoming release.
+
+Running on physical MacOS Hosts is unfortunately not supported at present, due to BSD variances.
+
+
 ## How to Install
 
 Start from scratch. Or safely test out the qqX difference on your existing VM's.
 
 - From version 1.8 onwards, the installation of quickemu is not essential. However, the easiest route to installing all the necessary components and dependencies is to just follow the standard Quickemu setup, as in the instructions on the [quickemu-project pages](https://github.com/quickemu-project/quickemu/wiki/01-Installation)
 
-  In the case of some host distros, such as **Fedora**, manual installation of quickemu to 'PATH' may now be omitted. 
+- In the case of some host distros, such as **Fedora**, manual installation of quickemu to 'PATH' may now be omitted. 
 
   **Manjaro** (arch) users need only install 'qemu-desktop' and 'spice-gtk' then 'qqX' 
 
-  Other **Arch** users should be able to do similar. **Garuda**, for example, will also require 'jq' and 'bc'.
+  Other **Arch** users should be able to do similar. '**Minimal**' based distro versions may require 'jq' and 'bc'.
 
   Solus currently won't run quickemu in UEFI mode, so no Windows 11 for now. See repo issue [here](https://github.com/getsolus/packages/issues/3487)
 
   qqX has been designed to work happily alongside quickgui or any quickemu shortcuts, if you already have them.
 
 - Download qqX. The latest release is available [here](https://github.com/TuxVinyards/qqX/releases/latest). You can also make your first download via the **code/clone** button. The 'dev' branch may be newer and may have the very latest tweaks and bug fixes too ...
-
-  Normal [Filesystem_Hierarchy_Standard](https://en.wikipedia.org/wiki/Filesystem_Hierarchy_Standard) Linux is generally expected.  Running on MacOS Hosts is not supported.
 
   No further software, support structures or dependencies should be needed.
 
@@ -30,9 +35,7 @@ Start from scratch. Or safely test out the qqX difference on your existing VM's.
 
   Further notes are in the installer script itself.
 
-  Users of "Non Filesystem Hierarchy Standard" OS's such as NixOS, in particular, should read these & the notes in issue [#1](https://github.com/TuxVinyards/qqX/issues/1)
-
-The installer needs a default VM folder:
+ The installer needs a default VM folder:
 
 - If you have existing *quickemu* virtual machines, start qqX and edit the settings file to point to where they are.
 
