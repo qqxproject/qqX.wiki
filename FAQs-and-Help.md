@@ -59,6 +59,12 @@ Another mode is 'headless' for use with guest server setups.  See further notes 
 
 See <https://github.com/quickemu-project/quickemu/issues/933>
 
+### What are the Tiano Core Security Updates  
+
+qqX refreshes the OVMF files in the VM folder from time to time to make sure that any Tiano updates get implemented. 
+
+This is especially important for MacOS folders as they also contain code files. You can run the 'refresh_tiano_vars' process manually run via the [rtv] option in the utils menu. 
+
 ### I can't get the mouse to work
 
 Sometimes, especially with non-Linux distros, we need to tweak the .conf file.  Quickemu defaults to mouse="tablet" if an option is not supplied. You can try mouse="usb" or ="virtio" for example. Type quickemu --help for the full list.
