@@ -8,7 +8,7 @@ Alternatively, you can download directly from these qqX pages.
 
 The main settings file has an option for placing updates in a custom folder, instead of the usual 'Downloads' one ...
 
-Either way, make sure to use the installer script so that new features get added to your settings file.
+Either way, _make sure to use the installer script so that new features get added to your settings file_.
 
 ## All locations and settings preferences will be kept.
 
