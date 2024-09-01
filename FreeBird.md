@@ -8,7 +8,7 @@ The release numbering may not indicate much but thousands of lines have [changed
 TO KEEP qqX STABLE, built-in releases were introduced from qqX version 1.8 onwards.
 All of these are essentially identical to the official code and checked as working.
 
-- qqX built-in code may be viewed here as [quickemu branches](https://github.com/TuxVinyards/quickemu/branches)
+- qqX built-in code may be viewed here as in the qqX quickemu fork, as [branches](https://github.com/TuxVinyards/quickemu/branches)
 
 ### Builtins: 
 
