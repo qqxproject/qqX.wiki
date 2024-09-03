@@ -11,23 +11,30 @@ Running on physical MacOS Hosts is unfortunately not supported at present, due t
 
 Start from scratch. Or safely test out the qqX difference on your existing VM's.
 
-- From version 1.8 onwards, the installation of quickemu is not essential. However, the easiest route to installing all the necessary components and dependencies is to just follow the standard Quickemu setup, as in the instructions on the [quickemu-project pages](https://github.com/quickemu-project/quickemu/wiki/01-Installation)
+- From version 1.8 onwards, the installation of quickemu is not essential.
 
-- In the case of some host distros, such as **Fedora**, manual installation of quickemu to 'PATH' may now be omitted. 
+- Most users need only install 'qemu' and 'spice-gtk'. Some distro versions may also require 'curl', 'jq' and 'bc'.
 
-  **Manjaro** (arch) users need only install 'qemu-desktop' and 'spice-gtk' then 'qqX' 
+- Follow up with 'qqX'. The latest [release](https://github.com/TuxVinyards/qqX/releases/latest) will have been carefully tested but if a 'dev' [branch](https://github.com/TuxVinyards/qqX/branches) is available, this may be newer and could have the very latest tweaks and bug fixes. Click on the 'code' button and 'download zip' ...
 
-  Other **Arch** users should be able to do similar. '**Minimal**' based distro versions may require 'jq' and 'bc'.
+- No further software, support structures or dependencies should be needed.
 
-  Solus currently won't run quickemu in UEFI mode, so no Windows 11 for now. See repo issue [here](https://github.com/getsolus/packages/issues/3487)
 
-  qqX has been designed to work happily alongside quickgui or any quickemu shortcuts, if you already have them.
+Qemu may be listed with various names. 
 
-- Download qqX. The latest release is available [here](https://github.com/TuxVinyards/qqX/releases/latest). You can also make your first download via the **code/clone** button. The 'dev' branch may be newer and may have the very latest tweaks and bug fixes too ...
+- **Arch** users should install 'qemu-desktop' not qemu-base.  
 
-  No further software, support structures or dependencies should be needed.
+- Other users may see the listing as 'qemu-system-x86_64' with 'qemu-system-aarch64' only needed if you wish to emulate Arm etc ...
 
-### Now you are ready
+- Solus currently won't run quickemu in UEFI mode, so no Windows 11 for now. See repo issue [here](https://github.com/getsolus/packages/issues/3487)
+
+qqX has been designed to work happily alongside quickgui or any quickemu shortcuts, if you already have them.
+
+- The standard _Quickemu_ instructions may be found on the [quickemu-project pages](https://github.com/quickemu-project/quickemu/wiki/01-Installation)
+
+- There are no dedicated folders (yet) for the manual installation of quickemu to 'PATH'. The usual method is to place all the files loose in `/usr/bin` 
+
+### When you are ready
 
 - Extract the qqX files & run the installer, usually by right click, then run as program, or similar.
 
