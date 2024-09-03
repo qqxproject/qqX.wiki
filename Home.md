@@ -33,6 +33,8 @@ Start from scratch. Or safely test out the qqX difference on your existing VM's.
 
   Or in the folder > right click > open in terminal >  type "./qqX_setup_and_install"   (note prefix ./)
 
+  In KDE, use 'run in konsole' instead of 'execute'. Or, as above, open the terminal first.
+
   Further notes are in the installer script itself.
 
  The installer needs a default VM folder:
@@ -55,15 +57,15 @@ When you know that everything is working correctly, you can start exploring ...
 
 ### Installation Tips
 
-You can also open a terminal in the release folder & type `./qqX_setup_and_install`  Note the front `./`  Also note the file should already have execution permissions set. If not, use the right click file properties dialog to set them.
-
-If you have downloaded both named files from the release tab, you can check the download by opening a terminal in the release's download folder and typing `sha256sum -c qqX-` "tab-key" `.s` "tab-key".
-
 All folders can be easily moved around, _but_ make sure that they have their .conf file next to them. And make sure the _config internals_ point correctly. From version 1.7 onwards, there is now a handy move and rename tool to make this even easier still.
 
 Multiple folders can help organise your distros. You can edit which VMs to show first in the general settings.
 
-If you you are finding the interface a bit cramped, re-run the installer making sure to run the desktop part, rather than skipping, will allow you to tweak the terminal size. Remember of course that terminal window sizing is also affected by the (monospaced) font size. For fonts you may need to see your host distro control panel.
+If you you are finding the interface a bit cramped, re-run the installer making sure to run the desktop part. This will allow you to tweak the terminal size. 
+
+Remember that terminal window sizing is measured in columns, so it is affected by the font size. For fonts you may need to see your host distro control panel.
+
+The qqX downloader script will have done this. But you can manually check the download integrity by opening a terminal in the release's download folder and typing `sha256sum -c qqX-` "tab-key" `.s` "tab-key", if you have downloaded both of the named files from the release tab.
 
 Please report any unnoticed errors. Also any difficulties you may have encountered. By using this software you become a valued member of the community and can help make this software better for others.
 
