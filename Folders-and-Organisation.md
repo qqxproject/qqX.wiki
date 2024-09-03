@@ -47,5 +47,7 @@ In the utils menu, you will see the item [ln].  Follow the instructions and inst
 
 In reality, there is in fact still only one version.  The links are like 'spooky connections' or 'worm-holes' between events. What happens in one place will happen in the other. Those of you who are familiar with the concept will of course know this. :wink:
 
+## Tags
 
+This is an idea that I have been musing with.  The basic code could be quite easy but the ramifications could be quite complex.  Maybe in a future release. 1.12 maybe?
 
