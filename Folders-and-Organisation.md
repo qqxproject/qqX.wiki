@@ -43,7 +43,7 @@ You will probably have met 'symbolic links' by now, especially if you are needin
 
 Lets say that you have 30 distros, of which 6 are your favourite test machines. You can now create a favorites folder, same method as above. But this time go to the VM selector and select and open the VM menu of the VM that you want to add.
 
-In the utils menu, you will see the item [ln].  Follow the instructions and insta-magically you will have another copy of VM that will take up **zero** space. Not only that, it will automatically update when you update the original and the original will even update when you use the linked version too.
+In the utils menu, you will see the LN item [ln].  Follow the instructions and insta-magically you will have another copy of VM that will take up **zero** space. Not only that, it will automatically update when you update the original and the original will even update when you use the linked version too.
 
 In reality, there is in fact still only one version.  The links are like 'spooky connections' or 'worm-holes' between events. What happens in one place will happen in the other. Those of you who are familiar with the concept will of course know this. :wink:
 
