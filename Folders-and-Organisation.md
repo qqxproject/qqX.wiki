@@ -49,5 +49,5 @@ In reality, there is in fact still only one version.  The links are like 'spooky
 
 ## Tags
 
-This is an idea that I have been musing with.  The basic code could be quite easy but the ramifications could be quite complex.  Maybe in a future release. 1.12 maybe?
+This is an idea that I have been musing with.  The basic code could be quite easy but the ramifications could be quite complex. Something for a future release probably though ....
 
