@@ -39,7 +39,7 @@ More notes are in the settings file.
 
 Something new to qqX 1.10 is the ability to add 'new' VMs to category folders, but Vms that already exist, and actually exist elsewhere ...
 
-You will probably have met 'symbolic links' by now, especially if you are needing to use this as an idea.  There's lots [here](https://en.wikipedia.org/wiki/Symbolic_link#POSIX_and_Unix-like_operating_systems) if you need to a bit more detail.
+You will probably have met 'symbolic links' by now, especially if you are needing to use this as an idea.  There's lots [here](https://en.wikipedia.org/wiki/Symbolic_link#POSIX_and_Unix-like_operating_systems) if you need a bit more detail.
 
 Lets say that you have 30 distros, of which 6 are your favourite test machines. You can now create a favorites folder, same method as above. But this time go to the VM selector and select and open the VM menu of the VM that you want to add.
 
