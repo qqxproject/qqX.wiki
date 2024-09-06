@@ -40,7 +40,7 @@ Or test out the qqX difference on your existing VM's:
 
 The standard _Quickemu_ instructions may be found on the [quickemu-project pages](https://github.com/quickemu-project/quickemu/wiki/01-Installation)
 
-- There are no dedicated folders (yet) for the manual installation of quickemu to 'PATH'. The usual method is to place all the files loose in `/usr/bin` 
+- Note that Quickemu has no dedicated folders (yet) for the manual installation to 'PATH'. The usual method is to place all the files loose in `/usr/bin` 
 
 ### When you are ready
 
@@ -50,13 +50,17 @@ Extract the qqX files & run the installer:
 
 - In other environments it may be necessary to start the installer script by opening a terminal first.
 
-  In the file-manager folder > right click > open in terminal >  type "./qqX_setup_and_install"   (note prefix ./)
+  In the file-manager folder > right click > open in terminal >  type ` ./qqX_setup_and_install `  << note prefix `./`
 
-- In KDE, use 'run in konsole' instead of 'execute'. Or, as above.
+- In KDE, only use 'run in konsole' or as above. 
+
+- With both Dolphin & Thunar, avoid double click and execute or the installer will fail to load.
+
+![installer-menu-kde-konsole](https://github.com/user-attachments/assets/96f3ab53-b312-4a28-93b7-a94bc57c6427)
 
 Further notes are in the installer script itself.
 
-### The installer needs a default VM folder
+### The installer will need a default VM folder
 
 - If you have existing *quickemu* virtual machines, start qqX and edit the settings file to point to where they are.
 
