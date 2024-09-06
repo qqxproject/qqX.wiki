@@ -1,6 +1,10 @@
 # qqX - Quickemu Virtual Machine Manager 
 
-Normal standards compliant [Linux](https://en.wikipedia.org/wiki/Filesystem_Hierarchy_Standard) is generally expected.  Users of "Non Filesystem Hierarchy Standard" OS's such as NixOS, should view the installer script & read issue [#1](https://github.com/TuxVinyards/qqX/issues/1)
+The vast majority of Linux distributions are standards compliant and qqX will generally run straight 'out of the box'. 
+
+Details on Filesystem Hierarchy Standards [here](https://en.wikipedia.org/wiki/Filesystem_Hierarchy_Standard)
+
+Users of non Standard OS's such as NixOS, should view the installer script & read issue [#1](https://github.com/TuxVinyards/qqX/issues/1) 
 
 Installation on Windows hardware has now been partly implemented via the WSL Linux Subsystem with support being hopefully in an upcoming release.
 
@@ -9,18 +13,20 @@ Running on physical MacOS Hosts is unfortunately not supported at present, due t
 
 ## How to Install
 
-Start from scratch. Or safely test out the qqX difference on your existing VM's.
+Start from scratch:
 
-- From version 1.8 onwards, the installation of quickemu is not essential.
+- From version 1.8 onwards, the installation of quickemu is _not_ essential.
 
-- Most users need only install 'qemu' and 'spice-gtk'. Some distro versions may also require 'curl', 'jq' and 'bc'.
+- Most users need only install 'qemu' and 'spice-gtk'. Some distro versions may require 'curl', 'jq' and 'bc'.
 
-- Follow up with 'qqX'. The latest [release](https://github.com/TuxVinyards/qqX/releases/latest) will have been carefully tested but if a 'dev' [branch](https://github.com/TuxVinyards/qqX/branches) is available, this may be newer and could have the very latest tweaks and bug fixes. Click on the 'code' button and 'download zip' ...
+- Follow up with 'qqX'. The latest [release](https://github.com/TuxVinyards/qqX/releases/latest) will have been carefully tested. Click on the 'code' button and 'download zip' ...
+
+- Newer [branches](https://github.com/TuxVinyards/qqX/branches), if present, may have the latest tweaks or features, and may possibly have bug fixes. Branches with a single third number element of '0' are auto designated as beta when loaded. 
 
 - No further software, support structures or dependencies should be needed.
 
 
-Qemu may be listed with various names. 
+Qemu may be listed with various names: 
 
 - **Arch** users should install 'qemu-desktop' not qemu-base.  
 
@@ -28,23 +34,29 @@ Qemu may be listed with various names.
 
 - Solus currently won't run quickemu in UEFI mode, so no Windows 11 for now. See repo issue [here](https://github.com/getsolus/packages/issues/3487)
 
-qqX has been designed to work happily alongside quickgui or any quickemu shortcuts, if you already have them.
+Or test out the qqX difference on your existing VM's:
 
-- The standard _Quickemu_ instructions may be found on the [quickemu-project pages](https://github.com/quickemu-project/quickemu/wiki/01-Installation)
+- qqX has been designed to work happily alongside quickgui or any quickemu shortcuts, if you already have them.
+
+The standard _Quickemu_ instructions may be found on the [quickemu-project pages](https://github.com/quickemu-project/quickemu/wiki/01-Installation)
 
 - There are no dedicated folders (yet) for the manual installation of quickemu to 'PATH'. The usual method is to place all the files loose in `/usr/bin` 
 
 ### When you are ready
 
-- Extract the qqX files & run the installer, usually by right click, then run as program, or similar.
+Extract the qqX files & run the installer:
 
-  Or in the folder > right click > open in terminal >  type "./qqX_setup_and_install"   (note prefix ./)
+- In many file managers you can usually right click, then run as program, or similar.
 
-  In KDE, use 'run in konsole' instead of 'execute'. Or, as above, open the terminal first.
+- In other environments it may be necessary to start the installer script by opening a terminal first.
 
-  Further notes are in the installer script itself.
+  In the file-manager folder > right click > open in terminal >  type "./qqX_setup_and_install"   (note prefix ./)
 
- The installer needs a default VM folder:
+- In KDE, use 'run in konsole' instead of 'execute'. Or, as above.
+
+Further notes are in the installer script itself.
+
+### The installer needs a default VM folder
 
 - If you have existing *quickemu* virtual machines, start qqX and edit the settings file to point to where they are.
 
