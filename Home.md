@@ -19,7 +19,7 @@ Start from scratch:
 
 - Most users need only install 'qemu' and 'spice-gtk'. Some distro versions may require 'curl', 'jq' and 'bc'.
 
-- Follow up with 'qqX'. The latest [release](https://github.com/TuxVinyards/qqX/releases/latest) will have been carefully tested. Click on the 'code' button and 'download zip' ...
+- Follow up with 'qqX'. The latest [release](https://github.com/TuxVinyards/qqX/releases/latest) will have been carefully tested. Click on the 'code' button and 'download zip'.
 
 - Newer [branches](https://github.com/TuxVinyards/qqX/branches), if present, may have the latest tweaks or features, and may possibly have bug fixes. Branches with a single third number element of '0' are auto designated as beta when loaded. 
 
