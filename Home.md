@@ -82,6 +82,35 @@ When you know that everything is working correctly, you can start exploring ...
 
 - The qqX installer can be used to _update, reinstall, uninstall or reconfigure_.
 
+### Setting up the terminal
+
+- TO MANUALLY SPECIFY the terminal name, the installer script's 'UserTerm' variable may be used.
+
+  From qqX version 1.10.02 onwards, a 'CustomTerminalProfile' will now be stored in the qqX settings folder.
+  This file will be checked and auto-read when carrying out updates.
+
+  For first installs or profile re-imposition this installer script may be directly edited.
+  Open the script in a standard text editor at around line 240.
+
+  If updating, the file '$HOME/.qqX/qqX_term.conf' may also be edited (hidden) 
+  MAKE SURE to SELECT option [r] reconfigure desktop launcher, as this where the terminal command is finally used.
+
+  It is quite common for different distros to rename or tweak a standard terminal.
+  Typing the terminal name, followed by '--help' should give you a list of the parameters that you can use.
+  Note that options can vary slightly and can also be subject to theming or desktop environment overides.
+
+  For actual 'XTERM' itself, also edit the installer script's 'CustomTerminalProfile' 
+  eg  xterm -geometry 145x50 -fa truetype -fs 12
+
+  For CUSTOM PROFILES, only one profile line is required and the actual sizes are best stated.
+  Auto-updating size variable lines are difficult to set, due to 'escaping' routines, 
+  but may be initially be copied, if wished. Size variables will eventually become overwritten as numerics. 
+  
+  eg.  CustomTerminalProfile=" --geometry=145x50 --hide-menubar --title=qqX "
+
+  Remember that width and height are column/row units which are based on the size of your terminal font
+  and that the window size will alter when the font size is changed.
+
 ### Installation Tips
 
 All folders can be easily moved around, _but_ make sure that they have their .conf file next to them. And make sure the _config internals_ point correctly. From version 1.7 onwards, there is now a handy move and rename tool to make this even easier still.
