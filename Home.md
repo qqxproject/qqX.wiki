@@ -48,6 +48,10 @@ Extract the qqX files & run the installer:
 
 - In many file managers you can usually right click, then run as program, or similar.
 
+  With Cinnamon and Mate, double click and 'run in terminal'
+
+   ![mate-open-t](https://github.com/user-attachments/assets/8ced67f0-bbea-4133-8c80-efaa90fc85eb)
+
 - In other environments it may be necessary to start the installer script by opening a terminal first.
 
   In the file-manager folder > right click > open in terminal >  type ` ./qqX_setup_and_install `  << note prefix `./`
@@ -56,7 +60,7 @@ Extract the qqX files & run the installer:
 
 - With both Dolphin & Thunar, avoid double click and execute or the installer will fail to load.
 
-![installer-menu-kde-konsole](https://github.com/user-attachments/assets/96f3ab53-b312-4a28-93b7-a94bc57c6427)
+  ![installer-menu-kde-konsole-8](https://github.com/user-attachments/assets/5be5331e-1ab1-4615-88bc-937375b9080e)
 
 Further notes are in the installer script itself.
 
@@ -64,7 +68,7 @@ Further notes are in the installer script itself.
 
 - If you have existing *quickemu* virtual machines, start qqX and edit the settings file to point to where they are.
 
-  ![copy location](https://github.com/TuxVinyards/qqX/assets/3956806/13ca993f-34aa-477a-878c-b859e5725c97)
+  ![vmq-folder](https://github.com/user-attachments/assets/a7987fb0-7b6c-4670-9e08-05a30816826f)
 
 - 'VMQs' is the standard default, in your Home folder, next to Downloads & Videos.
 
