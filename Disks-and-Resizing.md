@@ -34,9 +34,13 @@ Use the [disk] option to resize.
 
 Gparted will auto-detect the change in envelope size and auto offer to 'fix' things.  KDE partition manager may not do this and will need the partition deleting in order to reach the new envelope size. This software is not always installed and may need to be added. 
 
-- A workaround for KDE distros can be to copy the disks to a different folder, then mount them as second drives to Gnome based distro. A Live ISO is sufficient, as long as the .conf has been edited. 
+- A workaround for KDE distros can be to copy the disks to a Gnome based distro VM folder, then mount them as Gnome second drives. Even a simple Live ISO is sufficient, as long as the .conf has the Drive added to it. 
 
-- This workaround should function with any main drives too, including Windows.
+- This workaround should function with main drives too, including Windows.
+
+- Or not. Sometimes only Windows will fix NTFS, even if Gparted has already done the main lifting. Windows has 'Check and repair' plus 'Defrag' and Trim functions that can fix things sometimes where others can't.
+
+![shared-ntfs-checked-defragged-windows](https://github.com/user-attachments/assets/4a338f4b-25d7-488e-9f69-10410012dcfb)
 
 ### BOOTING from ISO's
 
