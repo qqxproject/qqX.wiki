@@ -31,8 +31,6 @@ Qemu may be listed with various names:
 
 - Other users may see the listing as 'qemu-system-x86_64' with 'qemu-system-aarch64' only needed if you wish to emulate Arm etc ...
 
-- Solus currently won't run quickemu in UEFI mode, so no Windows 11 for now. See repo issue [here](https://github.com/getsolus/packages/issues/3487)
-
 Or test out the qqX difference on your existing VM's:
 
 - qqX has been designed to work happily alongside quickgui or any quickemu shortcuts, if you already have them.
@@ -40,6 +38,8 @@ Or test out the qqX difference on your existing VM's:
 The standard _Quickemu_ instructions may be found on the [quickemu-project pages](https://github.com/quickemu-project/quickemu/wiki/01-Installation)
 
 - Note that Quickemu has no dedicated folders (yet) for the manual installation to 'PATH'. The usual method is to place all the files loose in `/usr/bin` 
+
+- qqX will install on Solus but currently quickemu won't run in UEFI mode, so no Windows 11 for now. See repo issue [here](https://github.com/getsolus/packages/issues/3487)
 
 ### When you are ready
 
