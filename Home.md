@@ -1,14 +1,14 @@
 # qqX - Quickemu Virtual Machine Manager 
 
-The vast majority of Linux distributions are standards compliant and qqX will generally run straight 'out of the box'. 
+qqX will generally run straight 'out of the box' on the vast majority of Linux distributions. 
 
-Details on Filesystem Hierarchy Standards [here](https://en.wikipedia.org/wiki/Filesystem_Hierarchy_Standard)
-
-Users of non Standard OS's such as NixOS, should view the installer script & read issue [#1](https://github.com/TuxVinyards/qqX/issues/1) 
+- Users of non-standard OS's such as NixOS, should view the installer script, plus read issue [#1](https://github.com/TuxVinyards/qqX/issues/1) and details on Filesystem Hierarchy Standards [here](https://en.wikipedia.org/wiki/Filesystem_Hierarchy_Standard)
 
 Installation on Windows hardware has now been partly implemented via the WSL Linux Subsystem with support being hopefully in an upcoming release.
 
 Running on physical MacOS Hosts is unfortunately not supported at present, due to BSD variances.
+
+- Installer includes an easy un-installer, if you don't like it .....
 
 
 ## How to Install
@@ -24,7 +24,6 @@ Start from scratch:
 - Newer [branches](https://github.com/TuxVinyards/qqX/branches), if present, may have the latest tweaks or features, and may possibly have bug fixes. Branches with a single third number element of '0' are auto designated as beta when loaded. 
 
 - No further software, support structures or dependencies should be needed.
-
 
 Qemu may be listed with various names: 
 
