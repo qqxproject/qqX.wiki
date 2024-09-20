@@ -17,7 +17,7 @@ Start from scratch:
 
 - From version 1.8 onwards, the installation of quickemu is _not_ essential.
 
-- Most users need only install 'qemu' and 'spice-gtk'. Some distro versions may require 'curl', 'jq' and 'bc'.
+- Most users need only install `qemu` and `spice-gtk` Some distro versions may require `curl wget jq bc`
 
 - Follow up with 'qqX'. The latest [release](https://github.com/TuxVinyards/qqX/releases/latest) will have been carefully tested. Click on the 'code' button and 'download zip'.
 
@@ -30,6 +30,8 @@ Qemu may be listed with various names:
 - **Arch** users should install 'qemu-desktop' not qemu-base.  
 
 - Other users may see the listing as 'qemu-system-x86_64' with 'qemu-system-aarch64' only needed if you wish to emulate Arm etc ...
+
+Spice gtk may be listed as `spice-client-gtk`
 
 Or test out the qqX difference on your existing VM's:
 
@@ -57,7 +59,7 @@ Extract the qqX files & run the installer:
 
 - In KDE, only use 'run in konsole' or as above. 
 
-- With both Dolphin & Thunar, avoid double click and execute or the installer will fail to load.
+- With both Dolphin & Thunar, currently avoid double click and execute or the installer will fail to load. (WiP)
 
   ![installer-menu-kde-konsole-8](https://github.com/user-attachments/assets/5be5331e-1ab1-4615-88bc-937375b9080e)
 
