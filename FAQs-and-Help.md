@@ -49,9 +49,11 @@ Both Quickgui and GnomeBoxes only offer Spicy.  Quickemu itself will offer sever
 
 SDL tends to be faster and crisper than Spicy. But in GL mode, Spicy is scaleable and offers cut and paste between the guest and host.
 
-SDL will scale with GL turned off.  Cut and paste should hopefully be available some time in 2024 ...
+SDL will scale with GL turned off.  Cut and paste should _hopefully_ be available some time in 2024/25 ...  
 
-Windows will generally run faster with GL turned off.  Set gl="off" in the .conf file.  
+It is a known issue with OpenSUSE that SDL is not available ... No workarounds appear present.
+
+Windows will generally run faster with GL turned off.  Set gl="off" in the .conf file. See notes on GPU pass-thru if faster performance is needed.
 
 GTK has generally less abilities but can sometimes work when the other two might fail.
 
