@@ -72,13 +72,13 @@ Improvements with Quickemu have been translated to qqX and the display is now mu
 
 Settings > displays > advanced > show resolutions list > show all
 
-The MacOS reportage of very little memory usage may be ignored. An allocation of 256MB is made in the latest Quickemu code.
-
-Dynamic wallpapers may not be available. 
+Mac seems to be able to use 1280 and then take control of the outcome itself, once set up. Avoid selecting 'high res' or only part screens will display. Sequoia sizes need to be specified in the conf file:
 
 The June 17 2024 adjustments allow for sizes to be added to the .conf file. A line `MacScreenRes="XxY"` may be used. Standard Stock sizes: 2560x1440  1920x1080  1280x720; Default is 1280x720. 
 
-Mac seems to be able to use 1280 and then takes control of the outcome itself, once set up. Unless it's Sequoia where it needs to be specified in the conf file:
+The MacOS reportage of very little memory usage may be ignored. An allocation of 256MB is made in the latest Quickemu code.
+
+Dynamic wallpapers may not be available. 
 
 ![seq-screen-res](https://github.com/TuxVinyards/qqX/assets/3956806/a155cb95-6196-49bf-b8c9-602e68a4a623)
 
