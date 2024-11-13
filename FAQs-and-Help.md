@@ -6,6 +6,14 @@ Download and try a different machine, a different distro .... Does that work?
 
 Is it the specific distro that won't work? Or is it the whole of your Setup?
 
+Has qqX or Quickemu both stopped following a system update? It may be that a system update broke things.
+
+Check for new [commits](https://github.com/TuxVinyards/qqX/commits/main/) to see if any fixes have been issued.
+
+Also check the qqX [branches](https://github.com/TuxVinyards/qqX/branches)
+
+Do the same for [Quickemu](https://github.com/quickemu-project/quickemu/commits/master/)
+
 Try Quickemu directly at the command prompt from the .conf folder: `quickemu --vm name.conf`
 
 Try different [versions](https://github.com/quickemu-project/quickemu/releases). Paste a copy of the quickemu script into that folder too. Run with a `./` prefix, eg. `./quickemu --vm name.conf`
