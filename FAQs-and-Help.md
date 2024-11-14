@@ -6,19 +6,23 @@ Download and try a different machine, a different distro .... Does that work?
 
 Is it the specific distro that won't work? Or is it the whole of your Setup?
 
-Has qqX or Quickemu both stopped following a system update? It may be that a system update broke things.
+Have you tried switching to [FreeSpirit](https://github.com/TuxVinyards/qqX/wiki/FreeBird) or or even backwards to HomeBird?
 
-Check for new [commits](https://github.com/TuxVinyards/qqX/commits/main/) to see if any fixes have been issued.
+Have both qqX and Quickemu stopped following a system update? It may be that a system update broke things.
 
-Also check the qqX [branches](https://github.com/TuxVinyards/qqX/branches)
+Check for new [commits](https://github.com/TuxVinyards/qqX/commits/main/) to see if any fixes have been issued. Also check the qqX [branches](https://github.com/TuxVinyards/qqX/branches)
+
+When checking for [issues](https://github.com/TuxVinyards/qqX/issues) make sure view `is:closed` not just `is:open`
+
+To get the very latest code, download from the 'clone' button, not from the releases tab.
 
 Do the same for [Quickemu](https://github.com/quickemu-project/quickemu/commits/master/)
 
 Try Quickemu directly at the command prompt from the .conf folder: `quickemu --vm name.conf`
 
-Try different [versions](https://github.com/quickemu-project/quickemu/releases). Paste a copy of the quickemu script into that folder too. Run with a `./` prefix, eg. `./quickemu --vm name.conf`
+Paste a copy of the quickemu script into that folder too. Run with a `./` prefix, eg. `./quickemu --vm name.conf`
 
-Make sure that your system & all your underlying Quickemu dependencies are up-to-date.
+Make sure that both your system and all your underlying Quickemu [dependencies](https://github.com/quickemu-project/quickemu/wiki/01-Installation#any-linux-installing-from-source) are up-to-date.
 
 Also check your Host OS repository for different Qemu and Quickemu variants eg. base, full and desktop etc
 
