@@ -26,6 +26,19 @@ SharedDrive always loads as 'virtio-blk-pci'   See https://en.wikipedia.org/wiki
 
 - qqX adds SecondDrives to the .CONF FILE, eg as ="Windows-11/storage.qcow2" 
 
+### ACCESS
+
+qqX version 1.11 adds the ability to mount and view qcow2 drives within the host's file manager
+
+If your drives only have `root` access, the following commands can help give general user permissions:
+
+```bash
+sudo chown $USER:$USER "mounted-drive-name"
+
+chmod 775 "mounted-drive-name"
+
+```
+
 ### RESIZING
 
 Use the [disk] option to resize.  
