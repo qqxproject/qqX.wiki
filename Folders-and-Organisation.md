@@ -6,9 +6,11 @@ Folders may be totally separate, even on separate drives. Or they may be simple 
 
 Open your file manager. Navigate to where you want the folder and create it as normal. Set your address bar to text mode and copy.
 
-Simply paste in the whole folder path and you are good to go. 
+Simply paste in the whole folder path into the settings file and you are good to go. 
 
 - If you want to move a folder from one place to another, it is best to use the [mv] utility as it will update all the file paths in the .conf   file for you and save you a whole load of tedium and aggro.
+
+- To add sym-linked VM's to an empty folder, load up the target VM in qqX, use the [ln] option. The original VM will remain where it is. More details below.
 
 - Alternatively, the empty folder can become home to whole new distros.  If you need folders, will you know the routine by now ...
 
