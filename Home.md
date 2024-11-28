@@ -57,9 +57,9 @@ Extract the qqX files & run the installer:
 
   In the file-manager folder > right click > open in terminal >  type ` ./qqX_setup_and_install `  << note prefix `./`
 
-- In KDE, only use 'run in konsole' or as above. 
+- In KDE, use 'run in konsole' or as above. 
 
-- With both Dolphin & Thunar, currently avoid double click and execute or the installer will fail to load. (WiP)
+- From version 1.11, with both Dolphin & Thunar the installer may be double clicked and executed.
 
   ![installer-menu-kde-konsole-8](https://github.com/user-attachments/assets/5be5331e-1ab1-4615-88bc-937375b9080e)
 
@@ -119,8 +119,6 @@ All folders can be easily moved around, _but_ make sure that they have their .co
 Multiple folders can help organise your distros. You can edit which VMs to show first in the general settings.
 
 If you you are finding the interface a bit cramped, re-run the installer making sure to run the desktop part. This will allow you to tweak the terminal size. 
-
-Remember that terminal window sizing is measured in columns, so it is affected by the font size. For fonts you may need to see your host distro control panel.
 
 The qqX downloader script will have done this. But you can manually check the download integrity by opening a terminal in the release's download folder and typing `sha256sum -c qqX-` "tab-key" `.s` "tab-key", if you have downloaded both of the named files from the release tab.
 
