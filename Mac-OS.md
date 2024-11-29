@@ -1,10 +1,10 @@
-## Running MacOS is now much faster and much improved.
+## Running MacOS is now much faster and much improved
 
 Recent work has been done on Quickemu, whilst qqX 1.8.07 adds further tweaks and adjustments.
 
-### Guest Installation 
+### Guest Installation
 
-Using qqX's iMacPro 2017 (Skylake Xeon) virtual CPU formula, the latest Sonoma 14.5 [release](https://developer.apple.com/documentation/macos-release-notes) runs without problem. 
+Using qqX's iMacPro 2017 (Skylake Xeon) virtual CPU formula, the latest Sonoma 14.5 [release](https://developer.apple.com/documentation/macos-release-notes) runs without problem.
 
 The early May Mac installer worked well but the end of May Mac installer is not recommended. The best current route is to install Ventura and then upgrade. See the _full_ walk-thru [here](#installation-walk-through)
 
@@ -50,35 +50,35 @@ On the Mac VM, open a terminal, type `bash` and `enter` to switch to bash, type 
 
 Speed comparison:
 
-```
+```bash
 time for i in {1..10000} ; do  bc <<< "scale=10; $i*22/7" ; done
 ```
 
 Host CPU:
 
-``` 
+```bash
 lscpu | grep -i flags | cut -d ':' -f 2- | tr ' ' '\n' | sort | cat -s | column 
 ```
 
 Guest (VM) CPU:
 
-``` 
+```bash
 sysctl -a | grep machdep.cpu | grep features | tr ' ' '\n' | grep -v features | sort | column
 ```
 
 ## Graphics
 
-Improvements with Quickemu have been translated to qqX and the display is now much better. 
+Improvements with Quickemu have been translated to qqX and the display is now much better.
 
 Settings > displays > advanced > show resolutions list > show all
 
 Mac seems to be able to use 1280 and then take control of the outcome itself, once set up. Avoid selecting 'high res' or only part screens will display. Sequoia sizes need to be specified in the conf file:
 
-The June 17 2024 adjustments allow for sizes to be added to the .conf file. A line `MacScreenRes="XxY"` may be used. Standard Stock sizes: 2560x1440  1920x1080  1280x720; Default is 1280x720. 
+The June 17 2024 adjustments allow for sizes to be added to the .conf file. A line `MacScreenRes="XxY"` may be used. Standard Stock sizes: 2560x1440  1920x1080  1280x720; Default is 1280x720.
 
 The MacOS reportage of very little memory usage may be ignored. An allocation of 256MB is made in the latest Quickemu code.
 
-Dynamic wallpapers may not be available. 
+Dynamic wallpapers may not be available.
 
 ![seq-screen-res](https://github.com/TuxVinyards/qqX/assets/3956806/a155cb95-6196-49bf-b8c9-602e68a4a623)
 
@@ -96,7 +96,7 @@ Ideally MacOS should have 8G plus and Quickemu will complain if it is not there.
 
 ## Hackintosh
 
-Differently to Microsoft who even supply setups for developers to test and run as VM's, Apple don't make it easy for anyone setting up a 'Hackintosh' whether virtual or otherwise. 
+Differently to Microsoft who even supply setups for developers to test and run as VM's, Apple don't make it easy for anyone setting up a 'Hackintosh' whether virtual or otherwise.
 
 The whole running of MacOS is a bit of a legal grey area.  There's plenty of discussion on the web on the topic. The EULA says you shouldn't install MacOS on non-Apple hardware. But the EULA is not a legal document ...
 
@@ -104,7 +104,7 @@ Apple can see that you are running a virtual machine. But instead of being up-fr
 
 ## Installation walk-through
 
-### The following screenshots are from the early May Sonoma 14.5 release. The one without the problems. 
+### The following screenshots are from the early May Sonoma 14.5 release, the one without the problems
 
 The procedure is much the same for Ventura.
 
@@ -144,7 +144,7 @@ As previously, the '29mins' screen will reduce more quickly than reported.
 
 ![stage2b](https://github.com/TuxVinyards/qqX/assets/3956806/06adb7c3-2af4-47c2-8ada-0edee862c578)
 
-On the next occasion you should see the option for the new drive. 
+On the next occasion you should see the option for the new drive.
 
 ### Stage 3
 
@@ -170,11 +170,12 @@ Installation is nearing the end when the 'ramrod' screen appears.
 
 The following upgrade has currently been tested on Sonoma:
 
-Boot the MacOS VM.  Open Safari, navigate to here in order to copy the link, then download the file; approximately 15 GiB. 
+Boot the MacOS VM.  Open Safari, navigate to here in order to copy the link, then download the file; approximately 15 GiB.
 
-``` 
+```html
 https://swcdn.apple.com/content/downloads/50/33/052-49060-A_SUZPTRSXUG/rshd6um52uzcxnr1u85utqhl124vmsph1c/InstallAssistant.pkg
 ```
+
 Using Finder, go to Downloads click on the file. In the dialog choose location as Downloads, then run the application.
 
 ![sequ-upd-2](https://github.com/TuxVinyards/qqX/assets/3956806/167715b2-4e04-4f6d-b5a6-0064173b87fe)
@@ -204,5 +205,3 @@ Controls for terminal fonts and appearance are on the top bar when the terminal 
 ### Further reading
 
 Also see <https://github.com/quickemu-project/quickemu/wiki/03-Create-macOS-virtual-machines> in particular the notes on enabling `trim` in order to keep down the hard drive size.
-
-
