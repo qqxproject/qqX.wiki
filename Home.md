@@ -43,9 +43,28 @@ The standard _Quickemu_ instructions may be found on the [quickemu-project pages
 
 - qqX will install on Solus but currently quickemu won't run in UEFI mode, so no Windows 11 for now. See repo issue [here](https://github.com/getsolus/packages/issues/3487)
 
+### Extract the files
+
+_For most usage cases, simply right clicking in a file manager_ and selecting extract or extract with ....
+
+At the Cmd Line, create a folder of similar name to the tar.gz file eg qqX-1.11.0.02 and extract as so:
+
+```bash
+mkdir qqX-1.11.0.02
+
+mv qqX-1.11.0.02.tar*.* ./qqX-1.11.0.02/
+
+cd qqX-1.11.0.02
+
+sha256sum -c qqX-1.11.0.02.tar.gz.sha256 
+qqX-1.11.0.02.tar.gz: OK
+
+tar xvfz qqX-1.11.0.02.tar.gz
+```
+
 ### When you are ready
 
-Extract the qqX files & run the installer:
+Run the installer:
 
 - In many file managers you can usually right click, then run as program, or similar.
 
