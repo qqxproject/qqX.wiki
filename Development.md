@@ -26,12 +26,14 @@ Snapshot your VM's and check your work using varying flavours. Indispensable, of
 
 - [x] In menu hot-swap of code base
 - [x] In menu select to boot from ISO, instead of virtual hard drive
-- Add Windows languages quickget options
+- [x] Add Windows languages quickget options
 - [x] Add screen ratio WxH option (FreeSpirit)
 - [x] Improve restart of partial downloads 
 - [x] Fix 4.9.5 changes to some Distro Pages not showing
-- Windows WSL Hosting, hopefully.
 
+### Roadmap 1.12
+
+- Windows WSL Hosting, hopefully.
 
 ### Future
 
@@ -56,3 +58,4 @@ Other useful VS Code extensions:
 
 <https://marketplace.visualstudio.com/items?itemName=AiryShift.spaces-inside-braces>
 
+For users of KDE, the improved capabilities of KATE are worth a mention. Of note the ability to run shellcheck as an extension.
