@@ -17,7 +17,8 @@ Start from scratch:
 
 - From version 1.8 onwards, the installation of quickemu is _not_ essential.
 
-- Most users need only install `qemu` and `spice-gtk` Some distro versions may require `curl wget jq bc`
+- Most users need only install `qemu` and `spice-gtk`  
+Some distro versions may need `curl` `7z` `jq` `bc` and possibly `xrandr`
 
 - Follow up with 'qqX'. The latest [release](https://github.com/TuxVinyards/qqX/releases/latest) will have been carefully tested. Click on the 'code' button and 'download zip'.
 
@@ -28,6 +29,10 @@ Start from scratch:
 Qemu may be listed with various names: 
 
 - **Arch** users should install 'qemu-desktop' not qemu-base.  
+
+- **Debian LTS** based distros may need several separate components to create the packages 
+
+- Distros with QEMU version 7 will show `gui-module` `ui-ui` error messages but these may be ignored
 
 - Other users may see the listing as 'qemu-system-x86_64' with 'qemu-system-aarch64' only needed if you wish to emulate Arm etc ...
 
