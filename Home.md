@@ -123,32 +123,39 @@ When you know that everything is working correctly, you can start exploring ...
 
 ## Adjusting the terminal
 
-TO MANUALLY SPECIFY the terminal name, the installer script's 'UserTerm' variable may be used.
+qqX will test and setup most standard desktop associated terminals without problem.
 
-  From qqX version 1.10.02 onwards, a 'CustomTerminalProfile' will now be stored in the qqX settings folder.
-  This file will be checked and auto-read when carrying out updates.
+To MANUALLY SPECIFY the terminal name, the installer script's 'UserTerm' variable may be edited.
 
-  For first installs or profile re-imposition this installer script may be directly edited.
-  Open the script in a standard text editor at around line 240.
+- Open the script in a standard text editor. From Version 1.11 this is located at the start of the script.
 
-  If updating, the file '$HOME/.qqX/qqX_term.conf' may also be edited (hidden) 
-  MAKE SURE to SELECT option [r] reconfigure desktop launcher, as this where the terminal command is finally used.
+From qqX version 1.10.02 onwards, a 'CustomTerminalProfile' will now be stored in the qqX settings folder.
+This file will be checked and auto-read when carrying out updates. The (hidden) file '$HOME/.qqX/qqX_term.conf' may also be edited.
+ 
+MAKE SURE to SELECT option `[r] reconfigure desktop launcher` during installation, if changing the terminal command
 
-  It is quite common for different distros to rename or tweak a standard terminal.
-  Typing the terminal name, followed by '--help' should give you a list of the parameters that you can use.
-  Note that options can vary slightly and can also be subject to theming or desktop environment overides.
+### Profile options
 
-  For actual 'XTERM' itself, also edit the installer script's 'CustomTerminalProfile' 
-  eg  xterm -geometry 145x50 -fa truetype -fs 12
+It is quite common for different distros to rename or tweak a standard terminal.
+Typing the terminal name, followed by '--help' should give you a list of the parameters that you can use.
+Note that options can vary slightly and can also be subject to theming or desktop environment overrides.
 
-  For CUSTOM PROFILES, only one profile line is required and the actual sizes are best stated.
-  Auto-updating size variable lines are difficult to set, due to 'escaping' routines, 
-  but may be initially be copied, if wished. Size variables will eventually become overwritten as numerics. 
+For actual 'XTERM' itself, also edit the installer script's 'CustomTerminalProfile' 
+eg  xterm -geometry 145x50 -fa truetype -fs 12
+
+For CUSTOM PROFILES, only one profile line is required and the actual sizes are best stated.
+Auto-updating size variable lines are difficult to set, due to 'escaping' routines, 
+but may be initially be copied, if wished. Size variables will eventually become overwritten as numerics. 
   
-  eg.  CustomTerminalProfile=" --geometry=145x50 --hide-menubar --title=qqX "
+eg.  CustomTerminalProfile=" --geometry=145x50 --hide-menubar --title=qqX "
 
-  Remember that width and height are column/row units which are based on the size of your terminal font
-  and that the window size will alter when the font size is changed.
+Remember that width and height are normally column/row units which are based on the size of your terminal font
+and that the window size will alter when the font size is changed.
+
+- CUSTOM terminal sizes & profile may be _initially_ set just after the initial system checking lines, at around line 290
+in the target script "./qqX_system_install" in the qqX.system folder. See notes in the target script.
+
+- OR may be adjusted in the qqX config file following initial setup, which is possibly easier.
 
 ### Other Installation Tips
 
@@ -159,6 +166,8 @@ Multiple folders can help organise your distros. You can edit which VMs to show 
 If you you are finding the interface a bit cramped, re-run the installer making sure to run the desktop part. This will allow you to tweak the terminal size. 
 
 The qqX downloader script will have done this. But you can manually check the download integrity by opening a terminal in the release's download folder and typing `sha256sum -c qqX-` "tab-key" `.s` "tab-key", if you have downloaded both of the named files from the release tab.
+
+## Finally
 
 Please report any unnoticed errors. Also any difficulties you may have encountered. By using this software you become a valued member of the community and can help make this software better for others.
 
