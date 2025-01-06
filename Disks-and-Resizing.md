@@ -71,6 +71,10 @@ By pressing the 'esc' key during initial boot, you can access the Tiano boot man
 
 ### Other Tools
 
-Release 1.1.05, added an extra layer of qemu-img disk health checks to the disk info function.
+Release 1.1.05 added an extra layer of qemu-img disk health checks to the disk info function.
 
 ![disk error alert crop](https://github.com/TuxVinyards/qqX/assets/3956806/7edf972c-3c18-4f33-8096-2c1cbc5ba4f5)
+
+Release 1.11.02 added a utility to mount qcow2 disks in the host filemanager
+
+![qqX-qcow2-mount-in-filemanager](https://github.com/user-attachments/assets/91cc82cd-1d89-4824-a7be-b9466bef7a81)
