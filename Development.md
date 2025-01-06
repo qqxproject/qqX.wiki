@@ -59,3 +59,9 @@ Other useful VS Code extensions:
 <https://marketplace.visualstudio.com/items?itemName=AiryShift.spaces-inside-braces>
 
 For users of KDE, the improved capabilities of KATE are worth a mention. Of note the ability to run shellcheck as an extension.
+
+## qqX exclusive fixes
+
+@ Jan 2025 A new [branch](https://github.com/TuxVinyards/qqX/tree/quickget-distro-fixes-2025) now contains qqX exclusive fixes for multiple distro downloads.
+
+The use of [floatversion](https://github.com/TuxVinyards/floatversion) allows qqX to make easy adjustments to Quickget that are not possible with standard Quickemu. 
