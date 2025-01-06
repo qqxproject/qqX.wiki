@@ -39,3 +39,12 @@ Further reading on the MacOS tweaks see [here](https://github.com/TuxVinyards/qu
 ![nested-vm-sys-problem](https://github.com/user-attachments/assets/2b753445-530d-476a-8a86-25a6ad6b6e14)
 
 The Quickemu problem, where telescoped/nested VM grind to a halt, doesn't happen when using the qqX builtins ....
+
+## qqX exclusive fixes
+
+@ Jan 2025 A new [branch](https://github.com/TuxVinyards/qqX/tree/quickget-distro-fixes-2025) now contains qqX exclusive fixes for multiple distro downloads.
+
+The use of [floatversion](https://github.com/TuxVinyards/floatversion) allows qqX to make easy adjustments to Quickget that are not possible with standard Quickemu. 
+
+
+
