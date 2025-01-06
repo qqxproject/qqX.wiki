@@ -2,29 +2,25 @@
 
 qqX will generally run straight 'out of the box' on the vast majority of Linux distributions. 
 
+## Host Systems
+
+- Installation on Windows hosts has now been partly implemented via the WSL Linux Subsystem with support hopefully in an upcoming release.
+
+- Running on physical MacOS hosts is unfortunately not supported at present, due to BSD variances.
+
 - Users of non-standard OS's such as NixOS, should view the installer script, plus read issue [#1](https://github.com/TuxVinyards/qqX/issues/1) and details on Filesystem Hierarchy Standards [here](https://en.wikipedia.org/wiki/Filesystem_Hierarchy_Standard)
 
-Installation on Windows hardware has now been partly implemented via the WSL Linux Subsystem with support being hopefully in an upcoming release.
+- On Solus, _quickemu_ won't currently run in UEFI mode, so no Windows 11 for now. See repo issue [here](https://github.com/getsolus/packages/issues/3487)
 
-Running on physical MacOS Hosts is unfortunately not supported at present, due to BSD variances.
+# Install from scratch
 
-- Installer includes an easy un-installer, if you don't like it .....
-
-
-## How to Install
-
-Start from scratch:
-
-- From version 1.8 onwards, the installation of quickemu is _not_ essential.
-
-- Most users need only install `qemu` and `spice-gtk`  
-Some distro versions may need `curl` `7z` `jq` `bc` and possibly `xrandr`
-
-- Follow up with 'qqX'. The latest [release](https://github.com/TuxVinyards/qqX/releases/latest) will have been carefully tested. Click on the 'code' button and 'download zip'.
-
-- Newer [branches](https://github.com/TuxVinyards/qqX/branches), if present, may have the latest tweaks or features, and may possibly have bug fixes. Branches with a single third number element of '0' are auto designated as beta when loaded. 
+- Most users need only install `qemu` `spice-gtk` and `qqX`
+ 
+- Some distro versions may need `curl` `7z` `jq` `bc` and possibly `xrandr`
 
 - No further software, support structures or dependencies should be needed.
+
+## Qemu
 
 Qemu may be listed with various names: 
 
@@ -32,27 +28,37 @@ Qemu may be listed with various names:
 
 - **Debian LTS** based distros may need several separate components to create the packages 
 
-- Distros with QEMU version 7 will show `gui-module` `ui-ui` error messages but these may be ignored
+- Distros with older QEMU versions may show occasional error messages. Of note, at Jan 2025 Ver 7 can show `gui-module` `ui-ui` errors but tests seem to show these can be ignored.
 
-- Other users may see the listing as 'qemu-system-x86_64' with 'qemu-system-aarch64' only needed if you wish to emulate Arm etc ...
+Some users may see Qemu listed by architecture as in `qemu-system-x86_64` and `qemu-system-aarch64` 
+
+- Only 'x86_64' is needed unless you wish to emulate Arm etc ...
 
 Spice gtk may be listed as `spice-client-gtk`
 
-Or test out the qqX difference on your existing VM's:
+## Install on top of Quickemu
+
+Test out the qqX difference on your existing VM's:
 
 - qqX has been designed to work happily alongside quickgui or any quickemu shortcuts, if you already have them.
 
+- The installation of quickemu is _not_ essential but **Ubuntu** packages are available and will install the dependencies ...
+
 The standard _Quickemu_ instructions may be found on the [quickemu-project pages](https://github.com/quickemu-project/quickemu/wiki/01-Installation)
 
-- Note that Quickemu has no dedicated folders (yet) for the manual installation to 'PATH'. The usual method is to place all the files loose in `/usr/bin` 
+# qqX
 
-- qqX will install on Solus but currently quickemu won't run in UEFI mode, so no Windows 11 for now. See repo issue [here](https://github.com/getsolus/packages/issues/3487)
+- Download via the latest qqX [release](https://github.com/TuxVinyards/qqX/releases/latest) which will have been carefully tested.
 
-### Extract the files
+- Alternatively, newer [branches](https://github.com/TuxVinyards/qqX/branches), if present, may have the latest tweaks or features, and may possibly have bug fixes.  Switch branches, click on the 'code' button and 'download zip'.
 
-_For most usage cases, simply right clicking in a file manager_ and selecting extract or extract with ....
+### File Manager
 
-At the Cmd Line, create a folder of similar name to the tar.gz file eg qqX-1.11.0.02 and extract as so:
+- _For most usage cases, simply right clicking in a file manager_ and selecting extract or extract with ....
+
+### Cmd Line
+
+Create a folder of similar name to the tar.gz file eg qqX-1.11.0.02 and extract as so:
 
 ```bash
 mkdir qqX-1.11.0.02
@@ -87,9 +93,13 @@ Run the installer:
 
   ![installer-menu-kde-konsole-8](https://github.com/user-attachments/assets/5be5331e-1ab1-4615-88bc-937375b9080e)
 
+#### Uninstall
+
+-  Re-run the installer and select to remove ...
+
 Further notes are in the installer script itself.
 
-### The installer will need a default VM folder
+## Default VM folder
 
 - If you have existing *quickemu* virtual machines, start qqX and edit the settings file to point to where they are.
 
@@ -107,9 +117,9 @@ When you know that everything is working correctly, you can start exploring ...
 
 - The qqX installer can be used to _update, reinstall, uninstall or reconfigure_.
 
-### Setting up the terminal
+## Adjusting the terminal
 
-- TO MANUALLY SPECIFY the terminal name, the installer script's 'UserTerm' variable may be used.
+TO MANUALLY SPECIFY the terminal name, the installer script's 'UserTerm' variable may be used.
 
   From qqX version 1.10.02 onwards, a 'CustomTerminalProfile' will now be stored in the qqX settings folder.
   This file will be checked and auto-read when carrying out updates.
@@ -136,7 +146,7 @@ When you know that everything is working correctly, you can start exploring ...
   Remember that width and height are column/row units which are based on the size of your terminal font
   and that the window size will alter when the font size is changed.
 
-### Installation Tips
+### Other Installation Tips
 
 All folders can be easily moved around, _but_ make sure that they have their .conf file next to them. And make sure the _config internals_ point correctly. From version 1.7 onwards, there is now a handy move and rename tool to make this even easier still.
 
