@@ -39,6 +39,11 @@ chmod 775 "mounted-drive-name"
 
 ```
 
+Gnome Disks has a neat 'take ownership' option:
+
+![second-disk-take-ownership-1280](https://github.com/user-attachments/assets/e81e6933-d5ff-48d4-9e1f-20f65407677e)
+
+
 ### RESIZING
 
 Use the [disk] option to resize.  
