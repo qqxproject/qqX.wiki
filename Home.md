@@ -50,7 +50,7 @@ The standard _Quickemu_ instructions may be found on the [quickemu-project pages
 
 - Download via the latest qqX [release](https://github.com/TuxVinyards/qqX/releases/latest) which will have been carefully tested.
 
-- Alternatively, newer [branches](https://github.com/TuxVinyards/qqX/branches), if present, may have the latest tweaks or features, and may possibly have bug fixes.  Switch branches, click on the 'code' button and 'download zip'.
+- Alternatively, if newer [branches](https://github.com/TuxVinyards/qqX/branches) are present, they may have the latest tweaks or features, and may possibly have bug fixes. Switch branches, click on the 'code' button and 'download zip'.
 
 ### File Manager
 
@@ -83,19 +83,23 @@ Run the installer:
 
    ![mate-open-t](https://github.com/user-attachments/assets/8ced67f0-bbea-4133-8c80-efaa90fc85eb)
 
-- In other environments it may be necessary to start the installer script by opening a terminal first.
+- In KDE/Dolphin, use 'run in konsole' or double click and execute. 
 
-  In the file-manager folder > right click > open in terminal >  type ` ./qqX_setup_and_install `  << note prefix `./`
+- Also with Thunar, if the run scripts preference has been set.
 
-- In KDE, use 'run in konsole' or as above. 
 
-- From version 1.11, with both Dolphin & Thunar the installer may be double clicked and executed.
+![installer-menu-kde-konsole-8](https://github.com/user-attachments/assets/5be5331e-1ab1-4615-88bc-937375b9080e)
 
-  ![installer-menu-kde-konsole-8](https://github.com/user-attachments/assets/5be5331e-1ab1-4615-88bc-937375b9080e)
+
+In other environments it may be necessary to start the installer script by opening a terminal first.
+
+- In the file-manager folder > right click > open in terminal >  type ` ./qqX_setup_and_install `  << note prefix `./`
 
 #### Uninstall
 
--  Re-run the installer and select to remove ...
+-  Re-run the installer and select to remove ...  
+
+- To downgrade, using the installer from an earlier release will normally work without the the need to uninstall first.
 
 Further notes are in the installer script itself.
 
