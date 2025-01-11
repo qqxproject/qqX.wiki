@@ -52,25 +52,29 @@ The standard _Quickemu_ instructions may be found on the [quickemu-project pages
 
 - Alternatively, if newer [branches](https://github.com/TuxVinyards/qqX/branches) are present, they may have the latest tweaks or features, and may possibly have bug fixes. Switch branches, click on the 'code' button and 'download zip'.
 
+![qqX-releases-folder](https://github.com/user-attachments/assets/f4b42f6b-d7ab-4ea8-ad96-b6e27b273e5c)
+
+- Default Folders for the updater are `~/Downloads/qqX.releases` and `.../VMQs/qqX.releases` but others may be used.
+
 ### File Manager
 
 - _For most usage cases, simply right clicking in a file manager_ and selecting extract or extract with ....
 
 ### Cmd Line
 
-Create a folder of similar name to the tar.gz file eg qqX-1.11.0.02 and extract as so:
+Create a `qqX.releases` folder and a subfolder numbered as per the release. Move the tar.gz file eg qqX-1.11.04 into the subfolder and extract as so:
 
 ```bash
-mkdir qqX-1.11.0.02
+mkdir -p "$HOME/Downloads/qqX.releases/1.11.04"
 
-mv qqX-1.11.0.02.tar*.* ./qqX-1.11.0.02/
+mv qqX-1.11.04.tar.* "$HOME/Downloads/qqX.releases/1.11.04/"
 
-cd qqX-1.11.0.02
+cd "$HOME/Downloads/qqX.releases/1.11.04"
 
-sha256sum -c qqX-1.11.0.02.tar.gz.sha256 
-qqX-1.11.0.02.tar.gz: OK
+sha256sum -c qqX-1.11.04.tar.gz.sha256 
+qqX-1.11.04.tar.gz: OK
 
-tar xvfz qqX-1.11.0.02.tar.gz
+tar xvfz qqX-1.11.04.tar.gz
 ```
 
 ### When you are ready
