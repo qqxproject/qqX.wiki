@@ -26,15 +26,27 @@ Qemu may be listed with various names:
 
 - **Arch** users should install 'qemu-desktop' not qemu-base.  
 
-- **Debian LTS** based distros may need several separate components to create the packages 
-
-- Distros with older QEMU versions may show occasional error messages. Of note, at Jan 2025 Ver 7 can show `gui-module` `ui-ui` errors but tests seem to show these can be ignored.
+- **Debian** based distros may need several separate components to create the packages 
 
 Some users may see Qemu listed by architecture as in `qemu-system-x86_64` and `qemu-system-aarch64` 
 
 - Only 'x86_64' is needed unless you wish to emulate Arm etc ...
 
 Spice gtk may be listed as `spice-client-gtk`
+
+### Older or LTS distros
+
+Some distros can be a long way behind the curve and older QEMU versions may show occasional error messages. 
+
+- Of note, at Jan 2025 Ver 7 can show `gui-module` `ui-ui` errors but tests on Ubuntu 22.04 seem to show these can be ignored.
+
+## TPM
+
+This is needed for Windows guests
+
+Ubuntu 24.04 LTS at 01/2025 is three versions behind for `swtpm`
+
+- This PPA may be used: `https://launchpad.net/~stefanberger/+archive/ubuntu/swtpm-noble`
 
 ## Install on top of Quickemu
 
