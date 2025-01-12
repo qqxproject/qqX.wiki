@@ -44,11 +44,17 @@ If you keep retrying, and from the same IP address, then Microsoft will block yo
 
 See <https://github.com/quickemu-project/quickemu/issues/938>
 
+### Windows Install
+
+Problems can occur from Apparmor > swtpm: Could not open UnixIO socket: Permission denied 
+ 
+- See notes [here](https://github.com/TuxVinyards/qqX/wiki#tpm)
+
 ### MacOS hangs when running the setup
 
 This _has been_ a common event. The setup often used to just sit there and appear to be doing nothing.  
 
-Recent improvements have changed things. See the MacOS wiki page.
+- Recent improvements have changed things. See the [MacOS](https://github.com/TuxVinyards/qqX/wiki/Mac-OS) wiki page.
 
 
 ### SDL vs Spicy 
@@ -77,7 +83,9 @@ See <https://github.com/quickemu-project/quickemu/issues/933>
 
 qqX refreshes the OVMF files in the VM folder from time to time to make sure that any Tiano updates get implemented. 
 
-This is especially important for MacOS folders as they also contain code files. You can run the 'refresh_tiano_vars' process manually run via the [rtv] option in the utils menu. 
+This is especially important for MacOS folders as they also contain code files. 
+
+- You can run the 'refresh_tiano_vars' process manually run via the [rtv] option in the utils menu. 
 
 ### I can't get the mouse to work
 
