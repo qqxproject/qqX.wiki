@@ -50,7 +50,7 @@ The use of [floatversion](https://github.com/TuxVinyards/floatversion) allows qq
 
 Hash Checker:
 
-- https://github.com/TuxVinyards/qqX/commit/3c033015facac58c21bdfd0c6e538e14a62afd5b
+- https://github.com/TuxVinyards/qqX/commit/9f08af90f3bec3e929d4aae08f2191e5c0dd958b#comments
 
 Endeavour:
 
