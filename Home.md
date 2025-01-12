@@ -62,7 +62,7 @@ The standard _Quickemu_ instructions may be found on the [quickemu-project pages
 
 ### Cmd Line
 
-Create a `qqX.releases` folder and a subfolder numbered as per the release. Move the tar.gz file eg qqX-1.11.04 into the subfolder and extract as so:
+Create a `qqX.releases` folder and a subfolder numbered as per the release. Move the tar.gz file into the subfolder and extract as so:
 
 ```bash
 mkdir -p "$HOME/Downloads/qqX.releases/1.11.04"
