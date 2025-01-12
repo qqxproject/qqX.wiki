@@ -48,5 +48,28 @@ The Quickemu problem, where telescoped/nested VM grind to a halt, doesn't happen
 
 The use of [floatversion](https://github.com/TuxVinyards/floatversion) allows qqX to make easy adjustments to Quickget that are not possible with standard Quickemu. 
 
+Hash Checker:
+
+- https://github.com/TuxVinyards/qqX/commit/3c033015facac58c21bdfd0c6e538e14a62afd5b
+
+Endeavour:
+
+- https://github.com/TuxVinyards/qqX/commit/e63a356cdefcd6023106768044d3e65bb534edf4
+
+Mint:
+
+- https://github.com/TuxVinyards/qqX/commit/ed78262e304e50585bb5e56ef546c6c7f7f60de9
+
+Spiral:
+
+- https://github.com/TuxVinyards/qqX/commit/d35f882af090006903c2c8ce575b8c155a2e3939
+
+Bodhi:
+
+- https://github.com/TuxVinyards/qqX/commit/c6b46589866ac322e1063b236e5220e61ec2ab2d
+
+Lite:
+
+- https://github.com/TuxVinyards/qqX/commit/aa7d0203873cfeba5c2dc3c997fcb1d38ed34e63
 
 
