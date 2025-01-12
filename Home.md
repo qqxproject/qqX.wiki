@@ -38,15 +38,19 @@ Spice gtk may be listed as `spice-client-gtk`
 
 Some distros can be a long way behind the curve and older QEMU versions may show occasional error messages. 
 
-- Of note, at Jan 2025 Ver 7 can show `gui-module` `ui-ui` errors but tests on Ubuntu 22.04 seem to show these can be ignored.
+- Ubuntu 22.04 can show `gui-module` `ui-ui` errors but tests seem to show these can be ignored.
 
 ## TPM
 
-This is needed for Windows guests
+This is needed for Ubuntu Server and for installing Windows guests
 
 Ubuntu 24.04 LTS at 01/2025 is three versions behind for `swtpm`
 
 - This PPA may be used: `https://launchpad.net/~stefanberger/+archive/ubuntu/swtpm-noble`
+
+There is an on-going `swtpm / apparmor` [problem](https://github.com/stefanberger/swtpm/discussions/866) too. Your mileage may vary.
+
+- One way to fix this is to change swtpm settings from 'enforce' mode to 'complain'. See notes [here](https://github.com/quickemu-project/quickemu/issues/487)
 
 ## Install on top of Quickemu
 
@@ -129,9 +133,11 @@ Further notes are in the installer script itself.
 
 -  Moving or renaming the default folder can be easily done using your file manager. Start qqX and edit the settings to point to it.
 
-- If this is a new setup, installing a basic Linux distro, one that you are familiar with perhaps, will tell you if your setup is okay.
+## First Machines
 
-When you know that everything is working correctly, you can start exploring ...
+If everything appears to be working correctly, you can start exploring ...
+
+- Installing a basic or familiar Linux distro will help tell you if Qemu and the sub-structure is working.
 
 - An auto-detector will tell you when new qqX releases are available.
 
