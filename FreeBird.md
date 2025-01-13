@@ -46,7 +46,7 @@ The Quickemu problem, where telescoped/nested VM grind to a halt, doesn't happen
 
 @ Jan 2025 A new [branch](https://github.com/TuxVinyards/qqX/tree/quickget-distro-fixes-2025) now contains exclusive fixes for multiple distro downloads.
 
-The use of [floatversion](https://github.com/TuxVinyards/floatversion) allows qqX to make easy adjustments to Quickget that are not possible with standard Quickemu. 
+The use of [floatversion](https://github.com/TuxVinyards/floatversion) also allows qqX to make easy adjustments to Quickget that are not possible with standard Quickemu. 
 
 Hash Checker:
 
