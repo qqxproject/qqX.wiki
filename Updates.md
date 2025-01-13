@@ -24,11 +24,11 @@ Screenshot of Host Ubuntu 23.10, running Guest 22.04 in SDL mode, and running qq
 
 ![dl-2](https://github.com/TuxVinyards/qqX/assets/3956806/8c923c50-7b63-4073-9053-5657e0d13c66)
 
-## An sha256 check is made
+### An sha256 check is made
 
 ![dl-3](https://github.com/TuxVinyards/qqX/assets/3956806/138cb84a-8bad-4b73-807d-5af9a4aa8e75)
 
-## Install 
+## Install the new release
 
 ![dl-7](https://github.com/TuxVinyards/qqX/assets/3956806/645d923e-04ef-4b3a-bdcb-6a12b369ecec)
 
@@ -36,7 +36,7 @@ Previous installations are detected and backups made of any existing configurati
 
 ![dl-6](https://github.com/TuxVinyards/qqX/assets/3956806/c443084c-d4aa-45d0-8a24-05bca9bb84c3)
 
-## A few secs later
+### A few secs later
 
 ![dl-8](https://github.com/TuxVinyards/qqX/assets/3956806/9fee5b0a-f05d-45b5-84e2-564f6d2d140b)
 
