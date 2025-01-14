@@ -1,4 +1,4 @@
-## From 2024/04 thru 06, Quickemu has been undergoing major changes. 
+## From 2024/04 thru 06, Quickemu underwent major changes. 
 
 - The differences between Quickemu versions 4.9.2 thru 4.9.5 are sizeable and significant. 
 
@@ -73,3 +73,16 @@ Lite:
 - https://github.com/TuxVinyards/qqX/commit/aa7d0203873cfeba5c2dc3c997fcb1d38ed34e63
 
 
+## Creative Differences
+
+qqX offers Quickemu users another option and should be seen as a complementary addition.
+
+Users should be offered a choice and be allowed to decide. 
+
+![qqX-on-the-quickemu-wiki](https://github.com/user-attachments/assets/3c11249e-4898-4882-a82e-c460472e8099)
+
+There was a listing on the Quickemu [wiki pages](https://github.com/quickemu-project/quickemu/wiki/07-Alternative-frontends/a6e620c9a886334f4cd970bc8f433f97ac6004f7) but my attempts to help became too often misconstrued ...
+
+The Wiki listing should be reinstated on the basis that Wimpy and I keep our distance and that we stay away from each others issue pages and such.
+
+I fully walked away back in June 2024 but 6 months later, in 2025, I do feel that some better co-operation and better relations are needed ...
