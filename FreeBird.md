@@ -86,3 +86,31 @@ There was a listing on the Quickemu [wiki pages](https://github.com/quickemu-pro
 The Wiki listing should be reinstated on the basis that Wimpy and I keep our distance and that we stay away from each others issue pages and such.
 
 I fully walked away back in June 2024 but 6 months later, in 2025, I do feel that some better co-operation and better relations are needed ...
+
+
+## Other QuickEmu and Quickget Issues and qqX fixes
+
+[feat: add an option for a 2nd disk](https://github.com/quickemu-project/quickemu/issues/726) 
+
+- fix: https://github.com/TuxVinyards/qqX/commit/ccd727fde952e63c16c1f89f3716c9430d10d6bc#comments
+
+[bug: Floating point exception because of display settings](https://github.com/quickemu-project/quickemu/issues/1465)
+
+- fix: https://github.com/TuxVinyards/qqX/commit/e2e1d9655dcf285db75b48ad9a3577f652e472d6#comments
+
+[triage: distorted UI rendering on hyprland when fullscreened](https://github.com/quickemu-project/quickgui/issues/109)
+
+[bug: moving focus away from quickgui on hyprland cause the app to stop functioning](https://github.com/quickemu-project/quickgui/issues/118)
+
+- fix: https://github.com/TuxVinyards/qqX/commit/d73e9633b30b2b43151e4aab186b797a27d3411d#comments
+
+[bug: Unable to change directory where machines are stored](https://github.com/quickemu-project/quickgui/issues/218)
+
+-fix: https://github.com/TuxVinyards/qqX/commit/86532e335f37cd2bb146c2a2bdff74a36c03b26c#comments
+
+[windows 11 vm will not run](https://github.com/quickemu-project/quickgui/issues/225)
+
+-fix: https://github.com/TuxVinyards/qqX/commit/0c91f70d0e676960bf86be4d1a1efe1a116d44ba#comments
+
+
+
