@@ -13,8 +13,9 @@ Give SharedDrive *full* location here  eg. ="$Default_VM_Folder/SharedDrive/shar
 SET SharedDrive_Conf as ="no-shared" IN THE .CONF FILE to individually stop the Shared Drive from loading
 SharedDrive=""
 
-- For WINDOWS, the drive should be set as GPT & formatted as NTFS. The process should carried out by a Linux OS.
+- For WINDOWS, the drive should be set as GPT & formatted as NTFS. 
 
+- Set up NTFS drives using a Linux OS and gparted but optimize (defrag) the disk using Windows
 - See resize notes for mounting workarounds
 
 - MAC OS older than and including 10.13 Mojave 2018 *might* need a flag IN THE .CONF FILE to stop possible drive conflicts.
