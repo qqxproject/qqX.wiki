@@ -37,6 +37,8 @@ This could be your router/ISP. The download servers may be busy. Try again anoth
 
 See <https://github.com/quickemu-project/quickemu/issues/898>
 
+Newer versions of qqX allow you to stop the download and restart. This can usually reconnect you to another server or another mirror and often resolve things.
+
 
 ### Windows download errors
 
@@ -94,6 +96,18 @@ Sometimes, especially with non-Linux distros, we need to tweak the .conf file.  
 If you still having problems, try custom tweaking the usb boot-setup. Switch xhci to ehci maybe?  
 
 See <https://github.com/TuxVinyards/qqX/wiki/Custom-Qemu-boot-parameters> for more details.
+
+### USB won't work
+
+Most of the the big money in Virtual Machine development tends to target server deployment. The running of virtual desktops is less of a commercial priority and desktops vary greatly too. Some of these areas can be problematic ...
+
+In the conf file, try usb-controller= 'ehci' (default), 'xhci', 'none'
+
+### Audio won't work
+
+As with USB, this is not a priority area.  Newer versions of Qemu are more supportive. See Quickemu commit [here](https://github.com/TuxVinyards/quickemu/commit/0c772d5619a556ac10604be30f763f54c655d5d2)  
+
+In the conf file, try sound card= 'intel-hda' (default), 'ac97', 'es1370', 'sb16', 'usb-audio', 'none'
 
 ### The quickemu PPA won't work
 
