@@ -63,7 +63,9 @@ Gparted will auto-detect the change in envelope size and auto offer to 'fix' thi
 
 ### BOOTING from ISO's
 
-- An in-menu ISO boot is now possible from version 1.9.03   
+- An in-menu ISO boot is now possible from version 1.9.03
+
+- And a space saving shared Boot ISO option is now possible from 1.11.05 onwards 
 
 - See the [iso] utility from the main menu.
 
