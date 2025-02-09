@@ -1,20 +1,14 @@
-## Running MacOS is now much faster and much improved
+## Guest Installation
 
-Recent work has been done on Quickemu, whilst qqX 1.8.07 adds further tweaks and adjustments.
+During 2024, using qqX's iMacPro 2017 (Skylake Xeon) virtual CPU formula, the latest Sonoma 14.5 [release](https://developer.apple.com/documentation/macos-release-notes) ran without problem.
 
-### Guest Installation
+At the beginning of 2025, new Quickget updates now allow direct installation of 15.3 Sequoia. 
 
-Using qqX's iMacPro 2017 (Skylake Xeon) virtual CPU formula, the latest Sonoma 14.5 [release](https://developer.apple.com/documentation/macos-release-notes) runs without problem.
+It's not completely perfect as tests also showed that a repeat download/setup was needed on occasion to get the Sonoma boot to work, but it does function ...
 
-The early May Mac installer worked well but the end of May Mac installer is not recommended. The best current route is to install Ventura and then upgrade. See the _full_ walk-thru [here](#installation-walk-through)
+See the _full_ walk-thru [here](#installation-walk-through)
 
-Upgrading to [MacOS 15 Sequoia](https://www.reddit.com/r/MacOS/comments/1dctg5m/macos_sequoia_supported_devices/) is now also possible too. See the upgrade walk-thru [here](#macos-15-sequoia)
-
-June 17 2024 qqX adjustments are downloadable from the [main branch](https://github.com/TuxVinyards/qqX/archive/refs/heads/main.zip) This has been updated for Sequoia by name and for display.  Quickget itself should be updated for direct download before long.
-
-Follow up with the qqX re-namer which will auto configure your settings.
-
-Both Ventura and Sonoma are supported by [Homebrew](https://brew.sh) for added extras such as the latest version of Bash and Qemu.
+Ventura, Sonoma and Sequoia are all supported by [Homebrew](https://brew.sh) for added extras such as the latest version of Bash and Qemu.
 
 You should expect a few restarts and to re-initialize the Mac installer a couple of times but long hangs shouldn't now happen.
 
