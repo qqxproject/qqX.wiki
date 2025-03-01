@@ -44,9 +44,25 @@ The Quickemu problem, where telescoped/nested VM grind to a halt, doesn't happen
 
 ## Exclusive Quickget fixes
 
-@ Jan 2025 A new [branch](https://github.com/TuxVinyards/qqX/tree/quickget-distro-fixes-2025) now contains exclusive fixes for multiple distro downloads.
+@ Jan 2025 A new branch, quickget-distro-fixes-2025 contained exclusive fixes for multiple distro downloads. This was later merged and further development work was moved qqX's [quickemu fork](https://github.com/TuxVinyards/quickemu/branches) as better way of tracking upstream. See the latest FreeSpirit branch for details.
+
+![freespirit-fixes-mar1-2025](https://github.com/user-attachments/assets/17a820b1-0fd4-40f1-89e2-eae404a68ad6)
 
 The use of [floatversion](https://github.com/TuxVinyards/floatversion) also allows qqX to make easy adjustments to Quickget that are not possible with standard Quickemu. 
+
+```bash
+# the latest is:
+floatversion -M "$(curl -sLf  "https://cdimage.debian.org/cdimage/archive/" | grep 'src=')" 
+12.6.0
+
+# the latest three are:
+floatversion -M 3 "$(curl -sLf  "https://cdimage.debian.org/cdimage/archive/" | grep 'src=')" 
+12.6.0  12.5.0  12.4.0
+
+# the oldest is:
+floatversion --rev -M "$(curl -sLf  "https://cdimage.debian.org/cdimage/archive/" | grep 'src=')" 
+3.0
+```
 
 Hash Checker:
 
