@@ -130,5 +130,5 @@ I fully walked away back in June 2024 but 6 months later, in 2025, I do feel tha
 
 ## More
 
-Further development work has been moved to qqX's quickemu fork as better way of tracking upstream. See the [latest FreeSpirit branch](https://github.com/TuxVinyards/quickemu/branches) for details.
+See the [latest FreeSpirit branch](https://github.com/TuxVinyards/quickemu/branches) for details.
 
