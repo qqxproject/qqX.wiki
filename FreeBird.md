@@ -44,7 +44,7 @@ The Quickemu problem, where telescoped/nested VM grind to a halt, doesn't happen
 
 ## Exclusive Quickget fixes
 
-@ Jan 2025 A new branch, quickget-distro-fixes-2025 contained exclusive fixes for multiple distro downloads. This was later merged and further development work was moved qqX's [quickemu fork](https://github.com/TuxVinyards/quickemu/branches) as better way of tracking upstream. See the latest FreeSpirit branch for details.
+@ Jan 2025 A new branch, quickget-distro-fixes-2025 contained exclusive fixes for multiple distro downloads. This was later merged and further development work was moved to qqX's [quickemu fork](https://github.com/TuxVinyards/quickemu/branches) as better way of tracking upstream. See the latest FreeSpirit branch for details.
 
 ![freespirit-fixes-mar1-2025](https://github.com/user-attachments/assets/17a820b1-0fd4-40f1-89e2-eae404a68ad6)
 
@@ -128,5 +128,7 @@ I fully walked away back in June 2024 but 6 months later, in 2025, I do feel tha
 
 -fix: https://github.com/TuxVinyards/qqX/commit/0c91f70d0e676960bf86be4d1a1efe1a116d44ba#comments
 
+## More
 
+Further development work has been moved to qqX's quickemu fork as better way of tracking upstream. See the [latest FreeSpirit branch](https://github.com/TuxVinyards/quickemu/branches) for details.
 
