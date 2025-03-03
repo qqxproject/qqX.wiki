@@ -6,11 +6,9 @@ qqX will generally run straight 'out of the box' on the vast majority of Linux d
 
 - Installation on Windows hosts has now been partly implemented via the WSL Linux Subsystem with support hopefully in an upcoming release.
 
-- Running on physical MacOS hosts is unfortunately not supported at present, due to BSD variances.
+- Running qqX on MacOS hosts is unfortunately not supported at present, due to BSD variances.
 
-- Users of non-standard OS's such as NixOS, should view the installer script, plus read issue [#1](https://github.com/TuxVinyards/qqX/issues/1) and details on Filesystem Hierarchy Standards [here](https://en.wikipedia.org/wiki/Filesystem_Hierarchy_Standard)
-
-- On Solus, _quickemu_ won't currently run in UEFI mode, so no Windows 11 for now. See repo issue [here](https://github.com/getsolus/packages/issues/3487)
+- Users of non-standard OS's such as **NixOS**, should view the installer script, plus read issue [#1](https://github.com/TuxVinyards/qqX/issues/1) and details on Filesystem Hierarchy Standards [here](https://en.wikipedia.org/wiki/Filesystem_Hierarchy_Standard)
 
 # Install from scratch
 
@@ -34,11 +32,6 @@ Some users may see Qemu listed by architecture as in `qemu-system-x86_64` and `q
 
 Spice gtk may be listed as `spice-client-gtk`
 
-### Older or LTS distros
-
-Some distros can be a long way behind the curve and older QEMU versions may show occasional error messages. 
-
-- Ubuntu 22.04 can show `gui-module` `ui-ui` errors but tests seem to show these can be ignored.
 
 ## TPM
 
@@ -51,6 +44,23 @@ Ubuntu 24.04 LTS at 01/2025 is three versions behind for `swtpm`
 There is an on-going `swtpm / apparmor` [problem](https://github.com/stefanberger/swtpm/discussions/866) too. Your mileage may vary.
 
 - One way to fix this is to change swtpm settings from 'enforce' mode to 'complain'. See notes [here](https://github.com/quickemu-project/quickemu/issues/487)
+
+## Older or LTS distros
+
+Some distros can be a long way behind the curve and older QEMU versions may show occasional error messages. 
+
+- Ubuntu 22.04 can show `gui-module` `ui-ui` errors but tests seem to show these can be ignored.
+
+### Other Notes
+
+- **Fedora** does not have Zsync but this is non-critical as quickget will switch to using curl
+
+- On **Solus**, _quickemu_ won't currently run in UEFI mode, so no Windows 11 for now. See repo issue [here](https://github.com/getsolus/packages/issues/3487)
+
+- SDL is not present in the **OpenSUSE** repositories but the VM's will work with Spice ...
+
+- Immutable/atomic systems [may not allow](https://github.com/quickemu-project/quickemu/issues/1555) installations .... 
+
 
 ## Install on top of Quickemu
 
