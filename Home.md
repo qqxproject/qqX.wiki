@@ -53,7 +53,7 @@ Some distros can be a long way behind the curve and older QEMU versions may show
 
 ### Other Notes
 
-- **Fedora** does not have Zsync but this is non-critical as quickget will switch to using curl
+- **Fedora** does not have Zsync but this is non-critical as Quickget will switch to using Curl
 
 - On **Solus**, _quickemu_ won't currently run in UEFI mode, so no Windows 11 for now. See repo issue [here](https://github.com/getsolus/packages/issues/3487)
 
@@ -71,6 +71,8 @@ Test out the qqX difference on your existing VM's:
 - The installation of quickemu is _not_ essential but **Ubuntu** packages are available and will install the dependencies ...
 
 The standard _Quickemu_ instructions may be found on the [quickemu-project pages](https://github.com/quickemu-project/quickemu/wiki/01-Installation)
+
+- Zsync is actively maintained by Ubuntu and only assists with Ubuntu Daily Live updates. Most distros do keep this package is up-to-date but you can ignore this install if you wish, as Quickget will revert to using Curl instead.
 
 # qqX
 
