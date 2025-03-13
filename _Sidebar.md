@@ -4,6 +4,7 @@
 ## [Updates](https://github.com/TuxVinyards/qqX/wiki/Updates)
 ## [FreeBird](https://github.com/TuxVinyards/qqX/wiki/FreeBird)
 ## [MacOS](https://github.com/TuxVinyards/qqX/wiki/Mac-OS)
+## [Windows OS](https://github.com/TuxVinyards/qqX/wiki/Windows-OS)
 ## [Snapshots](https://github.com/TuxVinyards/qqX/wiki/Snapshots)
 ## [Folders and Organisation](https://github.com/TuxVinyards/qqX/wiki/Folders-and-Organisation)
 ## [Disks and Resizing](https://github.com/TuxVinyards/qqX/wiki/Disks-and-Resizing)
