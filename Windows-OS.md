@@ -28,3 +28,7 @@ After the 'Press any key' screen, if everything is okay, you should be asked to 
 
 ![win-install-lang](https://github.com/user-attachments/assets/ee5d6257-967c-42e9-a2fb-7caa97ee3fe1)
 
+This will take you to 'location' screen where will need to click on the blue 'find hardware' text link:
+
+![win-hw-select](https://github.com/user-attachments/assets/f9813cbf-d2f9-49cc-838e-adeafea9d38d)
+
