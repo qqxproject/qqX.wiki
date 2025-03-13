@@ -50,7 +50,7 @@ See <https://github.com/quickemu-project/quickemu/issues/938>
 
 Problems can occur from Apparmor > swtpm: Could not open UnixIO socket: Permission denied 
  
-- See notes [here](https://github.com/TuxVinyards/qqX/wiki#tpm)
+- See notes [here](https://github.com/TuxVinyards/qqX/wiki#tpm) and the wiki [Walk-thru guide](https://github.com/TuxVinyards/qqX/wiki/Windows-OS) 
 
 ### MacOS hangs when running the setup
 
