@@ -45,6 +45,8 @@ There is an on-going `swtpm / apparmor` [problem](https://github.com/stefanberge
 
 - One way to fix this is to change swtpm settings from 'enforce' mode to 'complain'. See notes [here](https://github.com/quickemu-project/quickemu/issues/487)
 
+Also see the [Windows Walk-thru guide](https://github.com/TuxVinyards/qqX/wiki/Windows-OS) 
+
 ## Older or LTS distros
 
 Some distros can be a long way behind the curve and older QEMU versions may show occasional error messages. 
