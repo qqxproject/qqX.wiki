@@ -32,3 +32,23 @@ This will take you to 'location' screen where will need to click on the blue 'fi
 
 ![win-hw-select](https://github.com/user-attachments/assets/f9813cbf-d2f9-49cc-838e-adeafea9d38d)
 
+Click on 'Browse' and select the Virtio DVD
+
+![win browse virtio](https://github.com/user-attachments/assets/33c2702b-64ee-4ddf-a7cd-137d20600c38)
+
+Select amd64 and w11, or as appropriate
+
+![win browse select this](https://github.com/user-attachments/assets/16a14f6f-5b02-4bb1-983c-e57987402447)
+
+Click on the driver. In this screenshot 'viostor.inf' and then click install.  
+
+![win browse select this](https://github.com/user-attachments/assets/92419df1-b66b-40cf-9b36-52a801b0042b)
+
+Everything should then proceed:
+
+![win-okay](https://github.com/user-attachments/assets/e3901646-0642-4234-a5fe-671bb3e374f3)
+
+The other CDROM/DVD (ISO) will contain the spice guest msi's which should be installed.
+
+![spice-msi](https://github.com/user-attachments/assets/88033ec7-a932-445c-a172-77b819d129e8)
+
