@@ -10,7 +10,7 @@ Although qqX tests had shown Windows to both download and run, this long standin
 
 ## Downloader
 
-qqX still offers Windows downloads that are not available upstream. Changes to the 'editions' code in early 2025 did help but they are not complete.
+qqX still offers Windows downloads that are not available upstream. Quickemu [changes](https://github.com/quickemu-project/quickemu/pull/1560) to the 'editions' code in early 2025 did help but they are not complete.
 
 Version 1.12 introduced **download resuming**. This will work with Microsoft and can be very useful if you have an poor internet connection. You will are only allowed one (or two?) resumes per time-out session but you should still be able to eventually download everything.
 
