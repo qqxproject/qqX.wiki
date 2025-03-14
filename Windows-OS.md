@@ -8,6 +8,10 @@ Although qqX tests had shown Windows to both download and run, this long standin
 
 @ Mar 13 a qqX downstream fix has now been implemented.
 
+## TPM
+
+If you haven't installed `swtpm` then see notes [here](https://github.com/TuxVinyards/qqX/wiki#tpm)
+
 ## Downloader
 
 qqX still offers Windows downloads that are not available upstream. Quickemu [changes](https://github.com/quickemu-project/quickemu/pull/1560) to the 'editions' code in early 2025 did help but they are not complete.
