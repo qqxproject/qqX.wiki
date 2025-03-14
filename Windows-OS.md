@@ -52,3 +52,10 @@ The other CDROM/DVD (ISO) will contain the spice guest msi's which should be ins
 
 ![spice-msi](https://github.com/user-attachments/assets/88033ec7-a932-445c-a172-77b819d129e8)
 
+## Hardware Record
+
+qqX will record the virtual hardware that Windows uses in a log file.  Remember that Windows is proprietary software and has copy controls. The same rules as in hard metal hardware situations will still apply. If too much changes at once, then Windows will not load.
+
+Make sure to update the hardware record, via the utils menu.  
+
+In case of lock-out, use of an older snapshot may help. Or the use the hardware record as the basis of a [custom boot](https://github.com/TuxVinyards/qqX/wiki/Custom-Qemu-boot-parameters) file.
