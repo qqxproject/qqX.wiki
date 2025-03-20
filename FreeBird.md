@@ -103,6 +103,7 @@ The Wiki listing should be reinstated on the basis that Wimpy and I keep our dis
 
 I fully walked away back in June 2024 but 6 months later, in 2025, I do feel that some better co-operation and better relations are needed ...
 
+Ubuntu may not go big on promoting derivatives like Linux Mint and Debian may not promote Ubuntu, this doesn't mean that we  have to do the same.
 
 ## Other QuickEmu and Quickget Issues and qqX fixes
 
