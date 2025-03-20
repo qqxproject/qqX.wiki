@@ -8,9 +8,11 @@ Although qqX tests had shown Windows to both download and run, this long standin
 
 @ Mar 13 a qqX downstream fix has now been implemented.
 
-## TPM
+## TPM & Secure Boot
 
 If you haven't installed `swtpm` then see notes [here](https://github.com/TuxVinyards/qqX/wiki#tpm)
+
+Secure Boot is controlled by the .conf file and should normally be set to 'off'. However, early 2025 insider betas are now requesting this feature. Early tests are showing seemingly successful outcomes when set to 'on'.
 
 ## Downloader
 
