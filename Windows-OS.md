@@ -12,7 +12,9 @@ Although qqX tests had shown Windows to both download and run, this long standin
 
 If you haven't installed `swtpm` then see notes [here](https://github.com/TuxVinyards/qqX/wiki#tpm)
 
-Secure Boot is controlled by the .conf file and should normally be set to 'off'. However, early 2025 insider betas are now requesting this feature. Early tests are showing seemingly successful outcomes when set to 'on'.
+Secure Boot is controlled by the .conf file and should normally be set to 'off'. However, early 2025 insider betas are now requesting this feature. Early tests are showing seemingly successful outcomes from the checker when this is set to 'on' but the boot level section fails to follow through. This may be due to a number reasons, including that the 'beta' software itself has problems. Watch this space ....
+
+![win-insider- sb-upd](https://github.com/user-attachments/assets/e3df3e84-7570-47ca-bd8d-d649b394d412)
 
 ## Downloader
 
