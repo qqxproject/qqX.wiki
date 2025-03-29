@@ -18,6 +18,8 @@ qqX will generally run straight 'out of the box' on the vast majority of Linux d
 
 - No further software, support structures or dependencies should be needed.
 
+  7z is sometimes listed as 7zip or p7zip
+
 ## Qemu
 
 Qemu may be listed with various names: 
