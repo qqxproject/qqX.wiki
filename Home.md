@@ -18,7 +18,7 @@ qqX will generally run straight 'out of the box' on the vast majority of Linux d
 
 - No further software, support structures or dependencies should be needed.
 
-  `7z` is sometimes listed as 7zip or p7zip and `xrandr` maybe found as x11-xserver-utils
+  `7z` is sometimes listed as 7zip or p7zip and `xrandr` maybe found as part of x11-xserver-utils
 
 ## Qemu
 
@@ -47,9 +47,11 @@ There is an on-going `swtpm / apparmor` [problem](https://github.com/stefanberge
 
 - One way to fix this is to change swtpm settings from 'enforce' mode to 'complain'. See notes [here](https://github.com/quickemu-project/quickemu/issues/487)
 
-Gnome Software and KDE Discover may not list `swtpm` - apt or dnf etc may be needed
+Simplified GUI installers such as Gnome Software and KDE Discover may not list `swtpm`
 
-Also see the [Windows Walk-thru guide](https://github.com/TuxVinyards/qqX/wiki/Windows-OS) 
+Command line use of apt or dnf etc may be needed  
+
+Also see the [Windows Walk-thru guide](https://github.com/TuxVinyards/qqX/wiki/Windows-OS) for notes on Secure Boot
 
 ## Older or LTS distros
 
