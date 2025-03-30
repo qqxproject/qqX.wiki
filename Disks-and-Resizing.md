@@ -81,3 +81,7 @@ Release 1.1.05 added an extra layer of qemu-img disk health checks to the disk i
 Release 1.11.02 added a utility to mount qcow2 disks in the host filemanager
 
 ![qqX-qcow2-mount-in-filemanager](https://github.com/user-attachments/assets/91cc82cd-1d89-4824-a7be-b9466bef7a81)
+
+### Transferring virtual machines
+
+A method of converting VMs from or to lib-virt based environments, such as Gnome Boxes or Virt-Manager, is still a work in progress which is hoped to be resolved. 
