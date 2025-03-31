@@ -199,3 +199,11 @@ Controls for terminal fonts and appearance are on the top bar when the terminal 
 ### Further reading
 
 Also see <https://github.com/quickemu-project/quickemu/wiki/03-Create-macOS-virtual-machines> in particular the notes on enabling `trim` in order to keep down the hard drive size.
+
+### Apple Login and App Store
+
+Like many other aspects of the MacOS ecosystem, things are not always straight forward. [Apple ID issues](https://github.com/quickemu-project/quickemu/issues/1547) have been noted after the introduction of Sequoia.
+
+The QuickEmu based utility [qe_mac_apid](https://github.com/quickemu-project/qe_mac_apid) may help.
+
+Also see the [hackintosh notes here](https://dortania.github.io/OpenCore-Post-Install/universal/update.html#updating-opencore) from where the foundation work of qe_mac_apid is derived.
