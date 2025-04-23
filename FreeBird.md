@@ -46,8 +46,6 @@ The Quickemu problem, where telescoped/nested VM grind to a halt, doesn't happen
 
 @ Jan 2025 A new branch, quickget-distro-fixes-2025 contained exclusive fixes for multiple distro downloads. This was later merged and further development work was moved to qqX's [quickemu fork](https://github.com/TuxVinyards/quickemu/branches) as better way of tracking upstream. See the latest FreeSpirit branch for details.
 
-![freespirit-fixes-mar1-2025](https://github.com/user-attachments/assets/17a820b1-0fd4-40f1-89e2-eae404a68ad6)
-
 The use of [floatversion](https://github.com/TuxVinyards/floatversion) also allows qqX to make easy adjustments to Quickget that are not possible with standard Quickemu. 
 
 ```bash
@@ -64,30 +62,21 @@ floatversion --rev -M "$(curl -sLf  "https://cdimage.debian.org/cdimage/archive/
 3.0
 ```
 
-Hash Checker:
+Hash Checker: https://github.com/TuxVinyards/qqX/commit/9f08af90f3bec3e929d4aae08f2191e5c0dd958b#comments
 
-- https://github.com/TuxVinyards/qqX/commit/9f08af90f3bec3e929d4aae08f2191e5c0dd958b#comments
+Endeavour: https://github.com/TuxVinyards/qqX/commit/e63a356cdefcd6023106768044d3e65bb534edf4
 
-Endeavour:
+Mint: https://github.com/TuxVinyards/qqX/commit/ed78262e304e50585bb5e56ef546c6c7f7f60de9
 
-- https://github.com/TuxVinyards/qqX/commit/e63a356cdefcd6023106768044d3e65bb534edf4
+Spiral: https://github.com/TuxVinyards/qqX/commit/d35f882af090006903c2c8ce575b8c155a2e3939
 
-Mint:
+Bodhi: https://github.com/TuxVinyards/qqX/commit/c6b46589866ac322e1063b236e5220e61ec2ab2d
 
-- https://github.com/TuxVinyards/qqX/commit/ed78262e304e50585bb5e56ef546c6c7f7f60de9
+Lite: https://github.com/TuxVinyards/qqX/commit/aa7d0203873cfeba5c2dc3c997fcb1d38ed34e63
 
-Spiral:
+More fixes, and fixes to the fixes, were added in April 2025:
 
-- https://github.com/TuxVinyards/qqX/commit/d35f882af090006903c2c8ce575b8c155a2e3939
-
-Bodhi:
-
-- https://github.com/TuxVinyards/qqX/commit/c6b46589866ac322e1063b236e5220e61ec2ab2d
-
-Lite:
-
-- https://github.com/TuxVinyards/qqX/commit/aa7d0203873cfeba5c2dc3c997fcb1d38ed34e63
-
+![qget-fixes-apr-2025](https://github.com/user-attachments/assets/0bfc774c-7d26-42ee-8481-75cec30884aa)
 
 ## Creative Differences
 
