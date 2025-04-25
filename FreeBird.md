@@ -76,7 +76,7 @@ Lite: https://github.com/TuxVinyards/qqX/commit/aa7d0203873cfeba5c2dc3c997fcb1d3
 
 More fixes, and fixes to the fixes, were added in April 2025:
 
-![qget-fixes-apr-2025](https://github.com/user-attachments/assets/0bfc774c-7d26-42ee-8481-75cec30884aa)
+![qqX-downstream-fixes-at-apr25](https://github.com/user-attachments/assets/6d90e1bf-72b1-4e0e-ad0f-2bafe8c9b796)
 
 ## Creative Differences
 
