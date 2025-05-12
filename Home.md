@@ -65,7 +65,9 @@ Some distros can be a long way behind the curve and older QEMU versions may show
 
 - On **Solus**, _quickemu_ won't currently run in UEFI mode, so no Windows 11 for now. See repo issue [here](https://github.com/getsolus/packages/issues/3487)
 
-- For **OpenSUSE** you may need to grab https://software.opensuse.org/package/SDL3 and https://software.opensuse.org/package/qemu-ui-sdl - Select the file and open in Yast, then search sdl with the files option selected ...
+- Support for SDL with **OpenSUSE** is patchy at best
+
+- Grabbing https://software.opensuse.org/package/SDL3 and https://software.opensuse.org/package/qemu-ui-sdl  _might work_ with certain versions > Select the file and open in Yast, then search sdl with the files option selected ...
 
 
 - Immutable/atomic systems [may not allow](https://github.com/quickemu-project/quickemu/issues/1555) installations .... 
