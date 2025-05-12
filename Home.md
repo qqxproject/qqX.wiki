@@ -65,7 +65,7 @@ Some distros can be a long way behind the curve and older QEMU versions may show
 
 - On **Solus**, _quickemu_ won't currently run in UEFI mode, so no Windows 11 for now. See repo issue [here](https://github.com/getsolus/packages/issues/3487)
 
-- SDL is not present in the **OpenSUSE** repositories but the VM's will work with Spice ...
+- For **OpenSUSE** you will need to grab https://software.opensuse.org/package/SDL3
 
 - Immutable/atomic systems [may not allow](https://github.com/quickemu-project/quickemu/issues/1555) installations .... 
 
