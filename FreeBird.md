@@ -118,6 +118,8 @@ Ubuntu may not go big on promoting derivatives like Linux Mint and Debian may no
 
 -fix: https://github.com/TuxVinyards/qqX/commit/0c91f70d0e676960bf86be4d1a1efe1a116d44ba#comments
 
+![freespirit-may14](https://github.com/user-attachments/assets/596be484-a744-40b7-8374-b86ff29b6824)
+
 ## More
 
 See the [latest FreeSpirit branch](https://github.com/TuxVinyards/quickemu/branches) for details.
