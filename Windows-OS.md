@@ -8,6 +8,8 @@ Although qqX tests had shown Windows to both download and run, this long standin
 
 @ Mar 13 a qqX downstream fix has now been implemented.
 
+![windows-insider-sdl-1920](https://github.com/user-attachments/assets/c586e2e2-d285-49a2-93c2-2ce506ba2f36)
+
 ## TPM & Secure Boot
 
 If you haven't installed `swtpm` then see notes [here](https://github.com/TuxVinyards/qqX/wiki#tpm)
