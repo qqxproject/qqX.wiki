@@ -1,5 +1,7 @@
 Ideally the Virtual Machine should have been allocated a generous size from the outset. But things aren't always that way ...
 
+![qcow2-disk-utils-qf-1920](https://github.com/user-attachments/assets/3262f7be-ddcb-4b98-b44a-6e75ca82eab0)
+
 Select the VM in the normal way and open the Utils menu [u]
 
 From the settings file:
