@@ -1,6 +1,6 @@
-## TRANSLATION OF THE INTERFACE via copy & paste
+# TRANSLATION OF THE INTERFACE via copy & paste
 
-<https://translate.google.com/>  or <https://www.bing.com/translator/>
+[https://translate.google.com/](https://translate.google.com/)  or [https://www.bing.com/translator/](https://www.bing.com/translator/)
 
 ![google-copy-translate](https://github.com/TuxVinyards/qqX/assets/3956806/cbd0fcb2-9f94-48e5-be76-1fec9ad6440b)
 
@@ -21,5 +21,3 @@ Google Chrome Only
 ![translate-small-sections](https://github.com/TuxVinyards/qqX/assets/3956806/f0cc08bf-4fea-4e59-9583-ba2a0b121800)
 
 ![selection-translate](https://github.com/TuxVinyards/qqX/assets/3956806/428b6ca6-5b71-451d-8e0b-729e54b8d065)
-
-
