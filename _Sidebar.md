@@ -1,6 +1,6 @@
 ## [Installation](https://github.com/TuxVinyards/qqX/wiki)
 ## [Translation](https://github.com/TuxVinyards/qqX/wiki/Translation)
-## [FAQs and Help](https://github.com/TuxVinyards/qqX/wiki/FAQs-and-Help) 
+## [FAQs and Help](https://github.com/TuxVinyards/qqX/wiki/FAQs-and-Help)
 ## [Updates](https://github.com/TuxVinyards/qqX/wiki/Updates)
 ## [FreeBird](https://github.com/TuxVinyards/qqX/wiki/FreeBird)
 ## [MacOS](https://github.com/TuxVinyards/qqX/wiki/Mac-OS)
