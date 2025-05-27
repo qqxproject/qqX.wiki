@@ -1,12 +1,12 @@
-## Guest Installation
+# Guest Installation
 
 During 2024, using qqX's iMacPro 2017 (Skylake Xeon) virtual CPU formula, the latest Sonoma 14.5 [release](https://developer.apple.com/documentation/macos-release-notes) ran without problem.
 
-At the beginning of 2025, new Quickget updates now allow direct installation of 15.3 Sequoia. 
+At the beginning of 2025, new Quickget updates now allow direct installation of 15.3 Sequoia.
 
 It's not completely perfect as tests also showed that a repeat download/setup was needed on occasion to get the Sonoma boot to work, but it does function ...
 
-See the _full_ walk-thru [here](#installation-walk-through)
+See the [_full_ walk-thru](#installation-walk-through)
 
 Ventura, Sonoma and Sequoia are all supported by [Homebrew](https://brew.sh) for added extras such as the latest version of Bash and Qemu.
 
@@ -20,7 +20,7 @@ When installed, qqX will security update your Tiano/OVMF files on a regular basi
 
 ![sonoma-display2](https://github.com/TuxVinyards/qqX/assets/3956806/6a8656e8-0a70-4fc1-9444-41fcf7eca2c7)
 
-### MacOS Host
+## MacOS Host
 
 The 4.9.5 quickemu code has been developed with MacOS host in mind. Decisions were made to use Haswell or 'host' pass-through. At the time of writing, this is still work in progress which may change.
 
@@ -32,7 +32,7 @@ qqX's built-in [code](https://github.com/TuxVinyards/quickemu/commit/174232ceb24
 
 The official QuickEmu runtime remains [selectable](https://github.com/TuxVinyards/qqX/wiki/FreeBird#options) for testing but the newer qqX one is recommended, particularly on Intel where it can be up to 7 times faster ...
 
-See <https://github.com/quickemu-project/quickemu/issues/1114#issuecomment-2129370687> and [code](https://github.com/TuxVinyards/quickemu/commit/174232ceb244dd883b27b811a4893bd1fe4cb777)
+See [https://github.com/quickemu-project/quickemu/issues/1114#issuecomment-2129370687](https://github.com/quickemu-project/quickemu/issues/1114#issuecomment-2129370687) and [code](https://github.com/TuxVinyards/quickemu/commit/174232ceb244dd883b27b811a4893bd1fe4cb777)
 
 Tests are currently showing the Skylake version to be more consistent. VM's should be run using `cpu_cores=8 =16 or =32` in the .conf file, where cpu_cores is a value based on the number of CPU threads available, eg 4 physical cores x 2 threads per core = 8.  The more oddball Xeon values, such as 28, will not boot.
 
@@ -51,7 +51,7 @@ time for i in {1..10000} ; do  bc <<< "scale=10; $i*22/7" ; done
 Host CPU:
 
 ```bash
-lscpu | grep -i flags | cut -d ':' -f 2- | tr ' ' '\n' | sort | cat -s | column 
+lscpu | grep -i flags | cut -d ':' -f 2- | tr ' ' '\n' | sort | cat -s | column
 ```
 
 Guest (VM) CPU:
@@ -78,11 +78,11 @@ Dynamic wallpapers may not be available.
 
 ### GPU passthrough
 
-If you have a separate graphics card, passthrough is technically possible and theoretically should improve performance. The methods are fairly standard but commands vary greatly from machine to machine. Advanced users only. Recommended guide [here](https://wiki.gentoo.org/wiki/QEMU/Options). Custom qqX [boot sequences](https://github.com/TuxVinyards/qqX/wiki/Custom-Qemu-boot-parameters) are probably required too.
+If you have a separate graphics card, passthrough is technically possible and theoretically should improve performance. The methods are fairly standard but commands vary greatly from machine to machine. Advanced users only. [Recommended guide.](https://wiki.gentoo.org/wiki/QEMU/Options) Custom qqX [boot sequences](https://github.com/TuxVinyards/qqX/wiki/Custom-Qemu-boot-parameters) are probably required too.
 
 ### QuickEmu notes
 
-See <https://github.com/quickemu-project/quickemu/wiki/03-Create-macOS-virtual-machines> in particular the notes on enabling `trim` in order to keep down the hard drive size.
+See [https://github.com/quickemu-project/quickemu/wiki/03-Create-macOS-virtual-machines](https://github.com/quickemu-project/quickemu/wiki/03-Create-macOS-virtual-machines) in particular the notes on enabling `trim` in order to keep down the hard drive size.
 
 ### RAM
 
@@ -132,7 +132,7 @@ Times are from a typical mid-range 6 core series 11 Intel processor.
 
 ![stage2](https://github.com/TuxVinyards/qqX/assets/3956806/59aa2d0b-21c8-4f5f-a53b-399325684491)
 
-Reboots will present this screen a couple of times.  Select the installer again.  
+Reboots will present this screen a couple of times.  Select the installer again.
 
 As previously, the '29mins' screen will reduce more quickly than reported.
 
@@ -198,7 +198,7 @@ Controls for terminal fonts and appearance are on the top bar when the terminal 
 
 ### Further reading
 
-Also see <https://github.com/quickemu-project/quickemu/wiki/03-Create-macOS-virtual-machines> in particular the notes on enabling `trim` in order to keep down the hard drive size.
+Also see [https://github.com/quickemu-project/quickemu/wiki/03-Create-macOS-virtual-machines](https://github.com/quickemu-project/quickemu/wiki/03-Create-macOS-virtual-machines) in particular the notes on enabling `trim` in order to keep down the hard drive size.
 
 ### Apple Login and App Store
 
