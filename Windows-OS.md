@@ -1,4 +1,4 @@
-## Guest Installation
+# Guest Installation
 
 Creating Windows Virtual Machines is fairly straightforward but quirks can appear from time to time, either from upstream code changes at Quickemu or from server changes at Microsoft.
 
@@ -12,9 +12,9 @@ Although qqX tests had shown Windows to both download and run, this long standin
 
 ## TPM & Secure Boot
 
-If you haven't installed `swtpm` then see notes [here](https://github.com/TuxVinyards/qqX/wiki#tpm)
+If you haven't installed `swtpm` then see the [tpm notes](https://github.com/TuxVinyards/qqX/wiki#tpm)
 
-Secure Boot is controlled by the .conf file and should normally be set to 'off'. 
+Secure Boot is controlled by the .conf file and should normally be set to 'off'.
 
 However, early 2025 insider betas are now showing this needs to be set to 'on' and early tests are showing seemingly successful outcomes from the secure boot check routine.
 
@@ -30,9 +30,7 @@ qqX still offers Windows downloads that are not available upstream. Quickemu [ch
 
 Version 1.12 introduced **download resuming**. This will work with Microsoft and can be very useful if you have an poor internet connection. You will are only allowed one (or two?) resumes per time-out session but you should still be able to eventually download everything.
 
-
 ![win-dl-select](https://github.com/user-attachments/assets/f59f5873-207f-4dc6-8dbb-6d2603280334)
-
 
 ![windows dl qqX](https://github.com/user-attachments/assets/8a189902-e1ed-4eba-ab4a-916ebaae43f2)
 
@@ -56,7 +54,7 @@ Select amd64 and w11, or as appropriate
 
 ![win browse select this](https://github.com/user-attachments/assets/16a14f6f-5b02-4bb1-983c-e57987402447)
 
-Click on the driver. In this screenshot 'viostor.inf' and then click install.  
+Click on the driver. In this screenshot 'viostor.inf' and then click install.
 
 ![win browse select this](https://github.com/user-attachments/assets/92419df1-b66b-40cf-9b36-52a801b0042b)
 
@@ -72,6 +70,6 @@ The other CDROM/DVD (ISO) will contain the spice guest msi's which should be ins
 
 qqX will record the virtual hardware that Windows uses in a log file.  Remember that Windows is proprietary software and has copy controls. The same rules as in hard metal hardware situations will still apply. If too much changes at once, then Windows will not load.
 
-Make sure to update the hardware record, via the utils menu.  
+Make sure to update the hardware record, via the utils menu.
 
 In case of lock-out, use of an older snapshot may help. Or the use the hardware record as the basis of a [custom boot](https://github.com/TuxVinyards/qqX/wiki/Custom-Qemu-boot-parameters) file.
