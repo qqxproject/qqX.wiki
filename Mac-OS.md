@@ -1,10 +1,10 @@
 # Guest Installation
 
-During 2024, using qqX's iMacPro 2017 (Skylake Xeon) virtual CPU formula, the latest Sonoma 14.5 [release](https://developer.apple.com/documentation/macos-release-notes) ran without problem.
+During 2024, using qqX's iMacPro 2017 (Skylake Xeon) virtual CPU formula, **the latest Sonoma 14.5 [release](https://developer.apple.com/documentation/macos-release-notes) ran and still continues to run without problems.**
 
-At the beginning of 2025, new Quickget updates now allow direct installation of 15.3 Sequoia.
+At the beginning of 2025, new Quickget updates allowed direct installation of 15.3 Sequoia. However, since then and since the release of 15.4 there have been issues which now, @ 06/2025, make this a non-recommended installation. See [https://github.com/TuxVinyards/qqX/issues/9](https://github.com/TuxVinyards/qqX/issues/9)
 
-It's not completely perfect as tests also showed that a repeat download/setup was needed on occasion to get the Sonoma boot to work, but it does function ...
+Installation routines are not completely perfect and tests show a repeat download/setup to be needed on occasion to get the Sonoma boot to work, but it does function ...
 
 See the [_full_ walk-thru](#installation-walk-through)
 
