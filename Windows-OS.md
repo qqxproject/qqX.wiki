@@ -2,11 +2,11 @@
 
 Creating Windows Virtual Machines is fairly straightforward but quirks can appear from time to time, either from upstream code changes at Quickemu or from server changes at Microsoft.
 
-@ Mar 11 2025 an issue with the **Windows installer sequence** came to the fore, also on the Discord forum.
+QuickEmu's [Windows Installer issue](https://github.com/quickemu-project/quickemu/issues/1475) has been fixed, here, for qqX users, for quite some time now.
 
-Although qqX tests had shown Windows to both download and run, this long standing [Quickemu problem](https://github.com/quickemu-project/quickemu/issues/1475) had unfortunately been simmering on the issue lists since back in October. It is an impossible task to track every single option and permutation. If you are experiencing continued upstream issues, please do report them ....
+Following tribal loyalties and forum work-arounds with re-pasted scripts and notes saying _'its quite hacky.. Why this works? No idea..'_ is not good practice. Using qqX is a much more complete solution.
 
-@ Mar 13 a qqX downstream fix has now been implemented.
+Remember that qqX gives you disk management, snapshot recovery tools, and much more ....
 
 ![windows-insider-sdl-1920](https://github.com/user-attachments/assets/c586e2e2-d285-49a2-93c2-2ce506ba2f36)
 
