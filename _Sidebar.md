@@ -4,6 +4,8 @@
 
 ## [Translation](https://github.com/TuxVinyards/qqX/wiki/Translation)
 
+## [Release Notes](https://github.com/TuxVinyards/qqX/wiki/Release-Notes)
+
 ## [FAQs and Help](https://github.com/TuxVinyards/qqX/wiki/FAQs-and-Help)
 
 ## [Updates](https://github.com/TuxVinyards/qqX/wiki/Updates)
