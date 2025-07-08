@@ -90,6 +90,8 @@ Plus downsteam fixes for :
 
 - Adds in a new listing filter feature to sort distros by type eg. server, gaming etc
 
+![quickget-filter-lists](https://github.com/user-attachments/assets/1c69af95-d545-46d3-94c0-8eb5fa12ec4c)
+
 - Shares love to new users by auto-opening to "their" distro, when only one distro has been installed
 
 - Also adds fixes for qqX right click and Text Editor issues in Gnome
