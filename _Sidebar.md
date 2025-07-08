@@ -1,6 +1,6 @@
 # [Index](https://github.com/TuxVinyards/qqX/wiki)
 
-## [Installation](https://github.com/TuxVinyards/qqX/wiki)
+## [Installation](https://github.com/TuxVinyards/qqX/wiki/Installation)
 
 ## [Translation](https://github.com/TuxVinyards/qqX/wiki/Translation)
 
