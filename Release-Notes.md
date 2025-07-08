@@ -1,4 +1,28 @@
-# Release notes and highlights
+# Release Highlights
+
+## Downstream fixes for Quickemu
+
+Available via qqX's [freebird](https://github.com/TuxVinyards/qqX/wiki/FreeBird) or in the qqX code itself
+
+- The July 2025 release features a huge new upgrade for QuickGet > fixes and sorts about 20 distros
+
+- The use of [floatversion](https://github.com/TuxVinyards/floatversion) allows multiple distro downloads not available in Quickemu
+
+Whilst July 2024
+
+- Fixes problems causing Intel processors to run MacOS very slowly
+
+- Fixes the problem where telescoped/nested VM grind to a halt
+
+- Windows language fixes mean that [all](https://github.com/quickemu-project/quickemu/issues/1113)  the downloads work, not just English
+
+And March 2025
+
+- Fixes the Quickemu Windows Installer issue [#1475](https://github.com/quickemu-project/quickemu/issues/1475)
+
+## Release Detail
+
+[Notes on Latest Release](#latest)
 
 ### Release 1.11
 
@@ -62,6 +86,8 @@ Plus downsteam fixes for :
 - Adds several downstream fixes: Solus, Parrot, Sparky
 - Adds Nobara and a few UI improvents
 
+## Latest
+
 @ July 6 -1.13.01
 
 - Huge new upgrade for QuickGet, adds Mods overlay script making for much easier downstream fixes
@@ -73,7 +99,7 @@ Full details in [releases](https://github.com/TuxVinyards/qqX/releases) and [com
 
 ## Relationship with Quickemu
 
-Lack of upstream maintenance and creative differences managed to form [several growing rifts](https://github.com/orgs/quickemu-project/discussions/925) within the Quickemu project during 2024 and in June a growing count of developers decided to walk away.
+During 2024, lack of upstream maintenance and creative differences managed to form [several growing rifts](https://github.com/orgs/quickemu-project/discussions/925) within the Quickemu project and in June a growing count of developers decided to walk away.
 
 - An increasing number of fixes for Quickemu are now having to be added downstream
 
@@ -87,24 +113,14 @@ There needed to be an improvement in relationships, so that more people could be
 
 ### Competition
 
-qqX was always intended as an extra optional interface for Quickemu. It was never intended to be a competitive project.
+During 2025, the upstream stance hardened further.
 
-However during 2025, the upstream stance hardened further and any [attempts to provide simple help or to address issues within the upstream code base](https://github.com/quickemu-project/quickemu/issues/1660) continued to be misconstrued as competitive attacks. Instead of rifts healing, recent pushes for improvements in relationships have failed abysmally.
+Any [attempts to provide simple help or to address issues within the upstream code base](https://github.com/quickemu-project/quickemu/issues/1660) continued to be misconstrued as competitive attacks. Instead of rifts healing, recent pushes for improvements in relationships have failed abysmally.
 
-Please _be reassured_ that qqX _will continue to support virtual machines_ that have been created via either command line QuickEmu or QuickGUI or vice versa, despite being forced into becoming a competitor.
+qqX was always intended as an extra optional interface for Quickemu. It was never intended to be a competitive project .....
 
-## Downstream fixes for Quickemu
+### However, on the brighter side
 
-- Available via qqX's [freebird](https://github.com/TuxVinyards/qqX/wiki/FreeBird) or in the qqX code itself
+More independence means that you get a faster moving program that is not being held back by upstream neglect.
 
-- Fixes problems causing Intel processors to run MacOS very slowly
-
-- Fixes the problem where telescoped/nested VM grind to a halt
-
-- Windows language fixes mean that [all](https://github.com/quickemu-project/quickemu/issues/1113)  the downloads work, not just English
-
-- Fixes the Quickemu Windows Installer issue [#1475](https://github.com/quickemu-project/quickemu/issues/1475)
-
-- The use of [floatversion](https://github.com/TuxVinyards/floatversion) allows multiple distro downloads not available in Quickemu
-
-- And more
+And, please _be reassured_ that qqX _will continue to support virtual machines_ that have been created via either command line QuickEmu or QuickGUI or vice versa, despite being forced into becoming a competitor.
