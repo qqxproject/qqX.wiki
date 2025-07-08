@@ -82,7 +82,7 @@ Full details in [releases](https://github.com/TuxVinyards/qqX/releases) and [com
 
 ## Latest
 
-@ July 6 -1.13.01
+@ July 6 - 1.13.01
 
 Huge new upgrade for QuickGet, adds [Mods overlay script](https://github.com/TuxVinyards/qqX/commit/f7d19b454fcabeff99aa9c5d5c3371e571e344c8)
 
@@ -141,6 +141,8 @@ Checksum: PASS   Iso: PASS   opensuse-tumbleweed-Rescue      https://download.op
 - Shares love to new users and focused single-distro users by auto-opening to "their" distro, when only one distro has been installed
 
 - And adds fixes for qqX right click and Text Editor issues in Gnome
+
+![gnome-text-edit-fix](https://github.com/user-attachments/assets/a34b6f4e-8ab1-4792-b596-981f7347fdc1)
 
 ## Relationship with Quickemu
 
