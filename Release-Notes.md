@@ -4,7 +4,7 @@
 
 Available via qqX's [freebird](https://github.com/TuxVinyards/qqX/wiki/FreeBird) or in the qqX code itself
 
-- The July 2025 release features a huge new upgrade for QuickGet > fixes and sorts about 20 distros
+- The July 2025 release features a huge new upgrade for QuickGet > fixes, sorts and adds over 25 distros
 
 - The use of [floatversion](https://github.com/TuxVinyards/floatversion) allows multiple distro downloads not available in Quickemu
 
@@ -146,28 +146,14 @@ Checksum: PASS   Iso: PASS   opensuse-tumbleweed-Rescue      https://download.op
 
 ## Relationship with Quickemu
 
-During 2024, lack of upstream maintenance and creative differences managed to form [several growing rifts](https://github.com/orgs/quickemu-project/discussions/925) within the Quickemu project and in June a growing count of developers decided to walk away.
+More independence means that you get a faster moving program that is not being held back.
 
-- An increasing number of fixes for Quickemu are now having to be added downstream
+qqX will _support virtual machines_ that have been created using QuickEmu or QuickGUI.
 
-- See [FreeBird](https://github.com/TuxVinyards/qqX/wiki/FreeBird) wiki page for details on the built-ins
+### Creative differences
 
-There needed to be an improvement in relationships, so that more people could benefit from the work being done here.
-
-- Reinstating the [qqX listing](https://github.com/TuxVinyards/qqX/wiki/FreeBird#creative-differences) on the Quickemu wiki pages would have been a good move.
+The [creative differences](https://github.com/orgs/quickemu-project/discussions/925) within the Quickemu project that caused a growing count of developers to walk away during 2024, should not affect you as a user.
 
 ![qqX-on-the-quickemu-wiki](https://github.com/user-attachments/assets/3c11249e-4898-4882-a82e-c460472e8099)
 
-### Competition
-
-During 2025, the upstream stance hardened further.
-
-Any [attempts to provide simple help or to address issues within the upstream code base](https://github.com/quickemu-project/quickemu/issues/1660) continued to be misconstrued as competitive attacks. Instead of rifts healing, recent pushes for improvements in relationships have failed abysmally.
-
-qqX was always intended as an extra optional interface for Quickemu. It was never intended to be a competitive project .....
-
-### However, on the brighter side
-
-More independence means that you get a faster moving program that is not being held back by upstream neglect.
-
-And, please _be reassured_ that qqX _will continue to support virtual machines_ that have been created via either command line QuickEmu or QuickGUI or vice versa, despite being forced into becoming a competitor.
+qqX remains an independent project that is committed to its users.
