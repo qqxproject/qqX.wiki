@@ -46,6 +46,8 @@ The Quickemu problem, where telescoped/nested VM grind to a halt, doesn't happen
 
 @ Jan 2025 A new branch, quickget-distro-fixes-2025 contained exclusive fixes for multiple distro downloads. This was later merged and further development work was moved to qqX's [quickemu fork](https://github.com/TuxVinyards/quickemu/branches) as better way of tracking upstream. See the latest FreeSpirit branch for details.
 
+@ July 2025 a new QuickGet overlay scripting method was introduced and opened up whole new dimensions.  See the Quickget Mods script located in the FreeSpirit builtin folder for the latest changes and for easy community code contributions.
+
 The use of [floatversion](https://github.com/TuxVinyards/floatversion) also allows qqX to make easy adjustments to Quickget that are not possible with standard Quickemu.
 
 ```bash
@@ -86,15 +88,15 @@ Users should be offered a choice and be allowed to decide.
 
 ![qqX-on-the-quickemu-wiki](https://github.com/user-attachments/assets/3c11249e-4898-4882-a82e-c460472e8099)
 
-There was a listing on the Quickemu [wiki pages](https://github.com/quickemu-project/quickemu/wiki/07-Alternative-frontends/a6e620c9a886334f4cd970bc8f433f97ac6004f7) but my attempts to help became too often misconstrued ...
+There was a qqx listing on the Quickemu [wiki pages](https://github.com/quickemu-project/quickemu/wiki/07-Alternative-frontends/a6e620c9a886334f4cd970bc8f433f97ac6004f7)
 
-The Wiki listing should be reinstated on the basis that Wimpy and I keep our distance and that we stay away from each others issue pages and such.
+This should probably be reinstated on the basis that people keep their distance and stay away from each others issue pages.
 
-I fully walked away back in June 2024 but 6 months later, in 2025, I do feel that some better co-operation and better relations are needed ...
+But more independence can also mean that you get a faster moving program that is not being held back, so maybe not ??
 
-Ubuntu may not go big on promoting derivatives like Linux Mint and Debian may not promote Ubuntu, this doesn't mean that we  have to do the same.
+And, given that you managed to find your way here to these pages, and that qqX will _support virtual machines_ created using QuickEmu or QuickGUI, it may be that everything will work out fine in the end ....
 
-## Other QuickEmu and Quickget Issues and qqX fixes
+## Other QuickEmu issues and fixes
 
 feat: [add an option for a 2nd disk](https://github.com/quickemu-project/quickemu/issues/726)
 
@@ -122,4 +124,4 @@ issue: [windows 11 vm will not run](https://github.com/quickemu-project/quickgui
 
 ## More
 
-See the [latest FreeSpirit branch](https://github.com/TuxVinyards/quickemu/branches) for details.
+See the [latest FreeSpirit branch](https://github.com/TuxVinyards/quickemu/branches) and the [qqX dev-next branch commits](https://github.com/TuxVinyards/qqX/commits/dev-next/) for full details.
