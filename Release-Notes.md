@@ -92,7 +92,7 @@ Plus downsteam fixes for :
 
 ![quickget-filter-lists](https://github.com/user-attachments/assets/1c69af95-d545-46d3-94c0-8eb5fa12ec4c)
 
-- Shares love to new users by auto-opening to "their" distro, when only one distro has been installed
+- Shares love to new users and focused single-distro users by auto-opening to "their" distro, when only one distro has been installed
 
 - Also adds fixes for qqX right click and Text Editor issues in Gnome
 
