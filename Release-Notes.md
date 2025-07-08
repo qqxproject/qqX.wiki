@@ -22,7 +22,7 @@ And March 2025
 
 ## Release Detail
 
-[Notes on Latest Release](#latest)
+[Notes on Latest Release](#latest) << here
 
 ### Release 1.11
 
@@ -58,13 +58,7 @@ And March 2025
 
 And updates Quickget with _downstream_ distro fixes for:
 
-- AntiX
-- Freedos
-- Garuda
-- Kolibri
-- Oracle
-- Parrot Sec
-- PC Linux
+- AntiX, Freedos, Garuda, Kolibri, Oracle, Parrot Sec, PC Linux
 
 @ Apr 25 - 1.12.05
 
@@ -72,9 +66,7 @@ And updates Quickget with _downstream_ distro fixes for:
 
 Plus downsteam fixes for :
 
-- Fedora 42 KDE
-- VanillaOS
-- VX
+- Fedora 42 KDE, VanillaOS, VX
 
 @ May 2 - 1.12.06
 
@@ -90,10 +82,17 @@ Plus downsteam fixes for :
 
 @ July 6 -1.13.01
 
-- Huge new upgrade for QuickGet, adds Mods overlay script making for much easier downstream fixes
+- Huge new upgrade for QuickGet, adds [Mods overlay script](https://github.com/TuxVinyards/qqX/commit/f7d19b454fcabeff99aa9c5d5c3371e571e344c8) making for much easier downstream fixes
 - and for easier community contributions.
-- Fixes and sorts about 20 distros (see commits list)
-- Adds fixes for qqX right click and Text Editor issues in Gnome
+- Fixes and sorts no less than 26 distros (see commits list from june 4th to july 6th for full details)
+
+- In reverse commit order: AnduinOS, BlueStar, Fedora, NixOS, ClearLinux, Artix, ArcoLinux, EasyOS, Void, Slint, Sparky, Blend, ParrotSec, Bodhi, Athena, Guix, GnomeOS, Spiral, Mageia, Manjaro, openSUSE, Kolibri, HoloIso, KDE Neon, MxLinux, TrueNAS.
+
+- Adds in a new listing filter feature to sort distros by type eg. server, gaming etc
+
+- Shares love to new users by auto-opening to "their" distro, when only one distro has been installed
+
+- Also adds fixes for qqX right click and Text Editor issues in Gnome
 
 Full details in [releases](https://github.com/TuxVinyards/qqX/releases) and [commits](https://github.com/TuxVinyards/qqX/commits/main/)
 
