@@ -1,212 +1,231 @@
-# qqX - Quickemu Virtual Machine Manager
+# qqX  - quickemu quickget X terminal project
 
-qqX will generally run straight 'out of the box' on the vast majority of Linux distributions.
+- Create an easy to build collection of distros and desktops for testing, using and evaluating
 
-## Host Systems
+- _Safe, carefully written, well tested and checked_
 
-- Installation on Windows hosts has now been partly implemented via the WSL Linux Subsystem with support hopefully in an upcoming release.
+![qqX-vmm](https://github.com/TuxVinyards/qqX/assets/3956806/18e5c495-8072-49a5-8b9c-e1302549efcf)
 
-- Running qqX on MacOS hosts is unfortunately not supported at present, due to BSD variances.
+- Allows the easy running of Linux, Windows, MacOS, etc with [Qemu / KVM](https://qemu.readthedocs.io)
 
-- Users of non-standard OS's such as **NixOS**, should view the installer script, plus read [issue #1](https://github.com/TuxVinyards/qqX/issues/1) and details on [Filesystem Hierarchy Standards](https://en.wikipedia.org/wiki/Filesystem_Hierarchy_Standard)
+## Basically Better
 
-## Install from scratch
+- Adds [fixes, tools and general improvements](https://github.com/TuxVinyards/qqX/wiki/FreeBird) to the popular Quickemu system
 
-- Most users need only install `qemu` `spice-gtk` and `qqX`
+- More up-to-date and easier to mod than Gnome Boxes or VirtualBox
+
+- Much easier than the complex Qemu front-ends based on LibVirt.
+
+### Launch from the Linux desktop or from the command line
+
+- Easy to use menu system with unique hybrid interface
+
+## [Latest release](https://github.com/TuxVinyards/qqX/releases/latest)
+
+More in the [release notes](#release-notes-and-highlights) and wiki pages
+
+## Ease of the GUI
+
+![qqX-mouse-click-iso](https://github.com/TuxVinyards/qqX/assets/3956806/ae6c9fe1-0c46-4e05-b75a-b6964f35bad2)
+
+- Download, right click and install
+
+## Power and simplicity of the command line
+
+Search the quickget distro list with _alphabetical zooming_
+
+- Simple list browse, download, and organise countless distros
+
+- Includes distro homepage browser, link checker and download size reportage
+
+![alpha-zoom-qget](https://github.com/TuxVinyards/qqX/assets/3956806/bfde0aef-9094-443d-a11d-5bd6745e5702)
+
+- Or at the terminal, simply `qqX /path/distro.iso`
+
+## Straightforward and easy to work with
+
+- Clear to read display modes, utilities, optimizers and tools
+
+- Easy to fix, mod and customise
+
+- Choice of Custom Menus or 5 built-in _menu styles_
+
+![new -vm-selector-qqX](https://github.com/TuxVinyards/qqX/assets/3956806/42a4b480-4d7d-47fe-91f5-0069fa1511a8)
+
+- Reliable text [translation](https://github.com/TuxVinyards/qqX/wiki/Translation) methods.
+
+## The latest updates
+
+[No waiting months](https://github.com/quickemu-project/quickemu/releases) for Quickemu bug fixes and changes
+
+- qqX's built-in code [system](https://github.com/TuxVinyards/qqX/wiki/FreeBird) ensures that any new input can be quickly put to work
+
+- Choice of 3 easy-swap _rolling release_ models: Leading Edge, Standard or Slow
+
+## Easy utilities
+
+- Safeguard your machines with easy snapshot management
+
+- Make sure drives are healthy with Qcow2 repair, resize and diagnostics
+
+- Edit machine partitions by booting from maintenance ISO's
+
+- View inside virtual machines using a file manager
+
+![qcow2-disk-utils-qf-1920](https://github.com/user-attachments/assets/3262f7be-ddcb-4b98-b44a-6e75ca82eab0)
+
+- Configuration tune-up wizard
+
+![windows-insider-sdl-1920](https://github.com/user-attachments/assets/c586e2e2-d285-49a2-93c2-2ce506ba2f36)
+
+- And more
+
+## How to Install
+
+For standard Linux, most users will only need to install `qemu` `spice-gtk` and `qqX`
 
 - Some distro versions may need `curl` `7z` `jq` `bc` and possibly `xrandr`
 
-- No further software, support structures or dependencies should be needed.
+- The qqX latest release is available at [https://github.com/TuxVinyards/qqX/releases/latest](https://github.com/TuxVinyards/qqX/releases/latest)
 
-  `7z` is sometimes listed as 7zip or p7zip-full and `xrandr` maybe found as part of x11-xserver-utils
+That's it.
 
-## Qemu
+- Built-in updater included .....
 
-Qemu may be listed with various names:
+Start from scratch. Or safely test out the qqX difference on your existing VM's.
 
-- **Arch** users should install 'qemu-desktop' not qemu-base.
+- Fully compatible with Quickemu machines
 
-- **Debian** based distros may need several separate components to create the packages
+- Quickemu and Quickgui may be installed but are _not essential_.
 
-Some users may see Qemu listed by architecture as in `qemu-system-x86_64` and `qemu-system-aarch64`
+- [Full installer details](https://github.com/TuxVinyards/qqX/wiki) in the wiki pages
 
-- Only 'x86_64' is needed unless you wish to emulate Arm etc ...
+## Reliability
 
-Spice gtk may be listed as `spice-client-gtk`
+- All scripts are carefully Shellcheck linted & have full error handling routines.
 
-## TPM
+- qqX always makes backups, as is _standard good practice_ with _any_ software.
 
-This is needed for Ubuntu Server and for installing Windows guests
+## FAQs and Help
 
-Ubuntu 24.04 LTS at 01/2025 is three versions behind for `swtpm`
+- Lots of _Quickemu Help_ available in the [qqX wiki pages](https://github.com/TuxVinyards/qqX/wiki/FAQs-and-Help) too, not just qqX
 
-- This PPA may be used: [https://launchpad.net/~stefanberger/+archive/ubuntu/swtpm-noble](https://launchpad.net/~stefanberger/+archive/ubuntu/swtpm-noble)
+- Full  Quickemu [MacOS installation guide](https://github.com/TuxVinyards/qqX/wiki/Mac-OS) and [Windows Installer walk-tru](https://github.com/TuxVinyards/qqX/wiki/Windows-OS)
 
-There is an on-going `swtpm / apparmor` [problem](https://github.com/stefanberger/swtpm/discussions/866) too. Your mileage may vary.
+- Qemu / qqX  guide to disk resizing and [disk maintenance](https://github.com/TuxVinyards/qqX/wiki/Disks-and-Resizing)
 
-- One way to fix this is to change swtpm settings from 'enforce' mode to 'complain'. See these [apparmor notes.](https://github.com/quickemu-project/quickemu/issues/487)
+- And more ...
 
-Simplified GUI installers such as Gnome Software and KDE Discover may not list `swtpm`
+Also try the Quickemu forum at <https://discord.gg/sNmz3uw>
 
-Command line use of apt or dnf etc may be needed
+## Relationship with Quickemu
 
-Also see the [Windows Walk-thru guide](https://github.com/TuxVinyards/qqX/wiki/Windows-OS) for notes on Secure Boot
+Lack of upstream maintenance and creative differences managed to form [several growing rifts](https://github.com/orgs/quickemu-project/discussions/925) within the Quickemu project during 2024 and in June a growing count of developers decided to walk away.
 
-## Older or LTS distros
+- An increasing number of fixes for Quickemu are now having to be added downstream
 
-Some distros can be a long way behind the curve and older QEMU versions may show occasional error messages.
+- See [FreeBird](https://github.com/TuxVinyards/qqX/wiki/FreeBird) wiki page for details on the built-ins
 
-- Ubuntu 22.04 can show `gui-module` `ui-ui` errors but tests seem to show these can be ignored.
+There needed to be an improvement in relationships, so that more people could benefit from the work being done here.
 
-### Other Notes
+- Reinstating the [qqX listing](https://github.com/TuxVinyards/qqX/wiki/FreeBird#creative-differences) on the Quickemu wiki pages would have been a good move.
 
-- **Fedora** does not have Zsync but this is non-critical as Quickget will switch to using Curl
+![qqX-on-the-quickemu-wiki](https://github.com/user-attachments/assets/3c11249e-4898-4882-a82e-c460472e8099)
 
-- On **Solus**, _quickemu_ won't currently run in UEFI mode, so no Windows 11 for now. See this [Solus issue.](https://github.com/getsolus/packages/issues/3487)
+### Competition
 
-- Support for SDL with **OpenSUSE** is patchy at best
+qqX was always intended as an extra optional interface for Quickemu. It was never intended to be a competitive project.
 
-- Grabbing [https://software.opensuse.org/package/SDL3](https://software.opensuse.org/package/SDL3) and [https://software.opensuse.org/package/qemu-ui-sdl](https://software.opensuse.org/package/qemu-ui-sdl)  _might work_ with certain versions > Select the file and open in Yast, then search sdl with the files option selected ...
+However during 2025, the upstream stance hardened further and any [attempts to provide simple help or to address issues within the upstream code base](https://github.com/quickemu-project/quickemu/issues/1660) continued to be misconstrued as competitive attacks. Instead of rifts healing, recent pushes for improvements in relationships have failed abysmally.
 
-- Immutable/atomic systems [may not allow](https://github.com/quickemu-project/quickemu/issues/1555) installations ....
+Please _be reassured_ that qqX _will continue to support virtual machines_ that have been created via either command line QuickEmu or QuickGUI or vice versa, despite being forced into becoming a competitor.
 
-## Install on top of Quickemu
+## Downstream fixes for Quickemu
 
-Test out the qqX difference on your existing VM's:
+- Available via qqX's [freebird](https://github.com/TuxVinyards/qqX/wiki/FreeBird) or in the qqX code itself
 
-- qqX has been designed to work happily alongside quickgui or any quickemu shortcuts, if you already have them.
+- Fixes problems causing Intel processors to run MacOS very slowly
 
-- The installation of quickemu is _not_ essential but **Ubuntu** packages are available and will install the dependencies ...
+- Fixes the problem where telescoped/nested VM grind to a halt
 
-The standard _Quickemu_ instructions may be found on the [quickemu-project pages](https://github.com/quickemu-project/quickemu/wiki/01-Installation)
+- Windows language fixes mean that [all](https://github.com/quickemu-project/quickemu/issues/1113)  the downloads work, not just English
 
-- Zsync is actively maintained by Ubuntu and only assists with Ubuntu Daily Live updates. Most distros do keep this package is up-to-date but you can ignore this install if you wish, as Quickget will revert to using Curl instead.
+- Fixes the Quickemu Windows Installer issue [#1475](https://github.com/quickemu-project/quickemu/issues/1475)
 
-## qqX
+- The use of [floatversion](https://github.com/TuxVinyards/floatversion) allows multiple distro downloads not available in Quickemu
 
-- Download via the [latest qqX release](https://github.com/TuxVinyards/qqX/releases/latest) which will have been carefully tested.
+- And more
 
-- Alternatively, if newer [branches](https://github.com/TuxVinyards/qqX/branches) are present, they may have the latest tweaks or features, and may possibly have bug fixes. Switch branches, click on the 'code' button and 'download zip'.
+## Why Bash?
 
-![qqX-releases-folder](https://github.com/user-attachments/assets/f4b42f6b-d7ab-4ea8-ad96-b6e27b273e5c)
+### Keeping it Simple
 
-- Default Folders for the updater are `~/Downloads/qqX.releases` and `.../VMQs/qqX.releases` but others may be used.
+The qqX coding is clear and annotated sufficiently for newcomers to find their feet
 
-### File Manager
+- qqX uses a more modern interpretation of Bash than that used in Quickemu
 
-- _For most usage cases, simply right clicking in a file manager_ and selecting extract or extract with ....
+- but anything in quickemu can still be easily modded, shaped and improved
 
-### Cmd Line
+QEMU / KVM does all the heavy lifting
 
-Create a `qqX.releases` folder and a subfolder numbered as per the release. Move the tar.gz file into the subfolder and extract as so:
+- Much easier for community contributions
 
-```bash
-mkdir -p "$HOME/Downloads/qqX.releases/1.11.04"
+- Much easier to edit and easy to fix
 
-mv qqX-1.11.04.tar.* "$HOME/Downloads/qqX.releases/1.11.04/"
+### ... and Straightforward
 
-cd "$HOME/Downloads/qqX.releases/1.11.04"
+qqX follows quickemu's pattern of using human orientated configuration files
 
-sha256sum -c qqX-1.11.04.tar.gz.sha256
-qqX-1.11.04.tar.gz: OK
+- none of the complexities of only having machine readable configurations, as with LibVirt
 
-tar xvfz qqX-1.11.04.tar.gz
-```
+Requires no special setup as do languages such as Rust, C or Vala
 
-### When you are ready
+- no potentially steep [learning](https://gitlab.gnome.org/GNOME/gnome-boxes/-/tree/main/src?ref_type=heads) curves
 
-Run the installer:
+Bash is automatically there on almost every Linux system, directly on the command line.
 
-- In many file managers you can usually right click, then run as program, or similar.
+- easily integrates with the Linux core utilities and sub-system
 
-  With Cinnamon and Mate, double click and 'run in terminal'
+- is more performant than basic Posix Shell
 
-   ![mate-open-t](https://github.com/user-attachments/assets/8ced67f0-bbea-4133-8c80-efaa90fc85eb)
+Improving your knowledge of Bash is always time well spent
 
-- In KDE/Dolphin, use 'run in konsole' or double click and execute.
+- Most users already know or can understand at least a little of it.
 
-- Also with Thunar, if the run scripts preference has been set.
+## Development and Roadmap
 
-![installer-menu-kde-konsole-8](https://github.com/user-attachments/assets/5be5331e-1ab1-4615-88bc-937375b9080e)
+See the specific [wiki](https://github.com/TuxVinyards/qqX/wiki/Development) for _more details_ and for _what's happening_ in future releases
 
-In other environments it may be necessary to start the installer script by opening a terminal first.
+## Contributions
 
-- In the file-manager folder > right click > open in terminal >  type ` ./qqX_setup_and_install `  << note prefix `./`
+If you are more comfortable with older style Bash, this is permitted in the Quickemu scripts
 
-#### Uninstall
+- [Downstream fixes for Quickget](https://github.com/TuxVinyards/qqX/wiki/FreeBird#exclusive-quickget-fixes) are always needed
 
-- Re-run the installer and select to remove ...
+The new Quickget Mods script is an ideal place to start. Located in the FreeSpirit builtins folder ....
 
-- To downgrade, using the installer from an earlier release will normally work without the the need to uninstall first.
+Anyone wanting to pick up on those should add them to the latest [dev-next](https://github.com/TuxVinyards/qqX/branches) branch
 
-Further notes are in the installer script itself.
+Also if anyone has used the custom menu feature and wants to share their work, that would be great as well
 
-## Default VM folder
+## Why the Vinyards?
 
-- If you have existing _quickemu_ virtual machines, start qqX and edit the settings file to point to where they are.
+Linux development, with the preferable Olde English spelling, amongst the vineyards
 
-  ![vmq-folder](https://github.com/user-attachments/assets/a7987fb0-7b6c-4670-9e08-05a30816826f)
+Alex Genovese lives in a wine growing region of Italy, in a castled village dating from the 1300's
 
-- 'VMQs' is the standard default, in your Home folder, next to Downloads & Videos.
+"qqX is something to work on when it's too hot or it's raining and I can't be outside"
 
-- Moving or renaming the default folder can be easily done using your file manager. Start qqX and edit the settings to point to it.
+1533 (1651 pub.), Henry Cornelius Agrippa, De Occulta Philosophia:
+> therefore they who are more religiously and holily instructed,
+neither set a tree nor plant their _**vinyard**_, nor undertake any mean work without divine invocation
 
-## First Machines
+## why 'X' ?
 
-If everything appears to be working correctly, you can start exploring ...
+Traditionally Linux has used the X window system from X.org and classically the 'Xterm' command line interface.
 
-- Installing a basic or familiar Linux distro will help tell you if Qemu and the sub-structure is working.
+- [https://en.wikipedia.org/wiki/X_Window_System](https://en.wikipedia.org/wiki/X_Window_System)
 
-- An auto-detector will tell you when new qqX releases are available.
+- [https://en.wikipedia.org/wiki/Wayland_(protocol)](https://en.wikipedia.org/wiki/Wayland_\(protocol\))
 
-- The qqX installer can be used to _update, reinstall, uninstall or reconfigure_.
-
-## Adjusting the terminal
-
-qqX will test and setup most standard desktop associated terminals without problem.
-
-To MANUALLY SPECIFY the terminal name, the installer script's 'UserTerm' variable may be edited.
-
-- Open the script in a standard text editor. From Version 1.11 this is located at the start of the script.
-
-From qqX version 1.10.02 onwards, a 'CustomTerminalProfile' will now be stored in the qqX settings folder.
-This file will be checked and auto-read when carrying out updates. The (hidden) file '$HOME/.qqX/qqX_term.conf' may also be edited.
-
-MAKE SURE to SELECT option `[r] reconfigure desktop launcher` during installation, if changing the terminal command
-
-### Profile options
-
-It is quite common for different distros to rename or tweak a standard terminal.
-Typing the terminal name, followed by '--help' should give you a list of the parameters that you can use.
-Note that options can vary slightly and can also be subject to theming or desktop environment overrides.
-
-For actual 'XTERM' itself, also edit the installer script's 'CustomTerminalProfile'
-eg  xterm -geometry 145x50 -fa truetype -fs 12
-
-For CUSTOM PROFILES, only one profile line is required and the actual sizes are best stated.
-Auto-updating size variable lines are difficult to set, due to 'escaping' routines,
-but may be initially be copied, if wished. Size variables will eventually become overwritten as numerics.
-
-eg.  CustomTerminalProfile=" --geometry=145x50 --hide-menubar --title=qqX "
-
-Remember that width and height are normally column/row units which are based on the size of your terminal font
-and that the window size will alter when the font size is changed.
-
-- CUSTOM terminal sizes & profile may be _initially_ set just after the initial system checking lines, at around line 290
-in the target script "./qqX_system_install" in the qqX.system folder. See notes in the target script.
-
-- OR may be adjusted in the qqX config file following initial setup, which is possibly easier.
-
-### Other Installation Tips
-
-All folders can be easily moved around, _but_ make sure that they have their .conf file next to them. And make sure the _config internals_ point correctly. From version 1.7 onwards, there is now a handy move and rename tool to make this even easier still.
-
-Multiple folders can help organise your distros. You can edit which VMs to show first in the general settings.
-
-If you you are finding the interface a bit cramped, re-run the installer making sure to run the desktop part. This will allow you to tweak the terminal size.
-
-The qqX downloader script will have done this. But you can manually check the download integrity by opening a terminal in the release's download folder and typing `sha256sum -c qqX-` "tab-key" `.s` "tab-key", if you have downloaded both of the named files from the release tab.
-
-## Finally
-
-Please report any unnoticed errors. Also any difficulties you may have encountered. By using this software you become a valued member of the community and can help make this software better for others.
+Technically speaking, qqX runs in a 'terminal emulator' and can also run with Wayland display systems as well as with 'X'
