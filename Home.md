@@ -68,11 +68,13 @@ Search the quickget distro list with _alphabetical zooming_
 
 - Make sure drives are healthy with Qcow2 repair, resize and diagnostics
 
+![qqX-main-menu](https://github.com/user-attachments/assets/241c7adc-5749-40e3-8f2e-e6998b7f5e1a)
+
 - Edit machine partitions by booting from maintenance ISO's
 
 - View inside virtual machines using a file manager
 
-![qcow2-disk-utils-qf-1920](https://github.com/user-attachments/assets/3262f7be-ddcb-4b98-b44a-6e75ca82eab0)
+![qqx-qcow-viewer](https://github.com/user-attachments/assets/1e50f679-340e-4f92-85d0-7488ac1aabd1)
 
 - Configuration tune-up wizard
 
