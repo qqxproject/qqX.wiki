@@ -1,5 +1,7 @@
 # Release Highlights
 
+[Notes on Latest Release](#latest) << check here
+
 ## Downstream fixes for Quickemu
 
 Available via qqX's [freebird](https://github.com/TuxVinyards/qqX/wiki/FreeBird) or in the qqX code itself
@@ -90,9 +92,13 @@ Huge new upgrade for QuickGet, adds [Mods overlay script](https://github.com/Tux
 
 - Fixes and sorts no less than 26 distros (see commits list from june 4th to july 6th for full details)
 
-- Distros sorted, fixed or added, in reverse commit order: AnduinOS, BlueStar, Fedora, NixOS, ClearLinux, Artix, ArcoLinux, EasyOS, Void, Slint, Sparky, Blend, ParrotSec, Bodhi, Athena, Guix, GnomeOS, Spiral, Mageia, Manjaro, openSUSE, Kolibri, HoloIso, KDE Neon, MxLinux, TrueNAS.
+Distros sorted, fixed or added, in reverse commit order:
 
-- Also adds in a FAST new Checksum and Iso check routine
+- AnduinOS, BlueStar, Fedora, NixOS, ClearLinux, Artix, ArcoLinux, EasyOS,
+- Void, Slint, Sparky, Blend, ParrotSec, Bodhi, Athena, Guix, GnomeOS, Spiral,
+- Mageia, Manjaro, openSUSE, Kolibri, HoloIso, KDE Neon, MxLinux, TrueNAS.
+
+Also adds in a FAST new Checksum and Iso check routine:
 
 ```text
 quickget --version
@@ -144,16 +150,18 @@ Checksum: PASS   Iso: PASS   opensuse-tumbleweed-Rescue      https://download.op
 
 ![gnome-text-edit-fix](https://github.com/user-attachments/assets/a34b6f4e-8ab1-4792-b596-981f7347fdc1)
 
-## Relationship with Quickemu
+## Creative differences
+
+There are always creative differences within projects.
+
+The Quickemu project is no exception and the growing count of [developers that walked away during 2024](https://github.com/orgs/quickemu-project/discussions/925) should not affect you as a user.
+
+### Relationship with Quickemu
 
 More independence means that you get a faster moving program that is not being held back.
 
-qqX will _support virtual machines_ that have been created using QuickEmu or QuickGUI.
-
-### Creative differences
-
-The [creative differences](https://github.com/orgs/quickemu-project/discussions/925) within the Quickemu project that caused a growing count of developers to walk away during 2024, should not affect you as a user.
+Meanwhile, qqX will continue to _support virtual machines_ that have been created using QuickEmu or QuickGUI.
 
 ![qqX-on-the-quickemu-wiki](https://github.com/user-attachments/assets/3c11249e-4898-4882-a82e-c460472e8099)
 
-qqX remains an independent project that is committed to its users.
+There used to be a qqx listing on the Quickemu [wiki pages](https://github.com/quickemu-project/quickemu/wiki/07-Alternative-frontends/a6e620c9a886334f4cd970bc8f433f97ac6004f7) but things need to move on and need to evolve.
